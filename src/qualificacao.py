@@ -22,14 +22,14 @@ from src.texto import palavras
 PONTOS_SETOR = {"prioritario": 25, "secundario": 15, "fora": 0, "desconhecido": 0, "concorrente": 0}
 PONTOS_DECISOR = {"c_level": 20, "gestao": 14, "analista": 7, "desconhecida": 7, "apoio": 0}
 TETO_SINAIS = 35
-PONTOS_SINAL = {"precos": 15, "calculadora-roi": 15, "troca_erp": 12, "vaga": 12, "webinar_presenca": 10, "webinar_inscricao": 5,
-                "expansao": 8, "nova_filial": 8, "investimento": 8, "contato": 8, "ebook-automacao-bpo": 5}
-ROTULO_SINAL = {"precos": "visitou a página de preços", "calculadora-roi": "usou a calculadora de ROI", "troca_erp": "troca de ERP noticiada",
+PONTOS_SINAL = {"precos": 15, "simulador-impostos": 15, "teto_simples": 12, "vaga": 12, "webinar_presenca": 10, "webinar_inscricao": 5,
+                "expansao": 8, "nova_filial": 8, "investimento": 8, "contato": 8, "guia-simples": 5}
+ROTULO_SINAL = {"precos": "visitou a página de planos", "simulador-impostos": "usou o simulador de impostos", "teto_simples": "perto do teto do Simples",
                 "webinar_presenca": "assistiu ao webinar", "webinar_inscricao": "inscreveu-se no webinar", "expansao": "expansão anunciada",
                 "nova_filial": "nova filial", "investimento": "aporte de investimento", "contato": "pediu contato no site",
-                "ebook-automacao-bpo": "baixou o e-book de BPO"}
-# Vagas que indicam projeto de processo/dados (as outras não contam como sinal)
-VAGA_RELEVANTE = {"bpo", "dados", "bi", "automacao", "processos", "controladoria", "torre", "planejamento", "contratos", "financeiro", "fiscal"}
+                "guia-simples": "baixou o guia do Simples"}
+# Vagas que mostram rotina contábil, fiscal ou de folha crescendo (as outras não contam como sinal)
+VAGA_RELEVANTE = {"financeiro", "financeira", "fiscal", "pessoal", "dp", "contabil", "faturamento", "administrativo", "administrativa", "folha", "tributario"}
 CITACAO = {"setor_prioritario": "icp.md › Setores prioritários", "setor_secundario": "icp.md › Setores secundários", "setor_fora": "icp.md › Fora do ICP",
            "porte": "icp.md › Porte ideal", "decisor": "icp.md › Decisores", "sinais": "icp.md › Sinais de compra",
            "exclusao": "icp.md › Concorrentes e exclusões", "faixas": "icp.md › Faixas de potencial"}
@@ -80,7 +80,7 @@ def qualificar(lead: dict, sinais_empresa: list[dict], cfg, agora: datetime) -> 
     comp = []
     if grupo == "concorrente":
         return {"nota": 0, "faixa": "D", "bloqueio": "concorrente", "sinais": [], "componentes": [
-            {"criterio": "Exclusão", "pontos": 0, "max": 100, "motivo": "concorrente direto (vende automação de processos)", "fonte": CITACAO["exclusao"]}],
+            {"criterio": "Exclusão", "pontos": 0, "max": 100, "motivo": "concorrente direto (escritório de contabilidade)", "fonte": CITACAO["exclusao"]}],
             "motivo": "Concorrente direto: descartado sem mensagem, conforme o ICP."}
 
     p_setor = PONTOS_SETOR.get(grupo, 0)
@@ -90,7 +90,7 @@ def qualificar(lead: dict, sinais_empresa: list[dict], cfg, agora: datetime) -> 
     comp.append({"criterio": "Setor", "pontos": p_setor, "max": 25, "motivo": f"{lead.get('setor') or '—'} · {motivo_setor}", "fonte": cit_setor})
 
     f = lead.get("funcionarios") or 0
-    p_porte = 20 if 50 <= f <= 500 else 10 if 20 <= f < 50 or 500 < f <= 1000 else 6 if f > 1000 else 0
+    p_porte = 20 if 5 <= f <= 49 else 10 if 2 <= f <= 4 or 50 <= f <= 149 else 6 if f >= 150 else 0
     comp.append({"criterio": "Porte", "pontos": p_porte, "max": 20, "motivo": f"{f} funcionários" if f else "porte desconhecido", "fonte": CITACAO["porte"]})
 
     sen, area = lead.get("senioridade", "desconhecida"), lead.get("area", "geral")
@@ -98,7 +98,7 @@ def qualificar(lead: dict, sinais_empresa: list[dict], cfg, agora: datetime) -> 
     if area == "periférica":
         p_dec //= 2
     comp.append({"criterio": "Decisor", "pontos": p_dec, "max": 20,
-                 "motivo": f"{lead.get('cargo') or '—'} · {SENIORIDADE.get(sen, sen)}" + (" · área de marketing/RH/comercial (metade)" if area == "periférica" else ""),
+                 "motivo": f"{lead.get('cargo') or '—'} · {SENIORIDADE.get(sen, sen)}" + (" · área de marketing/comercial (metade)" if area == "periférica" else ""),
                  "fonte": CITACAO["decisor"]})
 
     sinais = sinais_do_lead(lead, sinais_empresa, agora, cfg.sinal_validade_dias)

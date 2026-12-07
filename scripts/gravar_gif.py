@@ -6,7 +6,7 @@ Grava docs/demo.gif a partir da stack real rodando (docker compose up).
 
 Roteiro:
     1. Painel (http://localhost:8000): ▶ Executar manda as 28 janelas de 6 h da semana pelo webhook do n8n
-    2. Contatar hoje: nota 0-100 explicada com citação do ICP, mensagem sugerida e aprovação humana
+    2. Contatar hoje: nota 0-100 explicada com citação do ICP, plano e mensagem sugeridos, aprovação humana
     3. n8n · Executions: um ciclo com lead quente → alerta no Slack
     4. Funil, relatórios automáticos e avaliação
 
@@ -131,11 +131,11 @@ async def gravar(destino: Path) -> None:
         await g.durante(painel, 3.4)
         await painel.click('[data-tab="linkedin"]')
         await painel.wait_for_timeout(300)
-        g.legenda = "Mensagem sugerida com RAG da oferta e do case; guardrails antes de ir para a fila"
+        g.legenda = "Plano e mensagem sugeridos com RAG (planos, cases); guardrails antes de ir para a fila"
         await g.durante(painel, 2.6)
         await painel.click('[data-act="aprovar"]')
         await painel.wait_for_timeout(500)
-        g.legenda = "Nada sai sozinho: o vendedor aprova, envia e registra o contato"
+        g.legenda = "Nada sai sozinho: a vendedora aprova, envia e registra o contato"
         await g.durante(painel, 2.6)
 
         # 3. n8n: execução de um ciclo com alerta
@@ -160,7 +160,7 @@ async def gravar(destino: Path) -> None:
                 await n8n.mouse.wheel(0, -120)
                 await n8n.keyboard.up("Control")
                 await n8n.wait_for_timeout(250)
-        g.legenda = "3 · n8n: lead quente ou fonte com falha → alerta no Slack do time de vendas"
+        g.legenda = "3 · n8n: lead quente ou fonte com falha → alerta no Slack do comercial"
         await g.durante(n8n, 3.0)
 
         # 4. Funil, relatórios, avaliação
@@ -171,7 +171,7 @@ async def gravar(destino: Path) -> None:
         await g.durante(painel, 3.0)
         await painel.click('.rail button[data-v="relat"]')
         await painel.wait_for_timeout(1200)
-        g.legenda = "Relatórios diário e semanal automáticos: HTML, PDF e e-mail para vendas"
+        g.legenda = "Relatórios diário e semanal automáticos: HTML, PDF e e-mail para o comercial"
         await g.durante(painel, 3.0)
         await painel.click('.rail button[data-v="aval"]')
         await painel.wait_for_timeout(600)

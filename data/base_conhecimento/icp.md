@@ -1,25 +1,25 @@
-# ICP · Perfil de cliente ideal da Vértice Automação (empresa fictícia)
+# ICP · Perfil de cliente ideal da Contábil Prisma (escritório fictício)
 
 ## Setores prioritários
-Empresas de serviços B2B com operação intensiva em processos repetitivos: contabilidade e BPO financeiro, logística e transporte, facilities e terceirização, consultoria empresarial. Nesses setores a automação de rotinas e a integração com ERP têm retorno em até 6 meses. Valem 25 pontos de fit.
+Pequenas e médias empresas de serviços e comércio com rotina fiscal e de folha todo mês: clínicas e consultórios, comércio varejista, restaurantes e alimentação, agências e serviços digitais. Nesses setores a escolha do regime tributário e a folha pesam no caixa e o dono quer um contador próximo. Valem 25 pontos de fit.
 
 ## Setores secundários
-Tecnologia e software house, agência de marketing B2B, engenharia e projetos, saúde ocupacional e jurídico empresarial. Compram automação, mas com ciclo mais longo ou escopo menor. Valem 15 pontos de fit.
+Indústria de pequeno porte, construção e reformas, transporte e entregas, educação e cursos livres, academias e bem-estar. Compram contabilidade, mas com mais exigências do setor ou ticket menor. Valem 15 pontos de fit.
 
 ## Fora do ICP
-Varejo B2C, educação básica e órgãos públicos não são prospectados de forma ativa: o processo de compra e a oferta não se encaixam. Valem 0 pontos de setor; só entram em nutrição se vierem por conta própria (formulário ou webinar), senão são descartados.
+Associações sem fins lucrativos e cooperativas não são prospectadas de forma ativa: a contabilidade do terceiro setor é outra especialidade. Valem 0 pontos de setor; só entram em nutrição se vierem por conta própria (formulário ou webinar), senão são descartados.
 
 ## Porte ideal
-De 50 a 500 funcionários: estrutura para pagar o projeto e decisão rápida. Vale 20 pontos. De 20 a 49 ou de 501 a 1.000 funcionários vale 10 pontos. Acima de 1.000 funcionários vale 6 pontos, porque o ciclo de venda é longo e exige outra equipe. Abaixo de 20 funcionários vale 0 pontos.
+De 5 a 49 funcionários: a empresa já tem folha, obrigações e sócio sem tempo, mas ainda não tem contador interno. Vale 20 pontos. De 2 a 4 funcionários ou de 50 a 149 funcionários vale 10 pontos. A partir de 150 funcionários vale 6 pontos, porque muitas já têm controladoria própria. Empresa só com o dono vale 0 pontos.
 
 ## Decisores
-Decisores têm orçamento ou influência direta: C-level, sócios e diretores de operações, finanças, controladoria ou tecnologia valem 20 pontos. Gerentes, heads e coordenadores valem 14 pontos. Analistas e especialistas valem 7 pontos. Estagiários e assistentes valem 0 pontos; sem sinal de compra, o lead é descartado. Cargos de marketing, RH ou comercial valem metade, porque raramente compram automação de operações.
+Decisores assinam o contrato: sócios, proprietários, CEO e diretores valem 20 pontos. Gerentes administrativos, financeiros, de RH e coordenadores valem 14 pontos. Analistas valem 7 pontos. Estagiários e assistentes valem 0 pontos; sem sinal de compra, o lead é descartado. Cargos de marketing ou comercial valem metade, porque raramente escolhem o contador.
 
 ## Sinais de compra
-Sinais recentes (até 30 dias) mostram o momento de compra e somam até 35 pontos. Visita à página de preços ou uso da calculadora de ROI vale 15 pontos. Troca de ERP noticiada vale 12 pontos. Vaga aberta ligada a processos, dados, BPO ou torre de controle vale 12 pontos. Presença no webinar vale 10 pontos e inscrição sem presença vale 5 pontos. Expansão, nova filial ou aporte de investimento vale 8 pontos. Pedido de contato vale 8 pontos e download de e-book vale 5 pontos.
+Sinais recentes (até 30 dias) mostram o momento de compra e somam até 35 pontos. Visita à página de planos ou uso do simulador de impostos vale 15 pontos. Notícia de que a empresa vai ultrapassar o teto do Simples Nacional vale 12 pontos. Vaga aberta para financeiro, fiscal, departamento pessoal ou administrativo vale 12 pontos. Presença no webinar vale 10 pontos e inscrição sem presença vale 5 pontos. Expansão, nova filial ou aporte de investimento vale 8 pontos. Pedido de contato vale 8 pontos e download do guia do Simples vale 5 pontos.
 
 ## Concorrentes e exclusões
-Empresas que vendem automação de processos (concorrentes diretos) são descartadas sem mensagem. Contatos e domínios da lista de opt-out são bloqueados em qualquer fonte. Dados sensíveis (saúde, religião, política) nunca são coletados.
+Escritórios de contabilidade e contabilidades online (concorrentes diretos) são descartados sem mensagem. Contatos e domínios da lista de opt-out são bloqueados em qualquer fonte. Dados sensíveis (saúde, religião, política) nunca são coletados.
 
 ## Faixas de potencial
 Nota de 75 a 100 é potencial A: contatar hoje. Nota de 55 a 74 é potencial B: contatar na semana. Nota de 35 a 54 é potencial C: nutrição com conteúdo. Abaixo de 35 é potencial D: descartar.

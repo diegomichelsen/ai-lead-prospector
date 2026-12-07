@@ -125,7 +125,7 @@ def html_relatorio(r: dict) -> str:
             ("Fila para aprovar", k["fila"]), ("Contatos no período", k["contatados"]), ("Taxa de resposta", tr), ("Reuniões", k["reunioes"])]
     partes = [f"<!DOCTYPE html><html lang='pt-BR'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
               f"<title>{_e(r['titulo'])} · {_e(r['periodo'])}</title><style>{CSS}</style></head><body><div class='w'>",
-              f"<div class='hd'><small>Vértice Automação · prospecção 24 h · dados fictícios</small><h1>{_e(r['titulo'])}</h1><p>{_e(r['periodo'])} · "
+              f"<div class='hd'><small>Contábil Prisma · prospecção 24 h · dados fictícios</small><h1>{_e(r['titulo'])}</h1><p>{_e(r['periodo'])} · "
               f"{k['ciclos']} ciclos de captação · {k['falhas_fonte']} fonte(s) fora do ar, recuperada(s) no ciclo seguinte · {k['reentregas']} reentregas barradas</p></div>",
               "<div class='g'>" + "".join(f"<div class='k'><span>{_e(a)}</span><b>{_e(b)}</b></div>" for a, b in kpis) + "</div>",
               "<div class='c'><h2>Funil dos leads que chegaram no período</h2>" + "".join(f"<div class='f'><span>{_e(f['rotulo'])}</span><i style='width:{max(2, f['n'] / mx * 100):.0f}%'></i><b>{f['n']}</b></div>"
@@ -230,7 +230,7 @@ def pdf_relatorio(r: dict, destino: Path) -> Path:
 def enviar_email(r: dict, corpo_html: str, anexo: Path | None, cfg) -> dict:
     msg = EmailMessage()
     msg["Subject"] = f"{r['titulo']} · {r['periodo']}"
-    msg["From"] = "prospeccao@vertice.exemplo"
+    msg["From"] = "prospeccao@prisma.exemplo"
     msg["To"] = cfg.email_relatorio
     msg.set_content(f"{r['titulo']} ({r['periodo']}): {r['kpis']['novos']} leads novos, {r['kpis']['a']} quentes, {r['kpis']['fila']} na fila para aprovar.")
     msg.add_alternative(corpo_html, subtype="html")

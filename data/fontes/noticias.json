@@ -1,101 +1,101 @@
 [
  {
-  "id_origem": "N-0006",
-  "publicada_em": "2026-12-01T10:32:58-03:00",
-  "dominio": "ravane-eng.exemplo",
-  "empresa": "Ravane Engenharia",
-  "tipo": "nova_filial",
-  "titulo": "Ravane Engenharia inaugura nova filial em Belo Horizonte",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0009",
-  "publicada_em": "2026-12-01T20:07:29-03:00",
-  "dominio": "dexix-tech.exemplo",
-  "empresa": "Dexix Tech",
-  "tipo": "expansao",
-  "titulo": "Dexix Tech anuncia expansão e contratação de 80 pessoas em Porto Alegre",
-  "veiculo": "imprensa regional (pública)"
- },
- {
   "id_origem": "N-0001",
-  "publicada_em": "2026-12-04T18:36:26-03:00",
-  "dominio": "aurar-consultoria.exemplo",
-  "empresa": "Aurar Consultoria",
-  "tipo": "investimento",
-  "titulo": "Aurar Consultoria recebe aporte para crescer a operação",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0003",
-  "publicada_em": "2026-12-05T06:16:13-03:00",
-  "dominio": "vixix-contabil.exemplo",
-  "empresa": "Vixix Contábil",
-  "tipo": "expansao",
-  "titulo": "Vixix Contábil anuncia expansão e contratação de 80 pessoas em São Paulo",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0007",
-  "publicada_em": "2026-12-05T10:37:40-03:00",
-  "dominio": "zanon-com.exemplo",
-  "empresa": "Zanon Comunicação",
+  "publicada_em": "2026-12-01T10:32:58-03:00",
+  "dominio": "fenix-ind.exemplo",
+  "empresa": "Fenix Indústria",
   "tipo": "nova_filial",
-  "titulo": "Zanon Comunicação inaugura nova filial em Curitiba",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0011",
-  "publicada_em": "2026-12-06T08:00:10-03:00",
-  "dominio": "torent-facilities.exemplo",
-  "empresa": "Torent Facilities",
-  "tipo": "expansao",
-  "titulo": "Torent Facilities anuncia expansão e contratação de 80 pessoas em São Paulo",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0002",
-  "publicada_em": "2026-12-06T09:30:49-03:00",
-  "dominio": "pellix-consultoria.exemplo",
-  "empresa": "Pellix Consultoria",
-  "tipo": "investimento",
-  "titulo": "Pellix Consultoria recebe aporte para crescer a operação",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0005",
-  "publicada_em": "2026-12-06T11:40:34-03:00",
-  "dominio": "torus-adv.exemplo",
-  "empresa": "Torus Advogados",
-  "tipo": "troca_erp",
-  "titulo": "Torus Advogados inicia troca de ERP e revisão de processos financeiros",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0008",
-  "publicada_em": "2026-12-06T12:54:15-03:00",
-  "dominio": "zaneo-contabil.exemplo",
-  "empresa": "Zaneo Contábil",
-  "tipo": "expansao",
-  "titulo": "Zaneo Contábil anuncia expansão e contratação de 80 pessoas em Belo Horizonte",
-  "veiculo": "imprensa regional (pública)"
- },
- {
-  "id_origem": "N-0010",
-  "publicada_em": "2026-12-06T16:47:11-03:00",
-  "dominio": "tavra-contabil.exemplo",
-  "empresa": "Tavra Contábil",
-  "tipo": "expansao",
-  "titulo": "Tavra Contábil anuncia expansão e contratação de 80 pessoas em Belo Horizonte",
+  "titulo": "Fenix Indústria inaugura nova unidade em Belo Horizonte",
   "veiculo": "imprensa regional (pública)"
  },
  {
   "id_origem": "N-0004",
-  "publicada_em": "2026-12-07T11:18:40-03:00",
-  "dominio": "ulmis-log.exemplo",
-  "empresa": "Ulmis Logística",
+  "publicada_em": "2026-12-01T20:07:29-03:00",
+  "dominio": "selvus-cursos.exemplo",
+  "empresa": "Selvus Cursos",
   "tipo": "expansao",
-  "titulo": "Ulmis Logística anuncia expansão e contratação de 80 pessoas em São Paulo",
+  "titulo": "Selvus Cursos anuncia expansão e contratação de 20 pessoas em Porto Alegre",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0008",
+  "publicada_em": "2026-12-03T08:49:55-03:00",
+  "dominio": "caelane-cursos.exemplo",
+  "empresa": "Caelane Cursos",
+  "tipo": "investimento",
+  "titulo": "Caelane Cursos recebe aporte para abrir novas unidades",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0011",
+  "publicada_em": "2026-12-04T13:03:31-03:00",
+  "dominio": "koris-fit.exemplo",
+  "empresa": "Koris Fitness",
+  "tipo": "expansao",
+  "titulo": "Koris Fitness anuncia expansão e contratação de 20 pessoas em Joinville",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0010",
+  "publicada_em": "2026-12-05T06:45:36-03:00",
+  "dominio": "vixa-clinica.exemplo",
+  "empresa": "Vixa Clínica",
+  "tipo": "teto_simples",
+  "titulo": "Vixa Clínica cresce e deve ultrapassar o teto do Simples Nacional em 2027",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0002",
+  "publicada_em": "2026-12-05T10:37:40-03:00",
+  "dominio": "lumiis-bistro.exemplo",
+  "empresa": "Lumiis Bistrô",
+  "tipo": "nova_filial",
+  "titulo": "Lumiis Bistrô inaugura nova unidade em Curitiba",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0007",
+  "publicada_em": "2026-12-05T13:52:46-03:00",
+  "dominio": "tavrent-digital.exemplo",
+  "empresa": "Tavrent Digital",
+  "tipo": "teto_simples",
+  "titulo": "Tavrent Digital cresce e deve ultrapassar o teto do Simples Nacional em 2027",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0006",
+  "publicada_em": "2026-12-06T08:00:10-03:00",
+  "dominio": "solveo-digital.exemplo",
+  "empresa": "Solveo Digital",
+  "tipo": "expansao",
+  "titulo": "Solveo Digital anuncia expansão e contratação de 20 pessoas em São Paulo",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0003",
+  "publicada_em": "2026-12-06T12:54:15-03:00",
+  "dominio": "ravane-entregas.exemplo",
+  "empresa": "Ravane Entregas",
+  "tipo": "expansao",
+  "titulo": "Ravane Entregas anuncia expansão e contratação de 20 pessoas em Belo Horizonte",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0005",
+  "publicada_em": "2026-12-06T16:47:11-03:00",
+  "dominio": "torus-fit.exemplo",
+  "empresa": "Torus Fitness",
+  "tipo": "expansao",
+  "titulo": "Torus Fitness anuncia expansão e contratação de 20 pessoas em Belo Horizonte",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0009",
+  "publicada_em": "2026-12-07T19:21:51-03:00",
+  "dominio": "selvia-digital.exemplo",
+  "empresa": "Selvia Digital",
+  "tipo": "investimento",
+  "titulo": "Selvia Digital recebe aporte para abrir novas unidades",
   "veiculo": "imprensa regional (pública)"
  }
 ]
