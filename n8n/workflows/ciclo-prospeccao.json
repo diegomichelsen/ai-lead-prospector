@@ -1,0 +1,510 @@
+{
+  "id": "prospCiclo00001",
+  "name": "Prospecção · ciclo 24 h (captação → qualificação → mensagem)",
+  "active": false,
+  "pinData": {},
+  "nodes": [
+    {
+      "id": "7d0d7237-7714-5696-b1dc-9f35d6407290",
+      "name": "Sobre",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -360
+      ],
+      "parameters": {
+        "content": "## Prospecção inteligente 24 h\nA cada 6 h: capta 5 fontes públicas ou com consentimento → deduplica (idempotência) → enriquece → qualifica (nota 0-100 com motivo e citação do ICP) → sugere mensagem personalizada que **espera a aprovação do vendedor** → alerta lead quente e fonte com falha.\n\n**Como ver rodando:** botão ▶ Executar do painel em http://localhost:8000 (uma execução por janela, na aba *Executions*) ou *Execute workflow* aqui.",
+        "width": 1620,
+        "height": 200
+      }
+    },
+    {
+      "id": "278d07e6-d5ad-5333-b197-fc78a207d13d",
+      "name": "Gatilhos",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -120
+      ],
+      "parameters": {
+        "content": "### Gatilhos\nAgendador real a cada 6 h, webhook do simulador ou execução manual. Todos caem no mesmo fluxo.",
+        "width": 420,
+        "height": 560,
+        "color": 7
+      }
+    },
+    {
+      "id": "4669d6d1-d879-5dfd-98e2-8882d3b65036",
+      "name": "A cada 6 horas",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -440,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "445628ac-353d-515c-a26c-5f7b9a6fbbce",
+      "name": "Simulador · janela de 6 h",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -440,
+        180
+      ],
+      "webhookId": "4aef0a30-01e2-5f8b-ae9a-ab7da2679e2b",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "prospeccao",
+        "responseMode": "lastNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "6f121a9e-684a-5222-ab21-5ea56d89ffa6",
+      "name": "Executar próxima janela",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -440,
+        360
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "553a4000-9a53-5abe-872e-ad778d03ee59",
+      "name": "0. Abrir janela de captação",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -160,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/abrir",
+        "options": {
+          "timeout": 120000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ciclo: ($json.body && $json.body.ciclo) || null }) }}"
+      }
+    },
+    {
+      "id": "39a3e7d5-b673-5427-8488-574e16914e37",
+      "name": "Janela pendente?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        120,
+        180
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "9b42bd1e-a75b-5980-a43f-c53b8cb5ba57",
+              "leftValue": "={{ $json.ciclo }}",
+              "rightValue": "",
+              "operator": {
+                "type": "number",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "478240dc-62ad-5f5d-a30d-2daca9a5c7a1",
+      "name": "Nada a processar",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        360,
+        380
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "c0e3bc73-5acb-5722-8da2-f939e7aa9d6c",
+      "name": "1. Captar fontes (retry + cursor)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        360,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de captação').item.json.ciclo }}/captar",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "id": "821c91d9-0839-54b7-b968-5fe291ecc145",
+      "name": "2. Deduplicar (idempotência)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        610,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de captação').item.json.ciclo }}/deduplicar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "ed82f1a4-45e3-585a-96f6-0eeb8e8050b1",
+      "name": "3. Enriquecer (CNPJ + cargo)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        860,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de captação').item.json.ciclo }}/enriquecer",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "e4698dd2-04cd-5c69-a1b0-e1ce314a9086",
+      "name": "4. Qualificar (nota 0-100 + RAG do ICP)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1110,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de captação').item.json.ciclo }}/qualificar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "41b1168d-ee2f-57d0-8fc0-ebef6f1b39b2",
+      "name": "5. Mensagem sugerida (guardrails)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1360,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de captação').item.json.ciclo }}/mensagens",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "68a72a70-75de-5192-8b84-8b9ed9671a43",
+      "name": "6. Fechar ciclo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1610,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de captação').item.json.ciclo }}/fechar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "40d58657-0b12-5378-a653-0f851144bb51",
+      "name": "Lead quente ou fonte com falha?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1860,
+        180
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "884fbec8-041f-5ebe-b266-e4e639c91f38",
+              "leftValue": "={{ $json.tem_alerta }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "225b2f46-a32b-5042-aa10-1e98f9f17cea",
+      "name": "7. Alertar vendedor (Slack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2120,
+        60
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/alertas/enviar",
+        "options": {
+          "timeout": 120000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ciclo: $json.ciclo }) }}"
+      }
+    },
+    {
+      "id": "01039b84-0bc5-57e2-b7c8-7fad91464eec",
+      "name": "Sem alerta neste ciclo",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        2120,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "9a596761-8098-53ca-8ba1-653d3e0997a1",
+      "name": "Humano",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1230,
+        380
+      ],
+      "parameters": {
+        "content": "### Humano no controle\nNenhuma mensagem é enviada pelo fluxo: ela entra na fila *contatar hoje* do painel e só vira contato depois que o vendedor aprova.",
+        "width": 520,
+        "height": 140,
+        "color": 5
+      }
+    },
+    {
+      "id": "a2f90715-1ecf-592b-af7c-7cc814bbb0a1",
+      "name": "LGPD",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        730,
+        380
+      ],
+      "parameters": {
+        "content": "### LGPD\nOpt-out (e-mail, domínio, nome + domínio) e concorrentes são barrados na qualificação, antes de qualquer mensagem.",
+        "width": 460,
+        "height": 140,
+        "color": 3
+      }
+    }
+  ],
+  "connections": {
+    "A cada 6 horas": {
+      "main": [
+        [
+          {
+            "node": "0. Abrir janela de captação",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simulador · janela de 6 h": {
+      "main": [
+        [
+          {
+            "node": "0. Abrir janela de captação",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Executar próxima janela": {
+      "main": [
+        [
+          {
+            "node": "0. Abrir janela de captação",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "0. Abrir janela de captação": {
+      "main": [
+        [
+          {
+            "node": "Janela pendente?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Janela pendente?": {
+      "main": [
+        [
+          {
+            "node": "1. Captar fontes (retry + cursor)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Nada a processar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Captar fontes (retry + cursor)": {
+      "main": [
+        [
+          {
+            "node": "2. Deduplicar (idempotência)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Deduplicar (idempotência)": {
+      "main": [
+        [
+          {
+            "node": "3. Enriquecer (CNPJ + cargo)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Enriquecer (CNPJ + cargo)": {
+      "main": [
+        [
+          {
+            "node": "4. Qualificar (nota 0-100 + RAG do ICP)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4. Qualificar (nota 0-100 + RAG do ICP)": {
+      "main": [
+        [
+          {
+            "node": "5. Mensagem sugerida (guardrails)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "5. Mensagem sugerida (guardrails)": {
+      "main": [
+        [
+          {
+            "node": "6. Fechar ciclo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "6. Fechar ciclo": {
+      "main": [
+        [
+          {
+            "node": "Lead quente ou fonte com falha?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lead quente ou fonte com falha?": {
+      "main": [
+        [
+          {
+            "node": "7. Alertar vendedor (Slack)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Sem alerta neste ciclo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo",
+    "saveManualExecutions": true,
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "errorWorkflow": "prospErros00001"
+  }
+}

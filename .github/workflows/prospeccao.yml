@@ -1,0 +1,59 @@
+# Prospecção diária: testes e avaliação (gate) → semana de captação 24 h (28 ciclos) → relatórios → publica o painel (GitHub Pages main:/docs).
+name: Prospecção de leads
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 10:00 UTC = 07:00 em Brasília (relatório diário antes do time de vendas começar)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prospeccao
+  cancel-in-progress: false
+
+jobs:
+  prospeccao:
+    runs-on: ubuntu-latest
+    env:
+      AMBIENTE: github-actions
+      MODO_IA: simulado                                     # troque por "auto" para o Claude reescrever as mensagens com o segredo abaixo
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # opcional
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}   # opcional: sem o segredo o alerta é simulado
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Testes (gate)
+        run: pytest
+
+      - name: Avaliação automática (gate)
+        run: python -m src.avaliacao --gate
+
+      - name: Executar prospecção
+        run: python -m src.prospeccao
+
+      - name: Publicar planilha, e-mail e logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: prospeccao
+          path: |
+            output/leads.xlsx
+            output/relatorios/
+            output/auditoria.jsonl
+            output/execucao.log
+
+      - name: Atualizar painel e relatórios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/resultado.json docs/index.html docs/relatorios
+          git diff --cached --quiet || (git commit -m "chore: resultado da prospecção diária" && git push)

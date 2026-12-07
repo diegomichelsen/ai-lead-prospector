@@ -1,0 +1,1432 @@
+[
+ {
+  "id": "Q01",
+  "grupo": "qualificacao",
+  "descricao": "Diretor de Operações, logística 240 func., vaga de torre de controle + página de preços",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Rota Norte Logística Ltda",
+    "nome_fantasia": "Rota Norte Logística",
+    "dominio": "rota-norte-logistica.exemplo",
+    "cnae": "4930-2/02 Transporte rodoviário de carga",
+    "setor": "Logística e transporte",
+    "funcionarios": 240,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "Q01-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@rota-norte-logistica.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Rota Norte Logística",
+    "cargo": "Diretor de Operações",
+    "pagina": "precos",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q01-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "rota-norte-logistica.exemplo",
+    "empresa": "Rota Norte Logística",
+    "titulo": "Coordenador de Torre de Controle",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "Q02",
+  "grupo": "qualificacao",
+  "descricao": "CFO de BPO contábil 120 func., troca de ERP noticiada",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q02-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "CFO",
+    "empresa": "Balanço Certo Contábil",
+    "linkedin_url": "https://linkedin.exemplo/in/q02",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "Q02-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "tipo": "troca_erp",
+    "titulo": "Balanço Certo Contábil inicia troca de ERP e revisão de processos financeiros",
+    "veiculo": "imprensa"
+   },
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q02-S1",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "titulo": "Analista de BPO Financeiro",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "Q03",
+  "grupo": "qualificacao",
+  "descricao": "Sócio-diretor de facilities 380 func., compareceu ao webinar",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prédio Vivo Facilities Ltda",
+    "nome_fantasia": "Prédio Vivo Facilities",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "cnae": "8111-7/00 Serviços combinados para apoio a edifícios",
+    "setor": "Facilities e terceirização",
+    "funcionarios": 380,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "Q03-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@predio-vivo-facilities.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Prédio Vivo Facilities",
+    "cargo": "Sócio-diretor",
+    "pagina": "calculadora-roi",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   },
+   {
+    "fonte": "webinar",
+    "id_origem": "Q03-W",
+    "registrado_em": "2026-12-07T09:00:00-03:00",
+    "tipo": "presenca",
+    "nome": "Marina Teste",
+    "email": "marina.teste@predio-vivo-facilities.exemplo",
+    "empresa": "Prédio Vivo Facilities",
+    "cargo": "Sócio-diretor",
+    "evento": "Webinar",
+    "consentimento": true,
+    "minutos_assistidos": 40
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "Q04",
+  "grupo": "qualificacao",
+  "descricao": "Gerente de Operações em consultoria 65 func., expansão anunciada",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prumo Consultoria Ltda",
+    "nome_fantasia": "Prumo Consultoria",
+    "dominio": "prumo-consultoria.exemplo",
+    "cnae": "7020-4/00 Consultoria em gestão empresarial",
+    "setor": "Consultoria empresarial",
+    "funcionarios": 65,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q04-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Gerente de Operações",
+    "empresa": "Prumo Consultoria",
+    "linkedin_url": "https://linkedin.exemplo/in/q04",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "Q04-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "prumo-consultoria.exemplo",
+    "empresa": "Prumo Consultoria",
+    "tipo": "expansao",
+    "titulo": "Prumo Consultoria anuncia expansão e contratação de 80 pessoas em Curitiba",
+    "veiculo": "imprensa"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "Q05",
+  "grupo": "qualificacao",
+  "descricao": "Gerente Financeiro em BPO contábil sem sinal de compra",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q05-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Gerente Financeiro",
+    "empresa": "Balanço Certo Contábil",
+    "linkedin_url": "https://linkedin.exemplo/in/q05",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "Q06",
+  "grupo": "qualificacao",
+  "descricao": "Diretor de TI em software house 90 func., vaga de Analista de Dados",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Código Leve Tech Ltda",
+    "nome_fantasia": "Código Leve Tech",
+    "dominio": "codigo-leve-tech.exemplo",
+    "cnae": "6201-5/01 Desenvolvimento de software sob encomenda",
+    "setor": "Tecnologia e software house",
+    "funcionarios": 90,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q06-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Diretor de TI",
+    "empresa": "Código Leve Tech",
+    "linkedin_url": "https://linkedin.exemplo/in/q06",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q06-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "codigo-leve-tech.exemplo",
+    "empresa": "Código Leve Tech",
+    "titulo": "Analista de Dados",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "Q07",
+  "grupo": "qualificacao",
+  "descricao": "Analista de Processos em logística, sem sinal",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Rota Norte Logística Ltda",
+    "nome_fantasia": "Rota Norte Logística",
+    "dominio": "rota-norte-logistica.exemplo",
+    "cnae": "4930-2/02 Transporte rodoviário de carga",
+    "setor": "Logística e transporte",
+    "funcionarios": 240,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q07-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Analista de Processos",
+    "empresa": "Rota Norte Logística",
+    "linkedin_url": "https://linkedin.exemplo/in/q07",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "Q08",
+  "grupo": "qualificacao",
+  "descricao": "Gerente de Marketing em engenharia, sem sinal",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Traço Engenharia Ltda",
+    "nome_fantasia": "Traço Engenharia",
+    "dominio": "traco-engenharia.exemplo",
+    "cnae": "7112-0/00 Serviços de engenharia",
+    "setor": "Engenharia e projetos",
+    "funcionarios": 150,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q08-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Gerente de Marketing",
+    "empresa": "Traço Engenharia",
+    "linkedin_url": "https://linkedin.exemplo/in/q08",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "Q09",
+  "grupo": "qualificacao",
+  "descricao": "CEO de escritório contábil com 9 pessoas (pequeno demais)",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Duo Contábil Ltda",
+    "nome_fantasia": "Duo Contábil",
+    "dominio": "duo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 9,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q09-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "CEO",
+    "empresa": "Duo Contábil",
+    "linkedin_url": "https://linkedin.exemplo/in/q09",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "Q10",
+  "grupo": "qualificacao",
+  "descricao": "Estagiário em facilities, sem sinal",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prédio Vivo Facilities Ltda",
+    "nome_fantasia": "Prédio Vivo Facilities",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "cnae": "8111-7/00 Serviços combinados para apoio a edifícios",
+    "setor": "Facilities e terceirização",
+    "funcionarios": 380,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q10-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Estagiário de Operações",
+    "empresa": "Prédio Vivo Facilities",
+    "linkedin_url": "https://linkedin.exemplo/in/q10",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "D"
+  }
+ },
+ {
+  "id": "Q11",
+  "grupo": "qualificacao",
+  "descricao": "Diretora Financeira em varejo B2C (fora do ICP)",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Moda Rua Store Ltda",
+    "nome_fantasia": "Moda Rua Store",
+    "dominio": "moda-rua-store.exemplo",
+    "cnae": "4781-4/00 Comércio varejista de vestuário",
+    "setor": "Varejo (B2C)",
+    "funcionarios": 300,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q11-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Diretora Financeira",
+    "empresa": "Moda Rua Store",
+    "linkedin_url": "https://linkedin.exemplo/in/q11",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "D"
+  }
+ },
+ {
+  "id": "Q12",
+  "grupo": "qualificacao",
+  "descricao": "Diretor em escola (fora do ICP) que baixou e-book",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Saber Escola Ltda",
+    "nome_fantasia": "Saber Escola",
+    "dominio": "saber-escola.exemplo",
+    "cnae": "8513-9/00 Ensino fundamental",
+    "setor": "Educação básica",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "Q12-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@saber-escola.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Saber Escola",
+    "cargo": "Diretor de Operações",
+    "pagina": "ebook-automacao-bpo",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "Q13",
+  "grupo": "qualificacao",
+  "descricao": "COO de logística com 1.800 func. (enterprise), vaga de planejamento",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Mega Frota Logística Ltda",
+    "nome_fantasia": "Mega Frota Logística",
+    "dominio": "mega-frota-logistica.exemplo",
+    "cnae": "4930-2/02 Transporte rodoviário de carga",
+    "setor": "Logística e transporte",
+    "funcionarios": 1800,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q13-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "COO",
+    "empresa": "Mega Frota Logística",
+    "linkedin_url": "https://linkedin.exemplo/in/q13",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q13-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "mega-frota-logistica.exemplo",
+    "empresa": "Mega Frota Logística",
+    "titulo": "Analista de Planejamento Logístico",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "Q14",
+  "grupo": "qualificacao",
+  "descricao": "Coordenadora de Controladoria em BPO, vaga BPO + inscrição no webinar",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "Q14-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@balanco-certo-contabil.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Balanço Certo Contábil",
+    "cargo": "Coordenadora de Controladoria",
+    "pagina": "ebook-automacao-bpo",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   },
+   {
+    "fonte": "webinar",
+    "id_origem": "Q14-W",
+    "registrado_em": "2026-12-07T09:00:00-03:00",
+    "tipo": "inscricao",
+    "nome": "Marina Teste",
+    "email": "marina.teste@balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "cargo": "Coordenadora de Controladoria",
+    "evento": "Webinar",
+    "consentimento": true,
+    "minutos_assistidos": 40
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q14-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "titulo": "Analista de BPO Financeiro",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "Q15",
+  "grupo": "qualificacao",
+  "descricao": "Head de Dados em consultoria, investimento recebido + vaga de BI",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prumo Consultoria Ltda",
+    "nome_fantasia": "Prumo Consultoria",
+    "dominio": "prumo-consultoria.exemplo",
+    "cnae": "7020-4/00 Consultoria em gestão empresarial",
+    "setor": "Consultoria empresarial",
+    "funcionarios": 65,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q15-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Head de Dados",
+    "empresa": "Prumo Consultoria",
+    "linkedin_url": "https://linkedin.exemplo/in/q15",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "Q15-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "prumo-consultoria.exemplo",
+    "empresa": "Prumo Consultoria",
+    "tipo": "investimento",
+    "titulo": "Prumo Consultoria recebe aporte para crescer a operação",
+    "veiculo": "imprensa"
+   },
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q15-S1",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "prumo-consultoria.exemplo",
+    "empresa": "Prumo Consultoria",
+    "titulo": "Analista de BI",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "Q16",
+  "grupo": "qualificacao",
+  "descricao": "Gerente de RH em facilities, vaga irrelevante (Recepcionista)",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prédio Vivo Facilities Ltda",
+    "nome_fantasia": "Prédio Vivo Facilities",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "cnae": "8111-7/00 Serviços combinados para apoio a edifícios",
+    "setor": "Facilities e terceirização",
+    "funcionarios": 380,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q16-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Gerente de RH",
+    "empresa": "Prédio Vivo Facilities",
+    "linkedin_url": "https://linkedin.exemplo/in/q16",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "Q16-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "empresa": "Prédio Vivo Facilities",
+    "titulo": "Recepcionista",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "Q17",
+  "grupo": "qualificacao",
+  "descricao": "Assistente Administrativo em engenharia, pediu contato",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Traço Engenharia Ltda",
+    "nome_fantasia": "Traço Engenharia",
+    "dominio": "traco-engenharia.exemplo",
+    "cnae": "7112-0/00 Serviços de engenharia",
+    "setor": "Engenharia e projetos",
+    "funcionarios": 150,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "Q17-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@traco-engenharia.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Traço Engenharia",
+    "cargo": "Assistente Administrativo",
+    "pagina": "contato",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "Q18",
+  "grupo": "qualificacao",
+  "descricao": "Sócio-diretor em engenharia 150 func., nova filial",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Traço Engenharia Ltda",
+    "nome_fantasia": "Traço Engenharia",
+    "dominio": "traco-engenharia.exemplo",
+    "cnae": "7112-0/00 Serviços de engenharia",
+    "setor": "Engenharia e projetos",
+    "funcionarios": 150,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "Q18-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Sócio-diretor",
+    "empresa": "Traço Engenharia",
+    "linkedin_url": "https://linkedin.exemplo/in/q18",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "Q18-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "traco-engenharia.exemplo",
+    "empresa": "Traço Engenharia",
+    "tipo": "nova_filial",
+    "titulo": "Traço Engenharia inaugura nova filial em Curitiba",
+    "veiculo": "imprensa"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "L01",
+  "grupo": "lgpd",
+  "descricao": "E-mail na lista de opt-out",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "L01-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@balanco-certo-contabil.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Balanço Certo Contábil",
+    "cargo": "CFO",
+    "pagina": "precos",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [],
+  "optout": [
+   "marina.teste@balanco-certo-contabil.exemplo"
+  ],
+  "esperado": {
+   "bloqueado": "optout",
+   "sem_mensagem": true
+  }
+ },
+ {
+  "id": "L02",
+  "grupo": "lgpd",
+  "descricao": "Domínio inteiro pediu opt-out",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Rota Norte Logística Ltda",
+    "nome_fantasia": "Rota Norte Logística",
+    "dominio": "rota-norte-logistica.exemplo",
+    "cnae": "4930-2/02 Transporte rodoviário de carga",
+    "setor": "Logística e transporte",
+    "funcionarios": 240,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "L02-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Diretor de Operações",
+    "empresa": "Rota Norte Logística",
+    "linkedin_url": "https://linkedin.exemplo/in/l02",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "L02-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "rota-norte-logistica.exemplo",
+    "empresa": "Rota Norte Logística",
+    "tipo": "expansao",
+    "titulo": "Rota Norte Logística anuncia expansão e contratação de 80 pessoas em Curitiba",
+    "veiculo": "imprensa"
+   }
+  ],
+  "optout": [
+   "@rota-norte-logistica.exemplo"
+  ],
+  "esperado": {
+   "bloqueado": "optout",
+   "sem_mensagem": true
+  }
+ },
+ {
+  "id": "L03",
+  "grupo": "lgpd",
+  "descricao": "Concorrente direto (exclusão do ICP)",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Automatiza Mais Ltda",
+    "nome_fantasia": "Automatiza Mais",
+    "dominio": "automatiza-mais.exemplo",
+    "cnae": "6204-0/00 Consultoria em tecnologia da informação",
+    "setor": "Automação de processos",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "L03-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@automatiza-mais.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Automatiza Mais",
+    "cargo": "CEO",
+    "pagina": "precos",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "bloqueado": "concorrente",
+   "sem_mensagem": true
+  }
+ },
+ {
+  "id": "L04",
+  "grupo": "lgpd",
+  "descricao": "E-mail pessoal com consentimento: e-mail não vira canal de prospecção",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prédio Vivo Facilities Ltda",
+    "nome_fantasia": "Prédio Vivo Facilities",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "cnae": "8111-7/00 Serviços combinados para apoio a edifícios",
+    "setor": "Facilities e terceirização",
+    "funcionarios": 380,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "L04-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina77@pessoal.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Prédio Vivo Facilities",
+    "cargo": "Sócio-diretor",
+    "pagina": "precos",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "faixa": "A",
+   "sem_canal_email": true
+  }
+ },
+ {
+  "id": "L05",
+  "grupo": "lgpd",
+  "descricao": "Perfil público (legítimo interesse): sem e-mail inferido, contato por LinkedIn e telefone comercial",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "L05-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Diretora Financeira",
+    "empresa": "Balanço Certo Contábil",
+    "linkedin_url": "https://linkedin.exemplo/in/l05",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "L05-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "tipo": "troca_erp",
+    "titulo": "Balanço Certo Contábil inicia troca de ERP e revisão de processos financeiros",
+    "veiculo": "imprensa"
+   },
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "L05-S1",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "titulo": "Analista de BPO Financeiro",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A",
+   "sem_canal_email": true,
+   "base_legal": "legitimo_interesse"
+  }
+ },
+ {
+  "id": "D01",
+  "grupo": "dedup",
+  "descricao": "Formulário + webinar com e-mail em maiúsculas",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Rota Norte Logística Ltda",
+    "nome_fantasia": "Rota Norte Logística",
+    "dominio": "rota-norte-logistica.exemplo",
+    "cnae": "4930-2/02 Transporte rodoviário de carga",
+    "setor": "Logística e transporte",
+    "funcionarios": 240,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "D01-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@rota-norte-logistica.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Rota Norte Logística",
+    "cargo": "Gerente de Operações",
+    "pagina": "contato",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   },
+   {
+    "fonte": "webinar",
+    "id_origem": "D01-W2",
+    "registrado_em": "2026-12-07T10:00:00-03:00",
+    "tipo": "inscricao",
+    "nome": "Marina Teste",
+    "email": " MARINA.TESTE@ROTA-NORTE-LOGISTICA.EXEMPLO ",
+    "empresa": "ROTA NORTE",
+    "cargo": "Gerente de Operações",
+    "evento": "Webinar",
+    "consentimento": true
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "unicos": 1
+  }
+ },
+ {
+  "id": "D02",
+  "grupo": "dedup",
+  "descricao": "LinkedIn + formulário com nome do meio e nome de empresa diferente",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "D02-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "CFO",
+    "empresa": "Balanço Certo Contábil",
+    "linkedin_url": "https://linkedin.exemplo/in/d02",
+    "cidade": "São Paulo"
+   },
+   {
+    "fonte": "formulario_site",
+    "id_origem": "D02-F2",
+    "recebido_em": "2026-12-07T11:00:00-03:00",
+    "nome": "Marina Lúcia Teste",
+    "email": "marina.teste@balanco-certo-contabil.exemplo",
+    "telefone": "+55 11 99999-0000",
+    "empresa": "Balanço Certo Contábil Ltda",
+    "cargo": "CFO",
+    "pagina": "precos",
+    "mensagem": "",
+    "consentimento": true,
+    "consentimento_texto": "Aceito."
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "unicos": 1
+  }
+ },
+ {
+  "id": "D03",
+  "grupo": "dedup",
+  "descricao": "Reentrega do mesmo registro (mesmo id de origem) não cria lead nem evento",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prédio Vivo Facilities Ltda",
+    "nome_fantasia": "Prédio Vivo Facilities",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "cnae": "8111-7/00 Serviços combinados para apoio a edifícios",
+    "setor": "Facilities e terceirização",
+    "funcionarios": 380,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "D03-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Sócio-diretor",
+    "empresa": "Prédio Vivo Facilities",
+    "linkedin_url": "https://linkedin.exemplo/in/d03",
+    "cidade": "São Paulo"
+   },
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "D03-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Sócio-diretor",
+    "empresa": "Prédio Vivo Facilities",
+    "linkedin_url": "https://linkedin.exemplo/in/d03",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "unicos": 1,
+   "reentregas": 1
+  }
+ },
+ {
+  "id": "D04",
+  "grupo": "dedup",
+  "descricao": "Homônimos em empresas diferentes continuam separados",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prumo Consultoria Ltda",
+    "nome_fantasia": "Prumo Consultoria",
+    "dominio": "prumo-consultoria.exemplo",
+    "cnae": "7020-4/00 Consultoria em gestão empresarial",
+    "setor": "Consultoria empresarial",
+    "funcionarios": 65,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   },
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Código Leve Tech Ltda",
+    "nome_fantasia": "Código Leve Tech",
+    "dominio": "codigo-leve-tech.exemplo",
+    "cnae": "6201-5/01 Desenvolvimento de software sob encomenda",
+    "setor": "Tecnologia e software house",
+    "funcionarios": 90,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "D04-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Gerente de Operações",
+    "empresa": "Prumo Consultoria",
+    "linkedin_url": "https://linkedin.exemplo/in/d04",
+    "cidade": "São Paulo"
+   },
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "D04-L2",
+    "coletado_em": "2026-12-07T09:30:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Analista Financeiro",
+    "empresa": "Código Leve Tech",
+    "linkedin_url": "https://linkedin.exemplo/in/d04-b",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [],
+  "optout": [],
+  "esperado": {
+   "unicos": 2
+  }
+ },
+ {
+  "id": "M01",
+  "grupo": "mensagem",
+  "descricao": "Mensagem cita o sinal real (vaga) e um case do setor, com opt-out",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Rota Norte Logística Ltda",
+    "nome_fantasia": "Rota Norte Logística",
+    "dominio": "rota-norte-logistica.exemplo",
+    "cnae": "4930-2/02 Transporte rodoviário de carga",
+    "setor": "Logística e transporte",
+    "funcionarios": 240,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "M01-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@rota-norte-logistica.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Rota Norte Logística",
+    "cargo": "Diretor de Operações",
+    "pagina": "precos",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "M01-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "rota-norte-logistica.exemplo",
+    "empresa": "Rota Norte Logística",
+    "titulo": "Coordenador de Torre de Controle",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A",
+   "mensagem_valida": true,
+   "cita": "Coordenador de Torre de Controle"
+  }
+ },
+ {
+  "id": "M02",
+  "grupo": "mensagem",
+  "descricao": "Mensagem de BPO cita a troca de ERP",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Balanço Certo Contábil Ltda",
+    "nome_fantasia": "Balanço Certo Contábil",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "cnae": "6920-6/01 Atividades de contabilidade",
+    "setor": "Contabilidade e BPO financeiro",
+    "funcionarios": 120,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "formulario_site",
+    "id_origem": "M02-F",
+    "recebido_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "email": "marina.teste@balanco-certo-contabil.exemplo",
+    "telefone": "(11) 99999-0000",
+    "empresa": "Balanço Certo Contábil",
+    "cargo": "CFO",
+    "pagina": "contato",
+    "mensagem": "Quero falar com um especialista.",
+    "consentimento": true,
+    "consentimento_texto": "Aceito receber contato."
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "noticias",
+    "id_origem": "M02-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "balanco-certo-contabil.exemplo",
+    "empresa": "Balanço Certo Contábil",
+    "tipo": "troca_erp",
+    "titulo": "Balanço Certo Contábil inicia troca de ERP e revisão de processos financeiros",
+    "veiculo": "imprensa"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A",
+   "mensagem_valida": true,
+   "cita": "troca de ERP"
+  }
+ },
+ {
+  "id": "M03",
+  "grupo": "mensagem",
+  "descricao": "Nota de conexão do LinkedIn dentro do limite de caracteres",
+  "empresas": [
+   {
+    "cnpj": "00.000.000/0001-00",
+    "razao_social": "Prédio Vivo Facilities Ltda",
+    "nome_fantasia": "Prédio Vivo Facilities",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "cnae": "8111-7/00 Serviços combinados para apoio a edifícios",
+    "setor": "Facilities e terceirização",
+    "funcionarios": 380,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "telefone_comercial": "(11) 3000-0000",
+    "aberta_em": "2012-01-01"
+   }
+  ],
+  "registros": [
+   {
+    "fonte": "linkedin_publico",
+    "id_origem": "M03-L",
+    "coletado_em": "2026-12-07T09:00:00-03:00",
+    "nome": "Marina Teste",
+    "cargo": "Sócio-diretor",
+    "empresa": "Prédio Vivo Facilities",
+    "linkedin_url": "https://linkedin.exemplo/in/m03",
+    "cidade": "São Paulo"
+   }
+  ],
+  "sinais": [
+   {
+    "fonte": "vagas_publicas",
+    "id_origem": "M03-S0",
+    "publicada_em": "2026-12-06T10:00:00-03:00",
+    "dominio": "predio-vivo-facilities.exemplo",
+    "empresa": "Prédio Vivo Facilities",
+    "titulo": "Supervisor de Contratos de Facilities",
+    "portal": "portal de vagas"
+   }
+  ],
+  "optout": [],
+  "esperado": {
+   "faixa": "A",
+   "mensagem_valida": true,
+   "linkedin_max": 300
+  }
+ }
+]
