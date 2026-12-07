@@ -1,19 +1,19 @@
-# Oferta · Vértice Automação (empresa fictícia)
+# Oferta · Contábil Prisma (escritório fictício)
 
-## Automação de BPO financeiro
-Automatizamos conciliação bancária, contas a pagar e fechamento mensal de escritórios contábeis e BPOs financeiros. O time deixa de digitar e passa a revisar exceções.
+## Contabilidade para o Simples Nacional
+Cuidamos da apuração do DAS, das obrigações acessórias e do balanço da sua empresa no Simples Nacional, a partir de R$ 389 por mês. Todo mês o sócio recebe um resumo com os impostos pagos e os próximos prazos.
 
-## Torre de controle logística
-Integramos TMS, rastreamento e ERP numa torre de controle com alertas de atraso e ocorrência. A operação enxerga cada entrega em tempo real e age antes do cliente reclamar.
+## Planejamento tributário
+Comparamos Simples Nacional, Lucro Presumido e Lucro Real com os números reais da empresa antes da virada do ano. A mudança de regime só é feita quando o estudo mostra economia de impostos.
 
-## Gestão de contratos de facilities
-Centralizamos medições, ordens de serviço e faturamento por contrato de facilities. O gestor sabe a margem de cada contrato sem esperar o fechamento.
+## Departamento pessoal e folha
+Fazemos folha de pagamento, admissões, férias, rescisões e eSocial por R$ 45 por funcionário ao mês. O gestor aprova a folha pelo celular e a equipe recebe o holerite digital.
 
-## Operação de consultoria
-Automatizamos alocação de equipe, apontamento de horas e faturamento de projetos de consultoria. O sócio acompanha margem por projeto toda semana.
+## Troca de contador
+Assumimos a contabilidade do escritório anterior em até 30 dias, com conferência dos últimos 12 meses de obrigações. A empresa não fica nenhum mês sem entregar declaração.
 
-## Dados e BI gerenciado
-Montamos e operamos o BI da empresa com dados do ERP e das planilhas, com indicadores atualizados todo dia. A diretoria decide com números do dia anterior, sem montar relatório à mão.
+## Abertura e regularização de empresa
+Abrimos o CNPJ de novas unidades, fazemos o enquadramento no regime certo e regularizamos pendências na Receita e na prefeitura. O empreendedor acompanha cada etapa por um painel.
 
-## Integração com ERP
-Conectamos o ERP novo aos sistemas legados durante a troca, com testes e conciliação automática. A migração acontece sem parar o faturamento.
+## BPO financeiro para pequenas empresas
+Cuidamos de contas a pagar, contas a receber e conciliação bancária da empresa. O dono vê o caixa do dia anterior sem montar planilha.

@@ -1,19 +1,19 @@
 # Cases de clientes (fictícios, para a demonstração)
 
-## Case contabilidade e BPO financeiro
-Um BPO financeiro com 140 colaboradores reduziu em 62% o tempo de fechamento mensal depois de automatizar a conciliação bancária. A equipe passou a atender 30% mais clientes sem novas contratações.
+## Case clínicas e consultórios
+Uma clínica odontológica com 18 funcionários mudou de regime depois do planejamento tributário. A carga de impostos caiu 23% no primeiro ano.
 
-## Case logística e transporte
-Uma transportadora com 310 funcionários reduziu em 41% as ocorrências de atraso com a torre de controle integrada ao TMS. O tempo de resposta a ocorrências caiu de 4 horas para 25 minutos.
+## Case comércio varejista
+Uma rede de 3 lojas de roupas com 26 funcionários trocou de contador e passou a receber a folha e o DAS sempre até o dia 5. As multas por atraso de obrigação zeraram em 6 meses.
 
-## Case facilities e terceirização
-Uma empresa de facilities com 420 colaboradores passou a medir a margem de 85 contratos toda semana. O faturamento das medições ficou 9 dias mais rápido.
+## Case restaurantes e alimentação
+Um restaurante com 32 funcionários terceirizou a folha e o departamento pessoal. O tempo do sócio com rotina administrativa caiu de 10 para 2 horas por semana.
 
-## Case consultoria empresarial
-Uma consultoria com 70 consultores automatizou o apontamento de horas e o faturamento de projetos. A margem por projeto passou a ser revisada toda semana, e o atraso de faturamento caiu 70%.
+## Case agências e serviços digitais
+Uma agência digital com 14 pessoas revisou o Fator R e passou a recolher pelo Anexo III do Simples. A economia foi de R$ 4.200 por mês em impostos.
 
-## Case tecnologia e serviços
-Uma software house com 95 pessoas automatizou o faturamento de contratos recorrentes e o BI de squads. O fechamento financeiro passou de 8 para 3 dias.
+## Case indústria e construção
+Uma pequena indústria de móveis com 45 funcionários passou a receber o fechamento mensal com DRE até o dia 10. O sócio começou a definir preço pela margem real de cada linha.
 
-## Case engenharia e projetos
-Uma empresa de engenharia com 160 funcionários integrou medições de obra ao ERP. O ciclo entre medição e faturamento caiu de 12 para 4 dias.
+## Case transporte e entregas
+Uma transportadora com 40 motoristas organizou o eSocial e as horas extras na folha. Os passivos trabalhistas apontados na auditoria caíram 60%.

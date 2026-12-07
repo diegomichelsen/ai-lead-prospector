@@ -2,7 +2,7 @@
 Enriquecimento: empresa (dados abertos de CNPJ), cargo (senioridade e área) e canais de contato.
 
 - A empresa é achada pelo domínio do e-mail corporativo ou pelo nome escrito pela pessoa
-  ("Grupo VALIX Contábil Ltda" → "Valix Contábil"), comparando o núcleo do nome sem sufixos.
+  ("Grupo VALIX Clínica Ltda" → "Valix Clínica"), comparando o núcleo do nome sem sufixos.
 - Senioridade e área saem do texto do cargo (sem lista fechada: "Head de Ops & Finance" funciona).
 - Canais respeitam a base legal: consentimento libera e-mail e celular informados; legítimo
   interesse libera só LinkedIn e telefone comercial da empresa (nunca inferimos e-mail pessoal).
@@ -12,19 +12,20 @@ from __future__ import annotations
 
 from src.texto import dominio_email, nucleo_empresa, palavras
 
-SETORES_PRIORITARIOS = {"Contabilidade e BPO financeiro", "Logística e transporte", "Facilities e terceirização", "Consultoria empresarial"}
-SETORES_SECUNDARIOS = {"Tecnologia e software house", "Agência de marketing B2B", "Engenharia e projetos", "Saúde ocupacional", "Jurídico empresarial"}
-SETORES_CONCORRENTES = {"Automação de processos"}
+SETORES_PRIORITARIOS = {"Clínicas e consultórios", "Comércio varejista", "Restaurantes e alimentação", "Agências e serviços digitais"}
+SETORES_SECUNDARIOS = {"Indústria de pequeno porte", "Construção e reformas", "Transporte e entregas", "Educação e cursos livres", "Academias e bem-estar"}
+SETORES_CONCORRENTES = {"Serviços contábeis"}
 DOMINIOS_PESSOAIS = {"gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.br", "icloud.com", "uol.com.br", "bol.com.br", "pessoal.exemplo"}
 
-C_LEVEL = {"ceo", "cfo", "coo", "cto", "cio", "socio", "socia", "diretor", "diretora", "presidente", "fundador", "fundadora", "founder", "owner", "vp"}
+C_LEVEL = {"ceo", "cfo", "coo", "cto", "cio", "socio", "socia", "diretor", "diretora", "presidente", "fundador", "fundadora", "founder", "owner", "vp",
+           "proprietario", "proprietaria", "dono", "dona"}
 GESTAO = {"gerente", "head", "coordenador", "coordenadora", "supervisor", "supervisora", "lider", "manager"}
 APOIO = {"estagiario", "estagiaria", "assistente", "auxiliar", "aprendiz", "trainee", "estudante"}
 ANALISTA = {"analista", "especialista", "consultor", "consultora", "engenheiro", "engenheira", "desenvolvedor", "desenvolvedora"}
-AREA_PERIFERICA = {"marketing", "rh", "recursos", "humanos", "comercial", "vendas", "pessoas", "comunicacao"}
+AREA_PERIFERICA = {"marketing", "comercial", "vendas", "comunicacao"}
 AREAS = [("financeiro", {"financeiro", "financeira", "cfo", "controladoria", "contabil", "fiscal", "tesouraria", "finance"}),
-         ("tecnologia", {"ti", "tecnologia", "dados", "bi", "cto", "cio", "sistemas", "data"}),
-         ("operações", {"operacoes", "operacao", "coo", "processos", "logistica", "ops", "facilities", "contratos"})]
+         ("pessoal", {"rh", "pessoal", "dp", "folha", "recursos", "humanos", "pessoas"}),
+         ("administrativo", {"administrativo", "administrativa", "operacoes", "operacao", "coo", "loja", "processos", "unidade"})]
 
 
 def grupo_setor(setor: str | None) -> str:
@@ -42,15 +43,13 @@ def grupo_setor(setor: str | None) -> str:
 def porte(funcionarios: int | None) -> str:
     if not funcionarios:
         return "desconhecido"
-    if funcionarios < 20:
-        return "micro (<20)"
+    if funcionarios < 5:
+        return "micro (até 4)"
     if funcionarios < 50:
-        return "pequena (20-49)"
-    if funcionarios <= 500:
-        return "média (50-500)"
-    if funcionarios <= 1000:
-        return "média-grande (501-1.000)"
-    return "grande (>1.000)"
+        return "pequena (5-49)"
+    if funcionarios < 150:
+        return "média (50-149)"
+    return "média-grande (150+)"
 
 
 def classificar_cargo(cargo: str | None) -> dict:

@@ -1,812 +1,839 @@
 [
  {
-  "id_origem": "L-0015",
+  "id_origem": "L-0013",
   "coletado_em": "2026-12-01T06:11:57-03:00",
-  "nome": "Isabela Nunes",
-  "cargo": "Diretora de Operações",
-  "empresa": "PELLIX CONSULTORIA",
-  "linkedin_url": "https://linkedin.exemplo/in/isabela-nunes-8222",
-  "cidade": "Goiânia"
+  "nome": "Felipe Martins",
+  "cargo": "Sócio-administrador",
+  "empresa": "MARQIA STORE",
+  "linkedin_url": "https://linkedin.exemplo/in/felipe-martins-9431",
+  "cidade": "Curitiba"
  },
  {
-  "id_origem": "L-0039",
+  "id_origem": "L-0037",
   "coletado_em": "2026-12-01T07:08:56-03:00",
-  "nome": "Carla Martins",
-  "cargo": "Analista Financeira",
-  "empresa": "Lumiis",
-  "linkedin_url": "https://linkedin.exemplo/in/carla-martins-3492",
-  "cidade": "Florianópolis"
+  "nome": "Vinícius Araújo",
+  "cargo": "Gerente Financeiro",
+  "empresa": "Tavra",
+  "linkedin_url": "https://linkedin.exemplo/in/vinicius-araujo-7971",
+  "cidade": "São Paulo"
  },
  {
-  "id_origem": "L-0044",
+  "id_origem": "L-0042",
   "coletado_em": "2026-12-01T08:21:51-03:00",
-  "nome": "Helena Lima",
-  "cargo": "Sócia-diretora",
-  "empresa": "ULMUS COMUNICAÇÃO",
-  "linkedin_url": "https://linkedin.exemplo/in/helena-lima-8075",
+  "nome": "Isabela Teixeira",
+  "cargo": "Sócia-administradora",
+  "empresa": "ONDARANE DIGITAL",
+  "linkedin_url": "https://linkedin.exemplo/in/isabela-teixeira-1422",
+  "cidade": "Curitiba"
+ },
+ {
+  "id_origem": "L-0085",
+  "coletado_em": "2026-12-01T08:26:29-03:00",
+  "nome": "Juliana Mendes",
+  "cargo": "Gerente Financeira",
+  "empresa": "Grupo Torus Fitness",
+  "linkedin_url": "https://linkedin.exemplo/in/juliana-mendes-8381",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0079",
+  "coletado_em": "2026-12-01T08:47:38-03:00",
+  "nome": "André Costa",
+  "cargo": "Coordenador Administrativo",
+  "empresa": "Pella",
+  "linkedin_url": "https://linkedin.exemplo/in/andre-costa-7171",
   "cidade": "Goiânia"
  },
  {
   "id_origem": "L-0087",
-  "coletado_em": "2026-12-01T08:26:29-03:00",
-  "nome": "Gabriela Cardoso",
-  "cargo": "Analista de Marketing",
-  "empresa": "Grupo Lumiis Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/gabriela-cardoso-7717",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0081",
-  "coletado_em": "2026-12-01T08:47:38-03:00",
-  "nome": "Natália Cardoso",
-  "cargo": "Gerente de Operações",
-  "empresa": "Aureo",
-  "linkedin_url": "https://linkedin.exemplo/in/natalia-cardoso-1845",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0089",
   "coletado_em": "2026-12-01T09:04:02-03:00",
-  "nome": "Aline Souza",
-  "cargo": "Sócia-diretora",
-  "empresa": "ONDARANE CONSULTORIA",
-  "linkedin_url": "https://linkedin.exemplo/in/aline-souza-3063",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0048",
-  "coletado_em": "2026-12-01T10:07:26-03:00",
-  "nome": "Juliana Monteiro",
-  "cargo": "Head de Operações",
-  "empresa": "Grupo Pellix Consultoria",
-  "linkedin_url": "https://linkedin.exemplo/in/juliana-monteiro-9837",
-  "cidade": "Goiânia"
- },
- {
-  "id_origem": "L-0079",
-  "coletado_em": "2026-12-01T10:25:43-03:00",
-  "nome": "Sabrina Ribeiro",
-  "cargo": "Diretora de Operações",
-  "empresa": "Grupo Vala Contábil",
-  "linkedin_url": "https://linkedin.exemplo/in/sabrina-ribeiro-2958",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0038",
-  "coletado_em": "2026-12-01T10:38:56-03:00",
-  "nome": "Marcelo Moreira",
-  "cargo": "Coordenador de Controladoria",
-  "empresa": "LUMIEO LOGÍSTICA",
-  "linkedin_url": "https://linkedin.exemplo/in/marcelo-moreira-3973",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0037",
-  "coletado_em": "2026-12-01T11:29:15-03:00",
-  "nome": "Isabela Teixeira",
-  "cargo": "COO",
-  "empresa": "Aurar Consultoria Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/isabela-teixeira-1422",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0004",
-  "coletado_em": "2026-12-01T12:27:38-03:00",
-  "nome": "Rafael Rocha",
-  "cargo": "Head de Dados",
-  "empresa": "Fenum Advogados Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/rafael-rocha-7484",
-  "cidade": "São Paulo"
- },
- {
-  "id_origem": "L-0051",
-  "coletado_em": "2026-12-01T12:33:40-03:00",
-  "nome": "Rodrigo Costa",
-  "cargo": "Analista de Processos",
-  "empresa": "Grupo Valia Escola",
-  "linkedin_url": "https://linkedin.exemplo/in/rodrigo-costa-7937",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0063",
-  "coletado_em": "2026-12-01T14:37:15-03:00",
-  "nome": "Caio Monteiro",
-  "cargo": "Sócio-diretor",
-  "empresa": "Marqeo Comunicação Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/caio-monteiro-6761",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0045",
-  "coletado_em": "2026-12-01T19:08:20-03:00",
-  "nome": "Sabrina Correia",
-  "cargo": "Gerente de Operações",
-  "empresa": "Grupo Valis Consultoria",
-  "linkedin_url": "https://linkedin.exemplo/in/sabrina-correia-4830",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0042",
-  "coletado_em": "2026-12-01T22:25:23-03:00",
-  "nome": "Otávio Lima",
-  "cargo": "Especialista em BI",
-  "empresa": "Aurar",
-  "linkedin_url": "https://linkedin.exemplo/in/otavio-lima-4817",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0090",
-  "coletado_em": "2026-12-01T23:59:57-03:00",
-  "nome": "Felipe Ribeiro",
-  "cargo": "Assistente Administrativo",
-  "empresa": "Ulmis Logística",
-  "linkedin_url": "https://linkedin.exemplo/in/felipe-ribeiro-2924",
-  "cidade": "Rio de Janeiro"
- },
- {
-  "id_origem": "L-0067",
-  "coletado_em": "2026-12-02T05:49:05-03:00",
-  "nome": "João Lima",
-  "cargo": "Gerente Financeiro",
-  "empresa": "Grupo Lumiar Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/joao-lima-7512",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0031",
-  "coletado_em": "2026-12-02T06:03:10-03:00",
-  "nome": "Aline Cardoso",
-  "cargo": "Analista Financeira",
-  "empresa": "KORAR FACILITIES",
-  "linkedin_url": "https://linkedin.exemplo/in/aline-cardoso-5526",
-  "cidade": "São Paulo"
- },
- {
-  "id_origem": "L-0023",
-  "coletado_em": "2026-12-02T08:59:45-03:00",
-  "nome": "Paulo Campos",
-  "cargo": "Gerente de RH",
-  "empresa": "Korora Escola Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/paulo-campos-7731",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0058",
-  "coletado_em": "2026-12-02T09:35:19-03:00",
-  "nome": "Gabriela Freitas",
-  "cargo": "Gerente de Operações",
-  "empresa": "Ondarane Consultoria Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/gabriela-freitas-7523",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0014",
-  "coletado_em": "2026-12-02T12:39:18-03:00",
-  "nome": "Igor Dias",
-  "cargo": "Sócio-diretor",
-  "empresa": "DEXORA LOGÍSTICA",
-  "linkedin_url": "https://linkedin.exemplo/in/igor-dias-6280",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0013",
-  "coletado_em": "2026-12-02T13:58:35-03:00",
-  "nome": "Fábio Gomes",
-  "cargo": "Diretor Financeiro",
-  "empresa": "Toron Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/fabio-gomes-2747",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0086",
-  "coletado_em": "2026-12-02T14:05:57-03:00",
-  "nome": "Carla Vieira",
-  "cargo": "Gerente de Operações",
-  "empresa": "Grupo Torix Consultoria",
-  "linkedin_url": "https://linkedin.exemplo/in/carla-vieira-4868",
-  "cidade": "Rio de Janeiro"
- },
- {
-  "id_origem": "L-0029",
-  "coletado_em": "2026-12-02T14:39:40-03:00",
-  "nome": "Beatriz Martins",
-  "cargo": "Analista de Marketing",
-  "empresa": "Selvis Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/beatriz-martins-1042",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0061",
-  "coletado_em": "2026-12-02T15:22:59-03:00",
-  "nome": "Juliana Batista",
-  "cargo": "Analista de Marketing",
-  "empresa": "ITARON ENGENHARIA",
-  "linkedin_url": "https://linkedin.exemplo/in/juliana-batista-3549",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0001",
-  "coletado_em": "2026-12-02T16:12:18-03:00",
-  "nome": "Patrícia Cardoso",
-  "cargo": "Gerente de TI",
-  "empresa": "Fenus",
-  "linkedin_url": "https://linkedin.exemplo/in/patricia-cardoso-7505",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0056",
-  "coletado_em": "2026-12-02T19:21:34-03:00",
-  "nome": "Isabela Barbosa",
-  "cargo": "Gerente Financeira",
-  "empresa": "Torix",
-  "linkedin_url": "https://linkedin.exemplo/in/isabela-barbosa-3531",
-  "cidade": "Rio de Janeiro"
- },
- {
-  "id_origem": "L-0022",
-  "coletado_em": "2026-12-02T21:27:32-03:00",
-  "nome": "Felipe Martins",
-  "cargo": "Gerente de Marketing",
-  "empresa": "Lumiar Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/felipe-martins-6188",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0036",
-  "coletado_em": "2026-12-02T23:29:31-03:00",
-  "nome": "Marcelo Carvalho",
-  "cargo": "Analista de Processos",
-  "empresa": "Ravane",
-  "linkedin_url": "https://linkedin.exemplo/in/marcelo-carvalho-6751",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0005",
-  "coletado_em": "2026-12-03T06:42:18-03:00",
-  "nome": "Larissa Ferreira",
-  "cargo": "Sócia-diretora",
-  "empresa": "Lumiix",
-  "linkedin_url": "https://linkedin.exemplo/in/larissa-ferreira-9153",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0076",
-  "coletado_em": "2026-12-03T07:08:30-03:00",
-  "nome": "Helena Souza",
-  "cargo": "Coordenadora de Processos",
-  "empresa": "Valis",
-  "linkedin_url": "https://linkedin.exemplo/in/helena-souza-2035",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0034",
-  "coletado_em": "2026-12-03T08:03:18-03:00",
-  "nome": "Bruno Oliveira",
-  "cargo": "Assistente Administrativo",
-  "empresa": "SELVIX TECH",
-  "linkedin_url": "https://linkedin.exemplo/in/bruno-oliveira-2768",
+  "nome": "Marcelo Oliveira",
+  "cargo": "Sócio-administrador",
+  "empresa": "ONDARIA CLÍNICA",
+  "linkedin_url": "https://linkedin.exemplo/in/marcelo-oliveira-2070",
   "cidade": "Campinas"
  },
  {
-  "id_origem": "L-0043",
-  "coletado_em": "2026-12-03T08:38:32-03:00",
-  "nome": "Fábio Vieira",
-  "cargo": "Gerente de Operações",
-  "empresa": "VALIS CONSULTORIA",
-  "linkedin_url": "https://linkedin.exemplo/in/fabio-vieira-3290",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0074",
-  "coletado_em": "2026-12-03T10:43:48-03:00",
-  "nome": "Aline Campos",
-  "cargo": "CFO",
-  "empresa": "Ulmum Logística Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/aline-campos-1224",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0053",
-  "coletado_em": "2026-12-03T11:26:44-03:00",
-  "nome": "Tatiane Batista",
-  "cargo": "Gerente de TI",
-  "empresa": "Itarus Advogados Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/tatiane-batista-3473",
-  "cidade": "Rio de Janeiro"
- },
- {
-  "id_origem": "L-0011",
-  "coletado_em": "2026-12-03T11:28:48-03:00",
-  "nome": "Henrique Nunes",
-  "cargo": "Coordenador de Processos",
-  "empresa": "Norveo Comunicação",
-  "linkedin_url": "https://linkedin.exemplo/in/henrique-nunes-8398",
+  "id_origem": "L-0046",
+  "coletado_em": "2026-12-01T10:07:26-03:00",
+  "nome": "Carla Gomes",
+  "cargo": "Assistente Administrativa",
+  "empresa": "Grupo Tavrent Digital",
+  "linkedin_url": "https://linkedin.exemplo/in/carla-gomes-4846",
   "cidade": "São Paulo"
  },
  {
   "id_origem": "L-0077",
-  "coletado_em": "2026-12-03T12:17:21-03:00",
-  "nome": "Gustavo Ferreira",
-  "cargo": "Gerente de Operações",
-  "empresa": "Koreo",
-  "linkedin_url": "https://linkedin.exemplo/in/gustavo-ferreira-5494",
-  "cidade": "São Paulo"
- },
- {
-  "id_origem": "L-0041",
-  "coletado_em": "2026-12-03T12:35:17-03:00",
-  "nome": "Leonardo Oliveira",
-  "cargo": "CFO",
-  "empresa": "Grupo Caelane Saúde Ocupacional",
-  "linkedin_url": "https://linkedin.exemplo/in/leonardo-oliveira-4349",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0040",
-  "coletado_em": "2026-12-03T14:12:23-03:00",
-  "nome": "Paulo Costa",
-  "cargo": "Head de Dados",
-  "empresa": "Grupo Korora Escola",
-  "linkedin_url": "https://linkedin.exemplo/in/paulo-costa-3962",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0033",
-  "coletado_em": "2026-12-03T14:20:15-03:00",
-  "nome": "Aline Gomes",
-  "cargo": "Assistente Administrativa",
-  "empresa": "KOREO CONTÁBIL",
-  "linkedin_url": "https://linkedin.exemplo/in/aline-gomes-4727",
-  "cidade": "São Paulo"
- },
- {
-  "id_origem": "L-0046",
-  "coletado_em": "2026-12-03T14:53:19-03:00",
-  "nome": "Paulo Oliveira",
-  "cargo": "Analista de Processos",
-  "empresa": "Grupo Ondareo Tech",
-  "linkedin_url": "https://linkedin.exemplo/in/paulo-oliveira-8504",
-  "cidade": "Rio de Janeiro"
- },
- {
-  "id_origem": "L-0021",
-  "coletado_em": "2026-12-03T15:22:08-03:00",
-  "nome": "Gustavo Cardoso",
-  "cargo": "Coordenador de Controladoria",
-  "empresa": "Grupo Selvia Consultoria",
-  "linkedin_url": "https://linkedin.exemplo/in/gustavo-cardoso-5210",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0084",
-  "coletado_em": "2026-12-04T06:35:57-03:00",
-  "nome": "Priscila Moreira",
-  "cargo": "Gerente de Operações",
-  "empresa": "Grupo Selvis Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/priscila-moreira-8460",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0019",
-  "coletado_em": "2026-12-04T07:19:25-03:00",
-  "nome": "Débora Cardoso",
-  "cargo": "Coordenadora de Controladoria",
-  "empresa": "MARQIS STORE",
-  "linkedin_url": "https://linkedin.exemplo/in/debora-cardoso-7108",
-  "cidade": "Goiânia"
- },
- {
-  "id_origem": "L-0071",
-  "coletado_em": "2026-12-04T07:21:18-03:00",
-  "nome": "Rodrigo Vieira",
-  "cargo": "Sócio-diretor",
-  "empresa": "MARQA STORE",
-  "linkedin_url": "https://linkedin.exemplo/in/rodrigo-vieira-5059",
-  "cidade": "Goiânia"
- },
- {
-  "id_origem": "L-0026",
-  "coletado_em": "2026-12-04T08:37:09-03:00",
-  "nome": "Carla Gomes",
-  "cargo": "Assistente Administrativa",
-  "empresa": "Norvane Consultoria Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/carla-gomes-4846",
-  "cidade": "Rio de Janeiro"
- },
- {
-  "id_origem": "L-0085",
-  "coletado_em": "2026-12-04T08:54:33-03:00",
-  "nome": "Vanessa Lima",
-  "cargo": "Coordenadora de Processos",
-  "empresa": "TORUS ADVOGADOS",
-  "linkedin_url": "https://linkedin.exemplo/in/vanessa-lima-7299",
+  "coletado_em": "2026-12-01T10:25:43-03:00",
+  "nome": "Ricardo Martins",
+  "cargo": "Diretor de Operações",
+  "empresa": "Grupo Vala Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/ricardo-martins-6023",
   "cidade": "Porto Alegre"
  },
  {
-  "id_origem": "L-0032",
-  "coletado_em": "2026-12-04T10:09:20-03:00",
-  "nome": "Eduarda Dias",
-  "cargo": "Analista de Marketing",
-  "empresa": "Toron",
-  "linkedin_url": "https://linkedin.exemplo/in/eduarda-dias-5097",
-  "cidade": "Florianópolis"
+  "id_origem": "L-0036",
+  "coletado_em": "2026-12-01T10:38:56-03:00",
+  "nome": "Marcelo Moreira",
+  "cargo": "Gerente Financeiro",
+  "empresa": "ITARENT STORE",
+  "linkedin_url": "https://linkedin.exemplo/in/marcelo-moreira-3973",
+  "cidade": "Belo Horizonte"
  },
  {
-  "id_origem": "L-0078",
-  "coletado_em": "2026-12-04T10:23:44-03:00",
-  "nome": "Tatiane Araújo",
-  "cargo": "Gerente de TI",
-  "empresa": "Norvix Facilities Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/tatiane-araujo-7484",
-  "cidade": "Goiânia"
- },
- {
-  "id_origem": "L-0018",
-  "coletado_em": "2026-12-04T11:36:23-03:00",
-  "nome": "Rodrigo Batista",
-  "cargo": "Diretor de Operações",
-  "empresa": "AURAR CONSULTORIA",
-  "linkedin_url": "https://linkedin.exemplo/in/rodrigo-batista-3370",
-  "cidade": "Porto Alegre"
- },
- {
-  "id_origem": "L-0012",
-  "coletado_em": "2026-12-04T11:41:17-03:00",
-  "nome": "Felipe Rocha",
-  "cargo": "Assistente Administrativo",
-  "empresa": "Lumiix Facilities Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/felipe-rocha-3725",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0082",
-  "coletado_em": "2026-12-04T12:34:51-03:00",
-  "nome": "Ricardo Campos",
-  "cargo": "Analista Financeiro",
-  "empresa": "Brevum Store Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/ricardo-campos-4084",
-  "cidade": "Campinas"
- },
- {
-  "id_origem": "L-0059",
-  "coletado_em": "2026-12-04T12:35:59-03:00",
-  "nome": "João Ribeiro",
-  "cargo": "Diretor de Operações",
-  "empresa": "Koris",
-  "linkedin_url": "https://linkedin.exemplo/in/joao-ribeiro-3842",
-  "cidade": "São Paulo"
- },
- {
-  "id_origem": "L-0060",
-  "coletado_em": "2026-12-04T13:57:25-03:00",
-  "nome": "Igor Dias",
-  "cargo": "Analista Financeiro",
-  "empresa": "Tavra",
-  "linkedin_url": "https://linkedin.exemplo/in/igor-dias-4630",
-  "cidade": "São Paulo"
- },
- {
-  "id_origem": "L-0009",
-  "coletado_em": "2026-12-04T16:02:08-03:00",
-  "nome": "André Souza",
-  "cargo": "COO",
-  "empresa": "Solveo Consultoria",
-  "linkedin_url": "https://linkedin.exemplo/in/andre-souza-7038",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0083",
-  "coletado_em": "2026-12-04T16:33:28-03:00",
-  "nome": "Leonardo Lima",
-  "cargo": "Assistente Administrativo",
-  "empresa": "Grupo Vixa Contábil",
-  "linkedin_url": "https://linkedin.exemplo/in/leonardo-lima-4697",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0088",
-  "coletado_em": "2026-12-04T17:46:01-03:00",
-  "nome": "Bruno Lima",
-  "cargo": "CFO",
-  "empresa": "LUMIEO LOGÍSTICA",
-  "linkedin_url": "https://linkedin.exemplo/in/bruno-lima-1659",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0072",
-  "coletado_em": "2026-12-04T20:54:32-03:00",
-  "nome": "Vanessa Barbosa",
-  "cargo": "Head de Operações",
-  "empresa": "MARQIS STORE",
-  "linkedin_url": "https://linkedin.exemplo/in/vanessa-barbosa-6482",
-  "cidade": "Goiânia"
- },
- {
-  "id_origem": "L-0055",
-  "coletado_em": "2026-12-04T23:30:33-03:00",
-  "nome": "Tatiane Freitas",
-  "cargo": "Analista Financeira",
-  "empresa": "TORENT FACILITIES",
-  "linkedin_url": "https://linkedin.exemplo/in/tatiane-freitas-5689",
-  "cidade": "Campinas"
- },
- {
-  "id_origem": "L-0030",
-  "coletado_em": "2026-12-05T10:19:30-03:00",
-  "nome": "Leonardo Souza",
-  "cargo": "Sócio-diretor",
-  "empresa": "Lumiix Facilities Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/leonardo-souza-6873",
+  "id_origem": "L-0035",
+  "coletado_em": "2026-12-01T11:29:15-03:00",
+  "nome": "Ana Campos",
+  "cargo": "Gerente Financeira",
+  "empresa": "Lumiix Bistrô Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/ana-campos-3588",
   "cidade": "Recife"
  },
  {
   "id_origem": "L-0002",
-  "coletado_em": "2026-12-05T10:51:23-03:00",
-  "nome": "Paulo Dias",
-  "cargo": "Especialista em BI",
-  "empresa": "VALUS SAÚDE OCUPACIONAL",
-  "linkedin_url": "https://linkedin.exemplo/in/paulo-dias-8155",
-  "cidade": "Belo Horizonte"
- },
- {
-  "id_origem": "L-0010",
-  "coletado_em": "2026-12-05T11:36:02-03:00",
-  "nome": "Beatriz Vieira",
-  "cargo": "Coordenadora de Controladoria",
-  "empresa": "Grupo Tavrent Logística",
-  "linkedin_url": "https://linkedin.exemplo/in/beatriz-vieira-8451",
-  "cidade": "Goiânia"
- },
- {
-  "id_origem": "L-0008",
-  "coletado_em": "2026-12-05T11:51:47-03:00",
-  "nome": "Beatriz Gomes",
-  "cargo": "Diretora de Operações",
-  "empresa": "Valus Saúde Ocupacional Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/beatriz-gomes-3815",
-  "cidade": "Belo Horizonte"
- },
- {
-  "id_origem": "L-0066",
-  "coletado_em": "2026-12-05T18:30:30-03:00",
-  "nome": "Leonardo Mendes",
-  "cargo": "Analista Financeiro",
-  "empresa": "Solvum Logística Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/leonardo-mendes-3037",
-  "cidade": "Campinas"
- },
- {
-  "id_origem": "L-0080",
-  "coletado_em": "2026-12-05T20:23:39-03:00",
-  "nome": "Carla Rocha",
-  "cargo": "CEO",
-  "empresa": "Fenus Saúde Ocupacional Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/carla-rocha-8033",
-  "cidade": "Recife"
- },
- {
-  "id_origem": "L-0065",
-  "coletado_em": "2026-12-06T07:49:08-03:00",
-  "nome": "Vanessa Monteiro",
-  "cargo": "Gerente de Operações",
-  "empresa": "Selvis Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/vanessa-monteiro-8316",
-  "cidade": "Joinville"
- },
- {
-  "id_origem": "L-0006",
-  "coletado_em": "2026-12-06T08:28:22-03:00",
-  "nome": "Eduarda Costa",
-  "cargo": "Analista Financeira",
-  "empresa": "SELVIA CONSULTORIA",
-  "linkedin_url": "https://linkedin.exemplo/in/eduarda-costa-6992",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0016",
-  "coletado_em": "2026-12-06T13:18:57-03:00",
-  "nome": "Gustavo Campos",
-  "cargo": "Diretor de Operações",
-  "empresa": "Zanon",
-  "linkedin_url": "https://linkedin.exemplo/in/gustavo-campos-3002",
+  "coletado_em": "2026-12-01T12:27:38-03:00",
+  "nome": "Larissa Ferreira",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Lumiar Bistrô Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/larissa-ferreira-9153",
   "cidade": "Porto Alegre"
  },
  {
-  "id_origem": "L-0027",
-  "coletado_em": "2026-12-06T14:53:59-03:00",
-  "nome": "Beatriz Martins",
-  "cargo": "Gerente de Operações",
-  "empresa": "Grupo Tavrent Logística",
-  "linkedin_url": "https://linkedin.exemplo/in/beatriz-martins-6403",
+  "id_origem": "L-0049",
+  "coletado_em": "2026-12-01T12:33:40-03:00",
+  "nome": "Rodrigo Vieira",
+  "cargo": "Sócio-proprietário",
+  "empresa": "Grupo Brevum Associação",
+  "linkedin_url": "https://linkedin.exemplo/in/rodrigo-vieira-5059",
+  "cidade": "Campinas"
+ },
+ {
+  "id_origem": "L-0061",
+  "coletado_em": "2026-12-01T14:37:15-03:00",
+  "nome": "Henrique Souza",
+  "cargo": "Gerente Financeiro",
+  "empresa": "Caelane Cursos Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/henrique-souza-3116",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0043",
+  "coletado_em": "2026-12-01T19:08:20-03:00",
+  "nome": "Patrícia Mendes",
+  "cargo": "Analista de Departamento Pessoal",
+  "empresa": "Grupo Norvix Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/patricia-mendes-5106",
   "cidade": "Goiânia"
  },
  {
-  "id_origem": "L-0028",
-  "coletado_em": "2026-12-07T07:41:49-03:00",
-  "nome": "André Vieira",
-  "cargo": "COO",
-  "empresa": "Grupo Tavra Contábil",
-  "linkedin_url": "https://linkedin.exemplo/in/andre-vieira-9698",
+  "id_origem": "L-0040",
+  "coletado_em": "2026-12-01T22:25:23-03:00",
+  "nome": "Igor Oliveira",
+  "cargo": "Proprietário",
+  "empresa": "Selvis",
+  "linkedin_url": "https://linkedin.exemplo/in/igor-oliveira-8213",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0088",
+  "coletado_em": "2026-12-01T23:59:57-03:00",
+  "nome": "Beatriz Martins",
+  "cargo": "Estagiária Administrativa",
+  "empresa": "Korar Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/beatriz-martins-1042",
   "cidade": "São Paulo"
  },
  {
-  "id_origem": "L-0064",
-  "coletado_em": "2026-12-07T09:14:03-03:00",
-  "nome": "Helena Campos",
-  "cargo": "Gerente de Operações",
-  "empresa": "Selvia Consultoria",
-  "linkedin_url": "https://linkedin.exemplo/in/helena-campos-8673",
-  "cidade": "Curitiba"
+  "id_origem": "L-0065",
+  "coletado_em": "2026-12-02T05:49:05-03:00",
+  "nome": "Vanessa Ribeiro",
+  "cargo": "Gerente Administrativa",
+  "empresa": "Grupo Koreo Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/vanessa-ribeiro-9751",
+  "cidade": "São Paulo"
  },
  {
-  "id_origem": "L-0052",
-  "coletado_em": "2026-12-07T09:36:44-03:00",
-  "nome": "Natália Vieira",
-  "cargo": "CFO",
-  "empresa": "Lumiis Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/natalia-vieira-7730",
+  "id_origem": "L-0029",
+  "coletado_em": "2026-12-02T06:03:10-03:00",
+  "nome": "Bruno Araújo",
+  "cargo": "Diretor Financeiro",
+  "empresa": "FENUM COOPERATIVA",
+  "linkedin_url": "https://linkedin.exemplo/in/bruno-araujo-8967",
+  "cidade": "Campinas"
+ },
+ {
+  "id_origem": "L-0021",
+  "coletado_em": "2026-12-02T08:59:45-03:00",
+  "nome": "Eduarda Dias",
+  "cargo": "Estagiária Administrativa",
+  "empresa": "Lumiix Bistrô Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/eduarda-dias-5097",
+  "cidade": "Recife"
+ },
+ {
+  "id_origem": "L-0089",
+  "coletado_em": "2026-12-02T09:08:49-03:00",
+  "nome": "Beatriz Martins",
+  "cargo": "Gerente de Marketing",
+  "empresa": "NORVEO CONSTRUÇÕES",
+  "linkedin_url": "https://linkedin.exemplo/in/beatriz-martins-2557",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0056",
+  "coletado_em": "2026-12-02T09:35:19-03:00",
+  "nome": "Eduarda Gomes",
+  "cargo": "Gerente Administrativa",
+  "empresa": "Itarus Fitness Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/eduarda-gomes-7041",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0012",
+  "coletado_em": "2026-12-02T12:39:18-03:00",
+  "nome": "Aline Costa",
+  "cargo": "Analista Financeira",
+  "empresa": "RAVIX FITNESS",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-costa-9095",
   "cidade": "Florianópolis"
  },
  {
-  "id_origem": "L-0062",
-  "coletado_em": "2026-12-07T09:52:34-03:00",
+  "id_origem": "L-0011",
+  "coletado_em": "2026-12-02T13:58:35-03:00",
+  "nome": "Thiago Monteiro",
+  "cargo": "Coordenador Administrativo",
+  "empresa": "Vala Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/thiago-monteiro-2647",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0084",
+  "coletado_em": "2026-12-02T14:05:57-03:00",
+  "nome": "Paulo Dias",
+  "cargo": "Gerente de Marketing",
+  "empresa": "Grupo Fenia Cursos",
+  "linkedin_url": "https://linkedin.exemplo/in/paulo-dias-8155",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0027",
+  "coletado_em": "2026-12-02T14:39:40-03:00",
+  "nome": "Felipe Martins",
+  "cargo": "Gerente Comercial",
+  "empresa": "Lumiis Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/felipe-martins-6188",
+  "cidade": "Florianópolis"
+ },
+ {
+  "id_origem": "L-0059",
+  "coletado_em": "2026-12-02T15:22:59-03:00",
+  "nome": "Beatriz Nunes",
+  "cargo": "Sócia-proprietária",
+  "empresa": "SELVEO DIGITAL",
+  "linkedin_url": "https://linkedin.exemplo/in/beatriz-nunes-5583",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0054",
+  "coletado_em": "2026-12-02T19:21:34-03:00",
+  "nome": "Letícia Nunes",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Valus",
+  "linkedin_url": "https://linkedin.exemplo/in/leticia-nunes-6724",
+  "cidade": "Belo Horizonte"
+ },
+ {
+  "id_origem": "L-0020",
+  "coletado_em": "2026-12-02T21:27:32-03:00",
+  "nome": "Vanessa Lima",
+  "cargo": "Gerente de Loja",
+  "empresa": "Itarus Fitness",
+  "linkedin_url": "https://linkedin.exemplo/in/vanessa-lima-7299",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0034",
+  "coletado_em": "2026-12-02T23:29:31-03:00",
+  "nome": "Priscila Batista",
+  "cargo": "Analista Financeira",
+  "empresa": "Vala",
+  "linkedin_url": "https://linkedin.exemplo/in/priscila-batista-8933",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0003",
+  "coletado_em": "2026-12-03T06:42:18-03:00",
+  "nome": "Leonardo Monteiro",
+  "cargo": "Diretor de Operações",
+  "empresa": "Valus",
+  "linkedin_url": "https://linkedin.exemplo/in/leonardo-monteiro-2251",
+  "cidade": "Belo Horizonte"
+ },
+ {
+  "id_origem": "L-0074",
+  "coletado_em": "2026-12-03T07:08:30-03:00",
+  "nome": "Leonardo Vieira",
+  "cargo": "Gerente Administrativo",
+  "empresa": "Solvum",
+  "linkedin_url": "https://linkedin.exemplo/in/leonardo-vieira-9847",
+  "cidade": "Campinas"
+ },
+ {
+  "id_origem": "L-0032",
+  "coletado_em": "2026-12-03T08:03:18-03:00",
+  "nome": "João Lima",
+  "cargo": "Gerente Financeiro",
+  "empresa": "LUMIIS BISTRÔ",
+  "linkedin_url": "https://linkedin.exemplo/in/joao-lima-7512",
+  "cidade": "Florianópolis"
+ },
+ {
+  "id_origem": "L-0041",
+  "coletado_em": "2026-12-03T08:38:32-03:00",
+  "nome": "Aline Cardoso",
+  "cargo": "Diretora Financeira",
+  "empresa": "SELVIX INDÚSTRIA",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-cardoso-2624",
+  "cidade": "Campinas"
+ },
+ {
+  "id_origem": "L-0072",
+  "coletado_em": "2026-12-03T10:43:48-03:00",
+  "nome": "Marcelo Carvalho",
+  "cargo": "Analista Financeiro",
+  "empresa": "Marqeo Construções Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/marcelo-carvalho-6751",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0051",
+  "coletado_em": "2026-12-03T11:26:44-03:00",
+  "nome": "Débora Lima",
+  "cargo": "Gerente Financeira",
+  "empresa": "Koris Fitness Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/debora-lima-1920",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0009",
+  "coletado_em": "2026-12-03T11:28:48-03:00",
+  "nome": "Ricardo Campos",
+  "cargo": "Analista Financeiro",
+  "empresa": "Torus Fitness",
+  "linkedin_url": "https://linkedin.exemplo/in/ricardo-campos-4084",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0075",
+  "coletado_em": "2026-12-03T12:17:21-03:00",
+  "nome": "Ana Freitas",
+  "cargo": "Gerente Comercial",
+  "empresa": "Norvon",
+  "linkedin_url": "https://linkedin.exemplo/in/ana-freitas-1888",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0039",
+  "coletado_em": "2026-12-03T12:35:17-03:00",
+  "nome": "Beatriz Martins",
+  "cargo": "Diretora Financeira",
+  "empresa": "Grupo Marqia Store",
+  "linkedin_url": "https://linkedin.exemplo/in/beatriz-martins-6403",
+  "cidade": "Curitiba"
+ },
+ {
+  "id_origem": "L-0038",
+  "coletado_em": "2026-12-03T14:12:23-03:00",
+  "nome": "Aline Souza",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Grupo Tavria Digital",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-souza-3063",
+  "cidade": "Belo Horizonte"
+ },
+ {
+  "id_origem": "L-0031",
+  "coletado_em": "2026-12-03T14:20:15-03:00",
+  "nome": "Gustavo Cardoso",
+  "cargo": "Gerente Financeiro",
+  "empresa": "PELLIX DIGITAL",
+  "linkedin_url": "https://linkedin.exemplo/in/gustavo-cardoso-5210",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0044",
+  "coletado_em": "2026-12-03T14:53:19-03:00",
+  "nome": "João Ribeiro",
+  "cargo": "Gerente Administrativo",
+  "empresa": "Grupo Lumiix Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/joao-ribeiro-5183",
+  "cidade": "Recife"
+ },
+ {
+  "id_origem": "L-0019",
+  "coletado_em": "2026-12-03T15:22:08-03:00",
+  "nome": "Gabriela Cardoso",
+  "cargo": "Analista de Departamento Pessoal",
+  "empresa": "Grupo Pellent Cooperativa",
+  "linkedin_url": "https://linkedin.exemplo/in/gabriela-cardoso-6517",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0082",
+  "coletado_em": "2026-12-04T06:35:57-03:00",
+  "nome": "Caio Monteiro",
+  "cargo": "Sócio-proprietário",
+  "empresa": "Grupo Zanon Construções",
+  "linkedin_url": "https://linkedin.exemplo/in/caio-monteiro-6761",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0017",
+  "coletado_em": "2026-12-04T07:19:25-03:00",
+  "nome": "Paulo Costa",
+  "cargo": "Coordenador Administrativo",
+  "empresa": "PELLENT COOPERATIVA",
+  "linkedin_url": "https://linkedin.exemplo/in/paulo-costa-3962",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0069",
+  "coletado_em": "2026-12-04T07:21:18-03:00",
+  "nome": "Henrique Araújo",
+  "cargo": "Gerente Administrativo",
+  "empresa": "ITARON ENTREGAS",
+  "linkedin_url": "https://linkedin.exemplo/in/henrique-araujo-9633",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0024",
+  "coletado_em": "2026-12-04T08:37:09-03:00",
+  "nome": "Eduarda Costa",
+  "cargo": "Analista Financeira",
+  "empresa": "Pellix Digital Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/eduarda-costa-6992",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0083",
+  "coletado_em": "2026-12-04T08:54:33-03:00",
+  "nome": "Helena Campos",
+  "cargo": "Diretora Financeira",
+  "empresa": "PELLIX DIGITAL",
+  "linkedin_url": "https://linkedin.exemplo/in/helena-campos-8673",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0030",
+  "coletado_em": "2026-12-04T10:09:20-03:00",
+  "nome": "Juliana Rocha",
+  "cargo": "Diretora Financeira",
+  "empresa": "Norveo",
+  "linkedin_url": "https://linkedin.exemplo/in/juliana-rocha-3500",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0076",
+  "coletado_em": "2026-12-04T10:23:44-03:00",
+  "nome": "João Moreira",
+  "cargo": "Estagiário Administrativo",
+  "empresa": "Ulmum Store Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/joao-moreira-5479",
+  "cidade": "Recife"
+ },
+ {
+  "id_origem": "L-0016",
+  "coletado_em": "2026-12-04T11:36:23-03:00",
+  "nome": "Natália Cardoso",
+  "cargo": "Gerente Administrativa",
+  "empresa": "NORVON STORE",
+  "linkedin_url": "https://linkedin.exemplo/in/natalia-cardoso-1845",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0010",
+  "coletado_em": "2026-12-04T11:41:17-03:00",
+  "nome": "Beatriz Gomes",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Fenia Cursos Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/beatriz-gomes-3815",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0080",
+  "coletado_em": "2026-12-04T12:34:51-03:00",
   "nome": "Gabriela Correia",
-  "cargo": "Coordenadora de Controladoria",
-  "empresa": "Marqeo",
+  "cargo": "Gerente Financeira",
+  "empresa": "Zanon Construções Ltda",
   "linkedin_url": "https://linkedin.exemplo/in/gabriela-correia-4674",
   "cidade": "Porto Alegre"
  },
  {
-  "id_origem": "L-0025",
-  "coletado_em": "2026-12-07T10:40:19-03:00",
-  "nome": "Igor Vieira",
-  "cargo": "Analista de Marketing",
-  "empresa": "Grupo Selvix Tech",
-  "linkedin_url": "https://linkedin.exemplo/in/igor-vieira-6277",
-  "cidade": "Campinas"
+  "id_origem": "L-0057",
+  "coletado_em": "2026-12-04T12:35:59-03:00",
+  "nome": "Otávio Lima",
+  "cargo": "Gerente de Marketing",
+  "empresa": "Ondarane",
+  "linkedin_url": "https://linkedin.exemplo/in/otavio-lima-4817",
+  "cidade": "Curitiba"
  },
  {
-  "id_origem": "L-0073",
-  "coletado_em": "2026-12-07T10:46:29-03:00",
-  "nome": "André Moreira",
-  "cargo": "Sócio-diretor",
-  "empresa": "Zaneo",
-  "linkedin_url": "https://linkedin.exemplo/in/andre-moreira-3444",
-  "cidade": "Goiânia"
+  "id_origem": "L-0058",
+  "coletado_em": "2026-12-04T13:57:25-03:00",
+  "nome": "Fábio Vieira",
+  "cargo": "Diretor Financeiro",
+  "empresa": "Solveo",
+  "linkedin_url": "https://linkedin.exemplo/in/fabio-vieira-3290",
+  "cidade": "Curitiba"
  },
  {
   "id_origem": "L-0007",
-  "coletado_em": "2026-12-07T11:27:17-03:00",
-  "nome": "Daniel Teixeira",
-  "cargo": "Diretor de TI",
-  "empresa": "Ondaria Contábil",
-  "linkedin_url": "https://linkedin.exemplo/in/daniel-teixeira-2680",
-  "cidade": "Campinas"
- },
- {
-  "id_origem": "L-0017",
-  "coletado_em": "2026-12-07T13:07:12-03:00",
-  "nome": "Ricardo Batista",
-  "cargo": "Especialista em BI",
-  "empresa": "Ravane Engenharia Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/ricardo-batista-1474",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0003",
-  "coletado_em": "2026-12-07T13:31:23-03:00",
-  "nome": "Tatiane Dias",
-  "cargo": "Gerente Financeira",
-  "empresa": "Grupo Fluxo Ágil",
-  "linkedin_url": "https://linkedin.exemplo/in/tatiane-dias-9239",
-  "cidade": "Curitiba"
- },
- {
-  "id_origem": "L-0047",
-  "coletado_em": "2026-12-07T13:45:36-03:00",
-  "nome": "Tatiane Gomes",
-  "cargo": "Gerente Financeira",
-  "empresa": "Zaneo",
-  "linkedin_url": "https://linkedin.exemplo/in/tatiane-gomes-4020",
+  "coletado_em": "2026-12-04T16:02:08-03:00",
+  "nome": "Aline Costa",
+  "cargo": "Diretora de Operações",
+  "empresa": "Pella Associação",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-costa-6082",
   "cidade": "Goiânia"
  },
  {
-  "id_origem": "L-0057",
-  "coletado_em": "2026-12-07T15:51:44-03:00",
-  "nome": "Isabela Monteiro",
-  "cargo": "Head de Operações",
-  "empresa": "Dexix",
-  "linkedin_url": "https://linkedin.exemplo/in/isabela-monteiro-8802",
-  "cidade": "Joinville"
+  "id_origem": "L-0081",
+  "coletado_em": "2026-12-04T16:33:28-03:00",
+  "nome": "Patrícia Nunes",
+  "cargo": "Proprietária",
+  "empresa": "Grupo Vixix Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/patricia-nunes-2169",
+  "cidade": "Rio de Janeiro"
  },
  {
-  "id_origem": "L-0050",
-  "coletado_em": "2026-12-07T16:49:37-03:00",
-  "nome": "Aline Costa",
-  "cargo": "Sócia-diretora",
-  "empresa": "Grupo Selvix Tech",
-  "linkedin_url": "https://linkedin.exemplo/in/aline-costa-6327",
-  "cidade": "Campinas"
- },
- {
-  "id_origem": "L-0020",
-  "coletado_em": "2026-12-07T17:04:08-03:00",
-  "nome": "Gabriela Cardoso",
-  "cargo": "Analista Financeira",
-  "empresa": "Korora",
-  "linkedin_url": "https://linkedin.exemplo/in/gabriela-cardoso-6517",
-  "cidade": "Florianópolis"
- },
- {
-  "id_origem": "L-0068",
-  "coletado_em": "2026-12-07T18:02:58-03:00",
-  "nome": "Aline Cardoso",
-  "cargo": "Gerente de Operações",
-  "empresa": "Norveo Comunicação Ltda",
-  "linkedin_url": "https://linkedin.exemplo/in/aline-cardoso-2624",
+  "id_origem": "L-0086",
+  "coletado_em": "2026-12-04T17:46:01-03:00",
+  "nome": "Vanessa Monteiro",
+  "cargo": "Diretora Financeira",
+  "empresa": "KORAR BISTRÔ",
+  "linkedin_url": "https://linkedin.exemplo/in/vanessa-monteiro-8316",
   "cidade": "São Paulo"
  },
  {
   "id_origem": "L-0070",
-  "coletado_em": "2026-12-07T18:18:56-03:00",
-  "nome": "Igor Oliveira",
-  "cargo": "Diretor de Operações",
-  "empresa": "Lumiis Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/igor-oliveira-8213",
-  "cidade": "Florianópolis"
+  "coletado_em": "2026-12-04T20:54:32-03:00",
+  "nome": "Tatiane Freitas",
+  "cargo": "Analista de Departamento Pessoal",
+  "empresa": "NORVIX BISTRÔ",
+  "linkedin_url": "https://linkedin.exemplo/in/tatiane-freitas-5689",
+  "cidade": "Goiânia"
  },
  {
-  "id_origem": "L-0049",
-  "coletado_em": "2026-12-07T18:40:01-03:00",
-  "nome": "Juliana Mendes",
-  "cargo": "Gerente Financeira",
-  "empresa": "Grupo Brevum Store",
-  "linkedin_url": "https://linkedin.exemplo/in/juliana-mendes-8381",
+  "id_origem": "L-0053",
+  "coletado_em": "2026-12-04T23:30:33-03:00",
+  "nome": "Aline Costa",
+  "cargo": "Sócia-proprietária",
+  "empresa": "ONDAREO INDÚSTRIA",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-costa-6327",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0028",
+  "coletado_em": "2026-12-05T10:19:30-03:00",
+  "nome": "Aline Cardoso",
+  "cargo": "Analista Financeira",
+  "empresa": "Ulmis Store Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-cardoso-5526",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0008",
+  "coletado_em": "2026-12-05T11:36:02-03:00",
+  "nome": "Leonardo Correia",
+  "cargo": "Coordenador Administrativo",
+  "empresa": "Grupo Marqis Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/leonardo-correia-4457",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0006",
+  "coletado_em": "2026-12-05T11:51:47-03:00",
+  "nome": "Henrique Nunes",
+  "cargo": "Gerente de Loja",
+  "empresa": "Selvix Indústria Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/henrique-nunes-8398",
   "cidade": "Campinas"
  },
  {
-  "id_origem": "L-0035",
-  "coletado_em": "2026-12-07T19:52:20-03:00",
+  "id_origem": "L-0091",
+  "coletado_em": "2026-12-05T15:34:08-03:00",
+  "nome": "Igor Vieira",
+  "cargo": "Analista de Marketing",
+  "empresa": "Ondareo",
+  "linkedin_url": "https://linkedin.exemplo/in/igor-vieira-6277",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0064",
+  "coletado_em": "2026-12-05T18:30:30-03:00",
+  "nome": "Tatiane Araújo",
+  "cargo": "Gerente de RH",
+  "empresa": "Toron Bistrô Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/tatiane-araujo-7484",
+  "cidade": "Florianópolis"
+ },
+ {
+  "id_origem": "L-0078",
+  "coletado_em": "2026-12-05T20:23:39-03:00",
+  "nome": "Daniel Nunes",
+  "cargo": "Gerente Financeiro",
+  "empresa": "Conta Fácil Online Contabilidade Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/daniel-nunes-9452",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0063",
+  "coletado_em": "2026-12-06T07:49:08-03:00",
+  "nome": "Juliana Monteiro",
+  "cargo": "Gerente Administrativa",
+  "empresa": "Torent Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/juliana-monteiro-9837",
+  "cidade": "Campinas"
+ },
+ {
+  "id_origem": "L-0004",
+  "coletado_em": "2026-12-06T08:28:22-03:00",
+  "nome": "Sabrina Ribeiro",
+  "cargo": "Proprietária",
+  "empresa": "VALA CLÍNICA",
+  "linkedin_url": "https://linkedin.exemplo/in/sabrina-ribeiro-2958",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0093",
+  "coletado_em": "2026-12-06T11:24:52-03:00",
+  "nome": "Igor Mendes",
+  "cargo": "Gerente Administrativo",
+  "empresa": "Itaron Entregas Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/igor-mendes-9394",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0014",
+  "coletado_em": "2026-12-06T13:18:57-03:00",
+  "nome": "Mateus Barbosa",
+  "cargo": "Gerente Administrativo",
+  "empresa": "Marqis",
+  "linkedin_url": "https://linkedin.exemplo/in/mateus-barbosa-8025",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0025",
+  "coletado_em": "2026-12-06T14:53:59-03:00",
+  "nome": "Otávio Carvalho",
+  "cargo": "Gerente de RH",
+  "empresa": "Grupo Norvon Store",
+  "linkedin_url": "https://linkedin.exemplo/in/otavio-carvalho-8941",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0026",
+  "coletado_em": "2026-12-07T07:41:49-03:00",
+  "nome": "Leonardo Lima",
+  "cargo": "Assistente Administrativo",
+  "empresa": "Grupo Marqis Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/leonardo-lima-4697",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0062",
+  "coletado_em": "2026-12-07T09:14:03-03:00",
+  "nome": "Igor Pereira",
+  "cargo": "Gerente Comercial",
+  "empresa": "Koreo Clínica",
+  "linkedin_url": "https://linkedin.exemplo/in/igor-pereira-8843",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0050",
+  "coletado_em": "2026-12-07T09:36:44-03:00",
+  "nome": "Carla Rocha",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Selvus Cursos",
+  "linkedin_url": "https://linkedin.exemplo/in/carla-rocha-8033",
+  "cidade": "Rio de Janeiro"
+ },
+ {
+  "id_origem": "L-0060",
+  "coletado_em": "2026-12-07T09:52:34-03:00",
+  "nome": "Camila Campos",
+  "cargo": "Analista de Departamento Pessoal",
+  "empresa": "Aurar",
+  "linkedin_url": "https://linkedin.exemplo/in/camila-campos-3854",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0023",
+  "coletado_em": "2026-12-07T10:40:19-03:00",
+  "nome": "Igor Teixeira",
+  "cargo": "Sócio-proprietário",
+  "empresa": "Grupo Lumiis Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/igor-teixeira-5708",
+  "cidade": "Florianópolis"
+ },
+ {
+  "id_origem": "L-0071",
+  "coletado_em": "2026-12-07T10:46:29-03:00",
+  "nome": "Isabela Barbosa",
+  "cargo": "Gerente Administrativa",
+  "empresa": "Selveo",
+  "linkedin_url": "https://linkedin.exemplo/in/isabela-barbosa-3531",
+  "cidade": "Goiânia"
+ },
+ {
+  "id_origem": "L-0092",
+  "coletado_em": "2026-12-07T11:08:46-03:00",
+  "nome": "Isabela Carvalho",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Koreo Clínica Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/isabela-carvalho-3068",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0005",
+  "coletado_em": "2026-12-07T11:27:17-03:00",
+  "nome": "Gabriela Cardoso",
+  "cargo": "Analista de Marketing",
+  "empresa": "Selvis Bistrô",
+  "linkedin_url": "https://linkedin.exemplo/in/gabriela-cardoso-7717",
+  "cidade": "Joinville"
+ },
+ {
+  "id_origem": "L-0090",
+  "coletado_em": "2026-12-07T12:58:58-03:00",
+  "nome": "Beatriz Vieira",
+  "cargo": "Gerente Financeira",
+  "empresa": "MARQIA STORE",
+  "linkedin_url": "https://linkedin.exemplo/in/beatriz-vieira-8451",
+  "cidade": "Curitiba"
+ },
+ {
+  "id_origem": "L-0015",
+  "coletado_em": "2026-12-07T13:07:12-03:00",
+  "nome": "João Ribeiro",
+  "cargo": "Sócio-proprietário",
+  "empresa": "Ravix Fitness Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/joao-ribeiro-3842",
+  "cidade": "Florianópolis"
+ },
+ {
+  "id_origem": "L-0001",
+  "coletado_em": "2026-12-07T13:31:23-03:00",
+  "nome": "Mateus Rocha",
+  "cargo": "Assistente Administrativo",
+  "empresa": "Grupo Conta Fácil Online",
+  "linkedin_url": "https://linkedin.exemplo/in/mateus-rocha-5096",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0045",
+  "coletado_em": "2026-12-07T13:45:36-03:00",
+  "nome": "Rafael Dias",
+  "cargo": "Coordenador Administrativo",
+  "empresa": "Dexus",
+  "linkedin_url": "https://linkedin.exemplo/in/rafael-dias-9749",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0055",
+  "coletado_em": "2026-12-07T15:51:44-03:00",
+  "nome": "Felipe Rocha",
+  "cargo": "Assistente Administrativo",
+  "empresa": "Lumiar",
+  "linkedin_url": "https://linkedin.exemplo/in/felipe-rocha-3725",
+  "cidade": "Porto Alegre"
+ },
+ {
+  "id_origem": "L-0048",
+  "coletado_em": "2026-12-07T16:49:37-03:00",
+  "nome": "Rafael Rocha",
+  "cargo": "Coordenador Administrativo",
+  "empresa": "Grupo Valus Cursos",
+  "linkedin_url": "https://linkedin.exemplo/in/rafael-rocha-7484",
+  "cidade": "Belo Horizonte"
+ },
+ {
+  "id_origem": "L-0018",
+  "coletado_em": "2026-12-07T17:04:08-03:00",
+  "nome": "Helena Lima",
+  "cargo": "Sócia-proprietária",
+  "empresa": "Norveo",
+  "linkedin_url": "https://linkedin.exemplo/in/helena-lima-8075",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0066",
+  "coletado_em": "2026-12-07T18:02:58-03:00",
+  "nome": "Aline Moreira",
+  "cargo": "Diretora Financeira",
+  "empresa": "Pellis Clínica Ltda",
+  "linkedin_url": "https://linkedin.exemplo/in/aline-moreira-5632",
+  "cidade": "Curitiba"
+ },
+ {
+  "id_origem": "L-0068",
+  "coletado_em": "2026-12-07T18:18:56-03:00",
   "nome": "Natália Ribeiro",
   "cargo": "Assistente Administrativa",
-  "empresa": "Grupo Pellent Escola",
+  "empresa": "Fenum Cooperativa",
   "linkedin_url": "https://linkedin.exemplo/in/natalia-ribeiro-5846",
-  "cidade": "Joinville"
+  "cidade": "Campinas"
  },
  {
-  "id_origem": "L-0075",
+  "id_origem": "L-0047",
+  "coletado_em": "2026-12-07T18:40:01-03:00",
+  "nome": "Helena Souza",
+  "cargo": "Coordenadora Administrativa",
+  "empresa": "Grupo Solveo Digital",
+  "linkedin_url": "https://linkedin.exemplo/in/helena-souza-2035",
+  "cidade": "Curitiba"
+ },
+ {
+  "id_origem": "L-0033",
+  "coletado_em": "2026-12-07T19:52:20-03:00",
+  "nome": "Débora Cardoso",
+  "cargo": "Gerente Financeira",
+  "empresa": "Grupo Lumiora Associação",
+  "linkedin_url": "https://linkedin.exemplo/in/debora-cardoso-7108",
+  "cidade": "São Paulo"
+ },
+ {
+  "id_origem": "L-0073",
   "coletado_em": "2026-12-07T19:52:27-03:00",
-  "nome": "Gustavo Rocha",
-  "cargo": "Diretor de Operações",
-  "empresa": "Grupo Lumiix Facilities",
-  "linkedin_url": "https://linkedin.exemplo/in/gustavo-rocha-3950",
-  "cidade": "Recife"
+  "nome": "Gabriela Freitas",
+  "cargo": "Gerente Administrativa",
+  "empresa": "Grupo Tavria Digital",
+  "linkedin_url": "https://linkedin.exemplo/in/gabriela-freitas-7523",
+  "cidade": "Belo Horizonte"
  },
  {
-  "id_origem": "L-0024",
+  "id_origem": "L-0022",
   "coletado_em": "2026-12-07T19:54:05-03:00",
-  "nome": "Mateus Rocha",
-  "cargo": "Estagiário de Operações",
-  "empresa": "Fluxo",
-  "linkedin_url": "https://linkedin.exemplo/in/mateus-rocha-5096",
+  "nome": "André Souza",
+  "cargo": "CEO",
+  "empresa": "Selvia",
+  "linkedin_url": "https://linkedin.exemplo/in/andre-souza-7038",
   "cidade": "Curitiba"
  },
  {
-  "id_origem": "L-0069",
+  "id_origem": "L-0067",
   "coletado_em": "2026-12-07T20:02:53-03:00",
-  "nome": "Camila Teixeira",
-  "cargo": "Gerente de Operações",
-  "empresa": "RAVANE ENGENHARIA",
-  "linkedin_url": "https://linkedin.exemplo/in/camila-teixeira-8030",
-  "cidade": "Curitiba"
+  "nome": "Natália Vieira",
+  "cargo": "Sócia-administradora",
+  "empresa": "SELVIS BISTRÔ",
+  "linkedin_url": "https://linkedin.exemplo/in/natalia-vieira-7730",
+  "cidade": "Joinville"
  },
  {
-  "id_origem": "L-0054",
+  "id_origem": "L-0052",
   "coletado_em": "2026-12-07T20:55:54-03:00",
-  "nome": "Larissa Batista",
-  "cargo": "Coordenadora de Processos",
-  "empresa": "Itaron Engenharia",
-  "linkedin_url": "https://linkedin.exemplo/in/larissa-batista-8259",
-  "cidade": "Joinville"
+  "nome": "Caio Nunes",
+  "cargo": "Gerente de Marketing",
+  "empresa": "Marqia Store",
+  "linkedin_url": "https://linkedin.exemplo/in/caio-nunes-6700",
+  "cidade": "Curitiba"
  }
 ]

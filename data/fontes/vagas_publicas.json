@@ -1,266 +1,266 @@
 [
  {
-  "id_origem": "V-0011",
-  "publicada_em": "2026-12-01T08:20:53-03:00",
-  "dominio": "selvix-tech.exemplo",
-  "empresa": "Selvix Tech",
-  "titulo": "Analista de Automação de Processos",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0023",
-  "publicada_em": "2026-12-01T09:04:08-03:00",
-  "dominio": "dexora-log.exemplo",
-  "empresa": "Dexora Logística",
-  "titulo": "Analista de BI",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0027",
-  "publicada_em": "2026-12-01T13:00:39-03:00",
-  "dominio": "ulmum-log.exemplo",
-  "empresa": "Ulmum Logística",
-  "titulo": "Recepcionista",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0031",
-  "publicada_em": "2026-12-01T13:38:46-03:00",
-  "dominio": "dexar-eng.exemplo",
-  "empresa": "Dexar Engenharia",
-  "titulo": "Analista de BI",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0012",
-  "publicada_em": "2026-12-01T14:40:26-03:00",
-  "dominio": "fenix-tech.exemplo",
-  "empresa": "Fenix Tech",
-  "titulo": "Analista de Controladoria",
-  "portal": "portal de vagas (público)"
- },
- {
   "id_origem": "V-0033",
-  "publicada_em": "2026-12-02T05:57:50-03:00",
-  "dominio": "fenus-saude.exemplo",
-  "empresa": "Fenus Saúde Ocupacional",
-  "titulo": "Analista de Automação de Processos",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0001",
-  "publicada_em": "2026-12-02T12:47:49-03:00",
-  "dominio": "marqeo-com.exemplo",
-  "empresa": "Marqeo Comunicação",
-  "titulo": "Analista de Controladoria",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0017",
-  "publicada_em": "2026-12-02T13:08:36-03:00",
-  "dominio": "solveo-consultoria.exemplo",
-  "empresa": "Solveo Consultoria",
-  "titulo": "Analista de Automação de Processos",
+  "publicada_em": "2026-12-01T09:59:03-03:00",
+  "dominio": "ulmum-store.exemplo",
+  "empresa": "Ulmum Store",
+  "titulo": "Auxiliar Administrativo",
   "portal": "portal de vagas (público)"
  },
  {
   "id_origem": "V-0021",
-  "publicada_em": "2026-12-03T07:42:57-03:00",
-  "dominio": "norvane-consultoria.exemplo",
-  "empresa": "Norvane Consultoria",
-  "titulo": "Analista de Controladoria",
+  "publicada_em": "2026-12-01T11:46:51-03:00",
+  "dominio": "marqeo-obras.exemplo",
+  "empresa": "Marqeo Construções",
+  "titulo": "Auxiliar Financeiro",
   "portal": "portal de vagas (público)"
  },
  {
-  "id_origem": "V-0014",
-  "publicada_em": "2026-12-03T21:20:37-03:00",
-  "dominio": "vixar-eng.exemplo",
-  "empresa": "Vixar Engenharia",
-  "titulo": "Vendedor Externo",
+  "id_origem": "V-0023",
+  "publicada_em": "2026-12-01T13:00:39-03:00",
+  "dominio": "marqar-store.exemplo",
+  "empresa": "Marqar Store",
+  "titulo": "Recepcionista",
   "portal": "portal de vagas (público)"
  },
  {
   "id_origem": "V-0030",
-  "publicada_em": "2026-12-03T21:20:50-03:00",
-  "dominio": "solvum-log.exemplo",
-  "empresa": "Solvum Logística",
-  "titulo": "Analista de Planejamento Logístico",
+  "publicada_em": "2026-12-01T13:38:04-03:00",
+  "dominio": "caelane-cursos.exemplo",
+  "empresa": "Caelane Cursos",
+  "titulo": "Auxiliar Financeiro",
   "portal": "portal de vagas (público)"
  },
  {
-  "id_origem": "V-0016",
-  "publicada_em": "2026-12-03T21:52:13-03:00",
-  "dominio": "valus-saude.exemplo",
-  "empresa": "Valus Saúde Ocupacional",
-  "titulo": "Motorista",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0008",
-  "publicada_em": "2026-12-04T08:45:18-03:00",
-  "dominio": "tavrent-log.exemplo",
-  "empresa": "Tavrent Logística",
-  "titulo": "Analista de Dados",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0025",
-  "publicada_em": "2026-12-04T09:05:46-03:00",
-  "dominio": "vixa-contabil.exemplo",
-  "empresa": "Vixa Contábil",
-  "titulo": "Analista de BPO Financeiro",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0002",
-  "publicada_em": "2026-12-04T10:34:52-03:00",
-  "dominio": "ondaria-contabil.exemplo",
-  "empresa": "Ondaria Contábil",
-  "titulo": "Analista de Dados",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0006",
-  "publicada_em": "2026-12-04T11:45:39-03:00",
-  "dominio": "aurar-consultoria.exemplo",
-  "empresa": "Aurar Consultoria",
-  "titulo": "Motorista",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0024",
-  "publicada_em": "2026-12-05T00:44:21-03:00",
-  "dominio": "dexora-log.exemplo",
-  "empresa": "Dexora Logística",
-  "titulo": "Coordenador de Torre de Controle",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0022",
-  "publicada_em": "2026-12-05T16:48:14-03:00",
-  "dominio": "zanon-com.exemplo",
-  "empresa": "Zanon Comunicação",
-  "titulo": "Analista de Controladoria",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0013",
-  "publicada_em": "2026-12-05T18:05:25-03:00",
-  "dominio": "fenix-tech.exemplo",
-  "empresa": "Fenix Tech",
-  "titulo": "Analista de BI",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0028",
-  "publicada_em": "2026-12-06T14:09:58-03:00",
-  "dominio": "ulmum-log.exemplo",
-  "empresa": "Ulmum Logística",
-  "titulo": "Analista de Automação de Processos",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0018",
-  "publicada_em": "2026-12-07T04:40:50-03:00",
-  "dominio": "ravane-eng.exemplo",
-  "empresa": "Ravane Engenharia",
-  "titulo": "Motorista",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0029",
-  "publicada_em": "2026-12-07T07:06:08-03:00",
-  "dominio": "solvum-log.exemplo",
-  "empresa": "Solvum Logística",
-  "titulo": "Coordenador de Torre de Controle",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0015",
-  "publicada_em": "2026-12-07T07:29:40-03:00",
-  "dominio": "vixar-eng.exemplo",
-  "empresa": "Vixar Engenharia",
-  "titulo": "Auxiliar de Limpeza",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0005",
-  "publicada_em": "2026-12-07T07:55:07-03:00",
-  "dominio": "tavra-contabil.exemplo",
-  "empresa": "Tavra Contábil",
-  "titulo": "Analista Fiscal",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0026",
-  "publicada_em": "2026-12-07T08:49:52-03:00",
-  "dominio": "vala-contabil.exemplo",
-  "empresa": "Vala Contábil",
+  "id_origem": "V-0027",
+  "publicada_em": "2026-12-01T13:38:46-03:00",
+  "dominio": "pellis-clinica.exemplo",
+  "empresa": "Pellis Clínica",
   "titulo": "Analista Fiscal",
   "portal": "portal de vagas (público)"
  },
  {
   "id_origem": "V-0020",
-  "publicada_em": "2026-12-07T10:55:59-03:00",
-  "dominio": "norvane-consultoria.exemplo",
-  "empresa": "Norvane Consultoria",
-  "titulo": "Auxiliar de Limpeza",
+  "publicada_em": "2026-12-01T15:52:07-03:00",
+  "dominio": "selveo-digital.exemplo",
+  "empresa": "Selveo Digital",
+  "titulo": "Auxiliar Administrativo",
   "portal": "portal de vagas (público)"
  },
  {
-  "id_origem": "V-0010",
-  "publicada_em": "2026-12-07T11:03:17-03:00",
-  "dominio": "pellix-consultoria.exemplo",
-  "empresa": "Pellix Consultoria",
-  "titulo": "Analista de Controladoria",
+  "id_origem": "V-0031",
+  "publicada_em": "2026-12-01T18:36:26-03:00",
+  "dominio": "vala-clinica.exemplo",
+  "empresa": "Vala Clínica",
+  "titulo": "Cozinheiro",
   "portal": "portal de vagas (público)"
  },
  {
   "id_origem": "V-0019",
-  "publicada_em": "2026-12-07T12:00:27-03:00",
-  "dominio": "torus-adv.exemplo",
-  "empresa": "Torus Advogados",
-  "titulo": "Analista de Automação de Processos",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0004",
-  "publicada_em": "2026-12-07T16:19:55-03:00",
-  "dominio": "norvix-facilities.exemplo",
-  "empresa": "Norvix Facilities",
-  "titulo": "Supervisor de Contratos de Facilities",
-  "portal": "portal de vagas (público)"
- },
- {
-  "id_origem": "V-0003",
-  "publicada_em": "2026-12-07T16:28:34-03:00",
-  "dominio": "ondaria-contabil.exemplo",
-  "empresa": "Ondaria Contábil",
+  "publicada_em": "2026-12-02T06:37:14-03:00",
+  "dominio": "selveo-digital.exemplo",
+  "empresa": "Selveo Digital",
   "titulo": "Analista Fiscal",
   "portal": "portal de vagas (público)"
  },
  {
-  "id_origem": "V-0007",
-  "publicada_em": "2026-12-07T17:51:03-03:00",
-  "dominio": "selvon-log.exemplo",
-  "empresa": "Selvon Logística",
-  "titulo": "Analista de BI",
+  "id_origem": "V-0013",
+  "publicada_em": "2026-12-02T13:08:36-03:00",
+  "dominio": "selvis-bistro.exemplo",
+  "empresa": "Selvis Bistrô",
+  "titulo": "Auxiliar Administrativo",
   "portal": "portal de vagas (público)"
  },
  {
-  "id_origem": "V-0032",
-  "publicada_em": "2026-12-07T18:13:33-03:00",
-  "dominio": "fenus-saude.exemplo",
-  "empresa": "Fenus Saúde Ocupacional",
-  "titulo": "Analista de Automação de Processos",
+  "id_origem": "V-0018",
+  "publicada_em": "2026-12-02T15:14:27-03:00",
+  "dominio": "koreo-clinica.exemplo",
+  "empresa": "Koreo Clínica",
+  "titulo": "Assistente de Faturamento de Convênios",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0007",
+  "publicada_em": "2026-12-02T15:53:15-03:00",
+  "dominio": "fenix-ind.exemplo",
+  "empresa": "Fenix Indústria",
+  "titulo": "Motoboy",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0017",
+  "publicada_em": "2026-12-03T07:42:57-03:00",
+  "dominio": "vixar-entregas.exemplo",
+  "empresa": "Vixar Entregas",
+  "titulo": "Assistente de Departamento Pessoal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0022",
+  "publicada_em": "2026-12-03T10:24:49-03:00",
+  "dominio": "marqeo-obras.exemplo",
+  "empresa": "Marqeo Construções",
+  "titulo": "Assistente de Departamento Pessoal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0010",
+  "publicada_em": "2026-12-03T21:20:37-03:00",
+  "dominio": "torus-fit.exemplo",
+  "empresa": "Torus Fitness",
+  "titulo": "Vendedor Externo",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0026",
+  "publicada_em": "2026-12-03T21:20:50-03:00",
+  "dominio": "tavrent-digital.exemplo",
+  "empresa": "Tavrent Digital",
+  "titulo": "Auxiliar Financeiro",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0012",
+  "publicada_em": "2026-12-03T21:52:13-03:00",
+  "dominio": "selvus-cursos.exemplo",
+  "empresa": "Selvus Cursos",
+  "titulo": "Motoboy",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0008",
+  "publicada_em": "2026-12-04T10:26:24-03:00",
+  "dominio": "fenix-ind.exemplo",
+  "empresa": "Fenix Indústria",
+  "titulo": "Analista Fiscal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0004",
+  "publicada_em": "2026-12-04T10:45:18-03:00",
+  "dominio": "aurar-digital.exemplo",
+  "empresa": "Aurar Digital",
+  "titulo": "Assistente de Departamento Pessoal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0002",
+  "publicada_em": "2026-12-04T11:45:39-03:00",
+  "dominio": "valus-cursos.exemplo",
+  "empresa": "Valus Cursos",
+  "titulo": "Motoboy",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0029",
+  "publicada_em": "2026-12-04T16:18:41-03:00",
+  "dominio": "lumiar-bistro.exemplo",
+  "empresa": "Lumiar Bistrô",
+  "titulo": "Assistente de Departamento Pessoal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0024",
+  "publicada_em": "2026-12-06T14:09:58-03:00",
+  "dominio": "marqar-store.exemplo",
+  "empresa": "Marqar Store",
+  "titulo": "Auxiliar Administrativo",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0028",
+  "publicada_em": "2026-12-06T17:42:56-03:00",
+  "dominio": "ulmis-store.exemplo",
+  "empresa": "Ulmis Store",
+  "titulo": "Cozinheiro",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0014",
+  "publicada_em": "2026-12-07T04:40:50-03:00",
+  "dominio": "ondareo-ind.exemplo",
+  "empresa": "Ondareo Indústria",
+  "titulo": "Motoboy",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0025",
+  "publicada_em": "2026-12-07T07:06:08-03:00",
+  "dominio": "tavrent-digital.exemplo",
+  "empresa": "Tavrent Digital",
+  "titulo": "Analista Financeiro",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0011",
+  "publicada_em": "2026-12-07T07:29:40-03:00",
+  "dominio": "torus-fit.exemplo",
+  "empresa": "Torus Fitness",
+  "titulo": "Cozinheiro",
   "portal": "portal de vagas (público)"
  },
  {
   "id_origem": "V-0009",
-  "publicada_em": "2026-12-07T22:43:52-03:00",
-  "dominio": "pellix-consultoria.exemplo",
-  "empresa": "Pellix Consultoria",
-  "titulo": "Analista de Processos",
+  "publicada_em": "2026-12-07T07:32:47-03:00",
+  "dominio": "vixix-clinica.exemplo",
+  "empresa": "Vixix Clínica",
+  "titulo": "Assistente de Departamento Pessoal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0016",
+  "publicada_em": "2026-12-07T10:55:59-03:00",
+  "dominio": "vixar-entregas.exemplo",
+  "empresa": "Vixar Entregas",
+  "titulo": "Cozinheiro",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0015",
+  "publicada_em": "2026-12-07T12:00:27-03:00",
+  "dominio": "torent-bistro.exemplo",
+  "empresa": "Torent Bistrô",
+  "titulo": "Auxiliar Financeiro",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0001",
+  "publicada_em": "2026-12-07T12:07:49-03:00",
+  "dominio": "norveo-obras.exemplo",
+  "empresa": "Norveo Construções",
+  "titulo": "Assistente de Departamento Pessoal",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0005",
+  "publicada_em": "2026-12-07T13:57:43-03:00",
+  "dominio": "aurar-digital.exemplo",
+  "empresa": "Aurar Digital",
+  "titulo": "Analista Financeiro",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0003",
+  "publicada_em": "2026-12-07T17:51:03-03:00",
+  "dominio": "koris-fit.exemplo",
+  "empresa": "Koris Fitness",
+  "titulo": "Auxiliar Administrativo",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0006",
+  "publicada_em": "2026-12-07T19:17:55-03:00",
+  "dominio": "selvix-ind.exemplo",
+  "empresa": "Selvix Indústria",
+  "titulo": "Recepcionista",
+  "portal": "portal de vagas (público)"
+ },
+ {
+  "id_origem": "V-0032",
+  "publicada_em": "2026-12-07T21:49:04-03:00",
+  "dominio": "ulmum-store.exemplo",
+  "empresa": "Ulmum Store",
+  "titulo": "Analista Fiscal de Varejo",
   "portal": "portal de vagas (público)"
  }
 ]

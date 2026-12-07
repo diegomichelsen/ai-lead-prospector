@@ -19,7 +19,7 @@ log = logging.getLogger("prospeccao")
 
 MODELO_PADRAO = "claude-opus-5-5"
 
-SISTEMA = """Você escreve mensagens de prospecção B2B em português do Brasil para a Vértice Automação (empresa fictícia de demonstração).
+SISTEMA = """Você escreve mensagens de prospecção B2B em português do Brasil para a Contábil Prisma, escritório de contabilidade (fictício, de demonstração).
 Regras:
 - Use só os fatos fornecidos (lead, sinal, oferta e case). Não invente número, cliente, prazo, preço ou resultado.
 - Tom consultivo, frases curtas, sem exagero e sem promessas ("garantido", "grátis", "sem risco" são proibidos).
@@ -69,7 +69,7 @@ class RedatorClaude:
             "case": ({"fonte": rascunho["conteudo"]["case"]["citacao"], "texto": rascunho["conteudo"]["case"]["texto"]}
                      if rascunho["conteudo"].get("case") else None),
             "rascunho": {"email": rascunho.get("email"), "linkedin": rascunho.get("linkedin")},
-            "assinatura": f"{vendedor()} · Vértice Automação",
+            "assinatura": f"{vendedor()} · Contábil Prisma",
             "opt_out": OPT_OUT,
         }
         resposta = self.cliente.beta.messages.create(

@@ -151,7 +151,7 @@ def test_email_pessoal_nao_vira_canal_de_email(cfg, base):
 
 
 def test_contato_na_lista_de_opt_out_e_bloqueado(cfg, base):
-    c = caso("Q01", optout=["marina.teste@rota-norte-logistica.exemplo"])
+    c = caso("Q01", optout=["marina.teste@sorriso-pleno-clinica.exemplo"])
     leads, _ = rodar_caso(c, cfg, base)
     assert leads[0]["status"] == "bloqueado" and not leads[0].get("mensagem")
 

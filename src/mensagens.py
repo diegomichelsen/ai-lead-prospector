@@ -18,18 +18,23 @@ import re
 
 from src.qualificacao import descrever_sinal
 
-OPT_OUT = "Se preferir não receber contatos da Vértice, responda SAIR e removemos seus dados da nossa lista."
-PROIBIDAS = ("garantido", "garantia de", "100% de", "grátis", "gratuito", "imperdível", "última chance", "sem risco")
-PERGUNTA = {"Automação de BPO financeiro": "como são feitos hoje a conciliação bancária e o fechamento mensal",
-            "Torre de controle logística": "como vocês acompanham hoje os atrasos e as ocorrências de entrega",
-            "Gestão de contratos de facilities": "como vocês medem hoje a margem de cada contrato",
-            "Operação de consultoria": "como vocês fazem hoje o apontamento de horas e o faturamento dos projetos",
-            "Dados e BI gerenciado": "como os indicadores chegam hoje à diretoria",
-            "Integração com ERP": "como está o plano de migração para o ERP novo"}
+OPT_OUT = "Se preferir não receber contatos da Contábil Prisma, responda SAIR e removemos seus dados da nossa lista."
+PROIBIDAS = ("garantido", "garantia de", "100% de", "grátis", "gratuito", "imperdível", "última chance", "sem risco", "zero imposto")
+PERGUNTA = {"Contabilidade para o Simples Nacional": "como vocês acompanham hoje o DAS e os prazos das obrigações",
+            "Planejamento tributário": "quando foi a última vez que alguém comparou o regime de vocês com os números atuais",
+            "Departamento pessoal e folha": "quem cuida hoje da folha, das férias e do eSocial",
+            "Troca de contador": "o que mais incomoda hoje no atendimento da contabilidade",
+            "Abertura e regularização de empresa": "como está a regularização da nova unidade",
+            "BPO financeiro para pequenas empresas": "como vocês controlam hoje contas a pagar e o caixa"}
+# Tema da oferta pelo sinal mais forte (consulta do RAG); sem sinal, o plano de contabilidade do Simples
+TEMA = [({"teto_simples", "simulador-impostos", "webinar_presenca", "webinar_inscricao", "guia-simples", "expansao", "investimento"},
+         "planejamento tributário regime Simples Presumido economia"),
+        ({"nova_filial"}, "abertura regularização CNPJ novas unidades"),
+        ({"contato"}, "troca de contador escritório anterior")]
 OBJECAO_POR_CONTEXTO = [  # (condição, seção de objecoes.md) — a resposta vem da base, com citação
-    (lambda lead, tipos: tipos & {"troca_erp", "expansao", "nova_filial", "investimento"}, "Agora não é o momento"),
-    (lambda lead, tipos: (lead.get("funcionarios") or 0) < 100, "Não temos equipe de TI"),
-    (lambda lead, tipos: lead.get("area") in ("financeiro", "tecnologia"), "Já temos ERP"),
+    (lambda lead, tipos: tipos & {"teto_simples", "expansao", "nova_filial", "investimento"}, "Agora não é o momento"),
+    (lambda lead, tipos: "contato" in tipos or lead.get("area") == "financeiro", "Já tenho contador"),
+    (lambda lead, tipos: (lead.get("funcionarios") or 0) < 10, "Contabilidade online é mais barata"),
     (lambda lead, tipos: True, "Preço"),
 ]
 
@@ -52,27 +57,33 @@ def abertura(lead: dict, sinal: dict | None, sinais: list[dict] | None = None) -
 
 def _abertura(lead: dict, sinal: dict | None, emp: str) -> str:
     if not sinal:
-        return f"Acompanho empresas de {(lead.get('setor') or 'serviços B2B').split(' (')[0].lower()} e a {emp} chamou minha atenção."
+        return f"Atendo empresas de {(lead.get('setor') or 'serviços e comércio').split(' (')[0].lower()} e a {emp} chamou minha atenção."
     t = sinal["tipo"]
     return {
-        "precos": "Vi que você conferiu os planos da Vértice no nosso site.",
-        "calculadora-roi": "Vi que você simulou o retorno na nossa calculadora de ROI.",
+        "precos": "Vi que você conferiu os planos da Contábil Prisma no nosso site.",
+        "simulador-impostos": "Vi que você usou o nosso simulador de impostos.",
         "contato": "Obrigado pelo pedido de contato no nosso site.",
-        "ebook-automacao-bpo": "Obrigado por baixar o nosso e-book de automação de BPO.",
-        "webinar_presenca": "Obrigado por participar do nosso webinar sobre automação de BPO e operações com IA.",
-        "webinar_inscricao": "Vi sua inscrição no nosso webinar sobre automação de BPO e operações com IA.",
+        "guia-simples": "Obrigado por baixar o nosso guia do Simples Nacional.",
+        "webinar_presenca": "Obrigado por participar do nosso webinar sobre a escolha do regime tributário.",
+        "webinar_inscricao": "Vi sua inscrição no nosso webinar sobre a escolha do regime tributário.",
         "vaga": f"Vi que a {emp} abriu vaga para {sinal['titulo']}.",
-        "troca_erp": f"Vi a notícia de que a {emp} iniciou a troca de ERP.",
+        "teto_simples": f"Vi a notícia de que a {emp} está crescendo e deve passar do teto do Simples Nacional.",
     }.get(t, f"Vi a notícia: {sinal['titulo']}.")
 
 
 def escolher_conteudo(lead: dict, base) -> dict:
     """RAG: oferta pelo contexto do lead (sinais + setor + área) e case pelo setor."""
-    tipos = {s["tipo"] for s in lead.get("sinais", [])}
-    consulta = " ".join([lead.get("setor") or "", lead.get("area") or ""] + [s["titulo"] for s in lead.get("sinais", []) if s["tipo"] == "vaga"])
-    if "troca_erp" in tipos:
-        consulta = "integração ERP troca " + consulta
-    oferta = (base.buscar(consulta, arquivo="oferta.md", top_k=1) or base.buscar("dados BI indicadores", arquivo="oferta.md", top_k=1))[0]
+    sinais = lead.get("sinais", [])
+    tipos = {s["tipo"] for s in sinais}
+    vagas = " ".join(s["titulo"] for s in sinais if s["tipo"] == "vaga")
+    principal = sinais[0]["tipo"] if sinais else None
+    if principal == "vaga" or (not principal and lead.get("area") in ("pessoal", "financeiro")):
+        texto = (vagas + " " + (lead.get("cargo") or "")).lower()
+        consulta = ("folha departamento pessoal admissões eSocial" if any(k in texto for k in ("pessoal", "rh", "folha", " dp"))
+                    else "contas pagar receber conciliação caixa" if "financ" in texto else "contabilidade Simples Nacional DAS obrigações")
+    else:
+        consulta = next((q for chaves, q in TEMA if principal in chaves), "contabilidade Simples Nacional DAS obrigações")
+    oferta = (base.buscar(consulta, arquivo="oferta.md", top_k=1) or base.buscar("contabilidade Simples Nacional DAS", arquivo="oferta.md", top_k=1))[0]
     case = base.buscar(f"case {lead.get('setor') or ''}", arquivo="cases.md", top_k=1)
     sec_obj = next(sec for cond, sec in OBJECAO_POR_CONTEXTO if cond(lead, tipos))
     objecao = base.trecho(f"objecoes.md › {sec_obj}")
@@ -88,7 +99,7 @@ def montar(lead: dict, base, cfg) -> dict:
     nome = lead.get("primeiro_nome") or "tudo bem"
     emp = lead.get("empresa") or "sua empresa"
     frases_oferta = base.frases(c["oferta"]["citacao"])
-    frase_case = base.frases(c["case"]["citacao"])[0] if c["case"] else ""
+    frase_case = " ".join(base.frases(c["case"]["citacao"])) if c["case"] else ""
     fontes = [c["oferta"]["citacao"]] + ([c["case"]["citacao"]] if c["case"] else [])
     abre = abertura(lead, principal, sinais)
     email = None
@@ -98,7 +109,7 @@ def montar(lead: dict, base, cfg) -> dict:
             f"{abre} {' '.join(frases_oferta)}",
             (f"Um exemplo: {frase_case[0].lower()}{frase_case[1:]}" if frase_case else ""),
             f"Faz sentido conversarmos 20 minutos nesta semana para ver se isso se aplica à {emp}?",
-            f"{vendedor()} · Vértice Automação",
+            f"{vendedor()} · Contábil Prisma",
             OPT_OUT,
         ] if p)
         email = {"assunto": f"{emp} · {c['oferta']['titulo']}", "corpo": corpo}
@@ -106,9 +117,9 @@ def montar(lead: dict, base, cfg) -> dict:
     linkedin = None
     if "linkedin" in lead.get("canais", []):
         curta = abre if len(abre) < 110 else f"Vi a novidade da {emp}."
-        linkedin = f"Olá, {nome}! {curta} Trabalho com {tema} para empresas como a {emp}. Posso te mandar um case curto?"
+        linkedin = f"Olá, {nome}! {curta} Ajudo empresas como a {emp} com {tema}. Posso te mandar um case curto?"
         if len(linkedin) > cfg.limite_linkedin:
-            linkedin = f"Olá, {nome}! Trabalho com {tema} para empresas como a {emp}. Posso te mandar um case curto?"
+            linkedin = f"Olá, {nome}! Ajudo empresas como a {emp} com {tema}. Posso te mandar um case curto?"
     roteiro = [f"Abertura: {abre}", f"Diagnóstico: na {emp}, {PERGUNTA.get(c['oferta']['titulo'], 'como esse processo funciona hoje')}? Quanto disso ainda é manual?"]
     if frase_case:
         roteiro.append(f"Prova: {frase_case}")

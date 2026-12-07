@@ -54,7 +54,7 @@ class Config:
     smtp_porta: int = field(default_factory=lambda: _int("SMTP_PORTA", 587))
     smtp_usuario: str = field(default_factory=lambda: os.getenv("SMTP_USUARIO", ""))
     smtp_senha: str = field(default_factory=lambda: os.getenv("SMTP_SENHA", ""))
-    email_relatorio: str = field(default_factory=lambda: os.getenv("EMAIL_RELATORIO", "vendas@vertice.exemplo"))
+    email_relatorio: str = field(default_factory=lambda: os.getenv("EMAIL_RELATORIO", "comercial@prisma.exemplo"))
     atraso_demo_ms: int = field(default_factory=lambda: _int("DEMO_ATRASO_MS", 0))
 
     @property
