@@ -1,0 +1,17 @@
+{
+ "descricao": "Falhas planejadas para demonstrar retry com backoff, alerta e retomada sem perda (o cursor da fonte só avança com sucesso).",
+ "falhas": [
+  {
+   "ciclo": 9,
+   "fonte": "noticias",
+   "falhas_seguidas": 1,
+   "erro": "HTTP 503 do provedor de notícias"
+  },
+  {
+   "ciclo": 17,
+   "fonte": "linkedin_publico",
+   "falhas_seguidas": 3,
+   "erro": "timeout na coleta (limite de requisições)"
+  }
+ ]
+}

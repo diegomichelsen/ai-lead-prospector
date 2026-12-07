@@ -1,0 +1,61 @@
+cnpj,razao_social,nome_fantasia,dominio,cnae,setor,funcionarios,cidade,uf,telefone_comercial,aberta_em
+41.328.242/0001-23,Tavra Contábil Ltda,Tavra Contábil,tavra-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,396,São Paulo,SP,(11) 3858-9935,2000-07-10
+87.127.674/0001-35,Vala Contábil Ltda,Vala Contábil,vala-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,416,Porto Alegre,RS,(51) 3765-9928,2011-04-17
+30.814.532/0001-53,Koreo Contábil Ltda,Koreo Contábil,koreo-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,192,São Paulo,SP,(11) 3259-4527,2022-06-11
+54.718.370/0001-15,Ondaria Contábil Ltda,Ondaria Contábil,ondaria-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,423,Campinas,SP,(19) 3570-9785,2001-07-11
+56.691.296/0001-18,Zaneo Contábil Ltda,Zaneo Contábil,zaneo-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,524,Goiânia,GO,(62) 3777-4733,2022-05-11
+91.954.473/0001-30,Vixa Contábil Ltda,Vixa Contábil,vixa-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,239,Florianópolis,SC,(48) 3463-4432,2019-05-11
+41.267.573/0001-58,Pellis Contábil Ltda,Pellis Contábil,pellis-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,188,Curitiba,PR,(41) 3755-4598,2019-06-10
+18.316.680/0001-50,Vixix Contábil Ltda,Vixix Contábil,vixix-contabil.exemplo,6920-6/01 Atividades de contabilidade,Contabilidade e BPO financeiro,158,Rio de Janeiro,RJ,(21) 3771-9179,2010-08-12
+78.369.864/0001-84,Selvon Logística Ltda,Selvon Logística,selvon-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,269,Porto Alegre,RS,(51) 3697-7543,2009-04-12
+24.256.742/0001-30,Solvum Logística Ltda,Solvum Logística,solvum-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,455,Campinas,SP,(19) 3796-7916,2017-02-16
+80.981.111/0001-97,Dexora Logística Ltda,Dexora Logística,dexora-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,419,Joinville,SC,(47) 3217-9797,2022-05-15
+10.839.996/0001-43,Lumieo Logística Ltda,Lumieo Logística,lumieo-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,36,Florianópolis,SC,(48) 3880-3927,2014-02-14
+57.880.265/0001-79,Tavrent Logística Ltda,Tavrent Logística,tavrent-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,44,Goiânia,GO,(62) 3643-1009,2017-06-17
+82.180.187/0001-72,Aureo Logística Ltda,Aureo Logística,aureo-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,9,Porto Alegre,RS,(51) 3878-9727,2022-03-12
+77.993.721/0001-64,Ulmum Logística Ltda,Ulmum Logística,ulmum-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,26,Recife,PE,(81) 3652-4295,2020-05-16
+76.562.223/0001-41,Ulmis Logística Ltda,Ulmis Logística,ulmis-log.exemplo,4930-2/02 Transporte rodoviário de carga,Logística e transporte,165,Rio de Janeiro,RJ,(21) 3165-6539,1998-09-13
+90.160.334/0001-18,Korar Facilities Ltda,Korar Facilities,korar-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,8,São Paulo,SP,(11) 3980-6413,2000-09-13
+26.840.684/0001-83,Selvis Facilities Ltda,Selvis Facilities,selvis-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,35,Joinville,SC,(47) 3348-8749,2011-04-11
+62.578.984/0001-16,Lumiis Facilities Ltda,Lumiis Facilities,lumiis-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,394,Florianópolis,SC,(48) 3769-2612,1999-07-15
+67.243.532/0001-33,Lumiar Facilities Ltda,Lumiar Facilities,lumiar-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,28,Porto Alegre,RS,(51) 3573-5092,2000-08-18
+21.871.969/0001-40,Lumiix Facilities Ltda,Lumiix Facilities,lumiix-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,586,Recife,PE,(81) 3516-8956,2013-04-16
+59.371.902/0001-68,Toron Facilities Ltda,Toron Facilities,toron-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,12,Florianópolis,SC,(48) 3533-8973,2002-04-14
+17.865.421/0001-17,Norvix Facilities Ltda,Norvix Facilities,norvix-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,75,Goiânia,GO,(62) 3698-8811,2014-09-12
+18.709.169/0001-96,Torent Facilities Ltda,Torent Facilities,torent-facilities.exemplo,8111-7/00 Serviços combinados para apoio a edifícios,Facilities e terceirização,942,Campinas,SP,(19) 3340-7615,2001-04-19
+94.697.678/0001-76,Pellix Consultoria Ltda,Pellix Consultoria,pellix-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,30,Goiânia,GO,(62) 3367-4346,2019-06-13
+48.568.423/0001-19,Selvia Consultoria Ltda,Selvia Consultoria,selvia-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,54,Curitiba,PR,(41) 3569-2638,2000-09-13
+18.350.478/0001-46,Solveo Consultoria Ltda,Solveo Consultoria,solveo-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,1324,Curitiba,PR,(41) 3548-9900,2020-05-19
+94.206.237/0001-43,Valis Consultoria Ltda,Valis Consultoria,valis-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,109,Recife,PE,(81) 3209-3546,2006-05-19
+91.973.370/0001-74,Norvane Consultoria Ltda,Norvane Consultoria,norvane-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,35,Rio de Janeiro,RJ,(21) 3357-1832,2000-07-14
+91.368.265/0001-66,Torix Consultoria Ltda,Torix Consultoria,torix-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,332,Rio de Janeiro,RJ,(21) 3822-8007,2015-01-11
+57.696.665/0001-28,Ondarane Consultoria Ltda,Ondarane Consultoria,ondarane-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,270,Curitiba,PR,(41) 3230-1685,2007-06-10
+55.898.673/0001-62,Aurar Consultoria Ltda,Aurar Consultoria,aurar-consultoria.exemplo,7020-4/00 Consultoria em gestão empresarial,Consultoria empresarial,367,Porto Alegre,RS,(51) 3867-3532,2005-03-12
+52.901.521/0001-95,Fenix Tech Ltda,Fenix Tech,fenix-tech.exemplo,6201-5/01 Desenvolvimento de software sob encomenda,Tecnologia e software house,492,Curitiba,PR,(41) 3852-5065,2006-03-11
+68.458.412/0001-39,Dexix Tech Ltda,Dexix Tech,dexix-tech.exemplo,6201-5/01 Desenvolvimento de software sob encomenda,Tecnologia e software house,164,Joinville,SC,(47) 3124-4164,2010-06-14
+61.795.963/0001-78,Ondareo Tech Ltda,Ondareo Tech,ondareo-tech.exemplo,6201-5/01 Desenvolvimento de software sob encomenda,Tecnologia e software house,219,Rio de Janeiro,RJ,(21) 3128-2889,2006-03-19
+54.846.905/0001-50,Selvix Tech Ltda,Selvix Tech,selvix-tech.exemplo,6201-5/01 Desenvolvimento de software sob encomenda,Tecnologia e software house,273,Campinas,SP,(19) 3720-9379,2001-07-19
+10.632.925/0001-78,Norveo Comunicação Ltda,Norveo Comunicação,norveo-com.exemplo,7311-4/00 Agências de publicidade,Agência de marketing B2B,401,São Paulo,SP,(11) 3836-4228,2009-07-11
+25.837.407/0001-74,Ulmus Comunicação Ltda,Ulmus Comunicação,ulmus-com.exemplo,7311-4/00 Agências de publicidade,Agência de marketing B2B,208,Goiânia,GO,(62) 3782-7691,2008-07-14
+58.793.866/0001-32,Zanon Comunicação Ltda,Zanon Comunicação,zanon-com.exemplo,7311-4/00 Agências de publicidade,Agência de marketing B2B,365,Porto Alegre,RS,(51) 3682-5930,2010-09-10
+84.721.770/0001-51,Marqeo Comunicação Ltda,Marqeo Comunicação,marqeo-com.exemplo,7311-4/00 Agências de publicidade,Agência de marketing B2B,288,Porto Alegre,RS,(51) 3552-8244,2019-04-18
+46.627.779/0001-91,Ravane Engenharia Ltda,Ravane Engenharia,ravane-eng.exemplo,7112-0/00 Serviços de engenharia,Engenharia e projetos,367,Curitiba,PR,(41) 3443-2530,2022-04-14
+41.586.725/0001-19,Vixar Engenharia Ltda,Vixar Engenharia,vixar-eng.exemplo,7112-0/00 Serviços de engenharia,Engenharia e projetos,15,Curitiba,PR,(41) 3524-4185,2020-07-17
+10.868.981/0001-23,Dexar Engenharia Ltda,Dexar Engenharia,dexar-eng.exemplo,7112-0/00 Serviços de engenharia,Engenharia e projetos,448,Curitiba,PR,(41) 3535-4585,2003-09-17
+81.709.424/0001-66,Itaron Engenharia Ltda,Itaron Engenharia,itaron-eng.exemplo,7112-0/00 Serviços de engenharia,Engenharia e projetos,363,Joinville,SC,(47) 3934-9270,2011-09-17
+41.960.752/0001-45,Caelane Saúde Ocupacional Ltda,Caelane Saúde Ocupacional,caelane-saude.exemplo,8630-5/03 Medicina do trabalho,Saúde ocupacional,442,Joinville,SC,(47) 3896-9540,2013-04-14
+52.427.653/0001-20,Itara Saúde Ocupacional Ltda,Itara Saúde Ocupacional,itara-saude.exemplo,8630-5/03 Medicina do trabalho,Saúde ocupacional,120,Belo Horizonte,MG,(31) 3254-4788,2010-03-13
+17.311.952/0001-63,Fenus Saúde Ocupacional Ltda,Fenus Saúde Ocupacional,fenus-saude.exemplo,8630-5/03 Medicina do trabalho,Saúde ocupacional,249,Recife,PE,(81) 3888-1320,2022-07-17
+63.651.865/0001-79,Valus Saúde Ocupacional Ltda,Valus Saúde Ocupacional,valus-saude.exemplo,8630-5/03 Medicina do trabalho,Saúde ocupacional,459,Belo Horizonte,MG,(31) 3717-4613,2013-04-14
+95.795.917/0001-61,Fenum Advogados Ltda,Fenum Advogados,fenum-adv.exemplo,6911-7/01 Serviços advocatícios,Jurídico empresarial,420,São Paulo,SP,(11) 3269-8657,2002-09-10
+64.238.987/0001-69,Koris Advogados Ltda,Koris Advogados,koris-adv.exemplo,6911-7/01 Serviços advocatícios,Jurídico empresarial,25,São Paulo,SP,(11) 3151-5262,2010-06-13
+58.384.870/0001-63,Itarus Advogados Ltda,Itarus Advogados,itarus-adv.exemplo,6911-7/01 Serviços advocatícios,Jurídico empresarial,179,Rio de Janeiro,RJ,(21) 3954-2341,2013-01-18
+93.141.872/0001-13,Torus Advogados Ltda,Torus Advogados,torus-adv.exemplo,6911-7/01 Serviços advocatícios,Jurídico empresarial,176,Porto Alegre,RS,(51) 3304-1333,2017-03-13
+37.576.816/0001-42,Brevum Store Ltda,Brevum Store,brevum-store.exemplo,4781-4/00 Comércio varejista de vestuário,Varejo (B2C),442,Campinas,SP,(19) 3477-3749,2017-02-12
+49.689.793/0001-58,Marqa Store Ltda,Marqa Store,marqa-store.exemplo,4781-4/00 Comércio varejista de vestuário,Varejo (B2C),14,Goiânia,GO,(62) 3832-4249,2000-04-11
+82.901.142/0001-54,Marqis Store Ltda,Marqis Store,marqis-store.exemplo,4781-4/00 Comércio varejista de vestuário,Varejo (B2C),773,Goiânia,GO,(62) 3538-7071,2000-09-15
+56.750.948/0001-68,Valia Escola Ltda,Valia Escola,valia-escola.exemplo,8513-9/00 Ensino fundamental,Educação básica,42,Joinville,SC,(47) 3256-8135,2003-09-14
+85.374.430/0001-41,Pellent Escola Ltda,Pellent Escola,pellent-escola.exemplo,8513-9/00 Ensino fundamental,Educação básica,475,Joinville,SC,(47) 3188-5569,2012-04-17
+73.971.432/0001-33,Korora Escola Ltda,Korora Escola,korora-escola.exemplo,8513-9/00 Ensino fundamental,Educação básica,299,Florianópolis,SC,(48) 3317-6813,2006-06-14
+86.818.382/0001-81,Automatiza Mais Automação Ltda,Automatiza Mais,automatiza-mais.exemplo,6204-0/00 Consultoria em tecnologia da informação,Automação de processos,62,São Paulo,SP,(11) 3629-4130,2015-03-10
+20.347.837/0001-62,Fluxo Ágil Automação Ltda,Fluxo Ágil,fluxo-agil.exemplo,6204-0/00 Consultoria em tecnologia da informação,Automação de processos,185,Curitiba,PR,(41) 3668-4937,2015-03-10

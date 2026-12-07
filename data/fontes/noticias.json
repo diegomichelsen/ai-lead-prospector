@@ -1,0 +1,101 @@
+[
+ {
+  "id_origem": "N-0006",
+  "publicada_em": "2026-12-01T10:32:58-03:00",
+  "dominio": "ravane-eng.exemplo",
+  "empresa": "Ravane Engenharia",
+  "tipo": "nova_filial",
+  "titulo": "Ravane Engenharia inaugura nova filial em Belo Horizonte",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0009",
+  "publicada_em": "2026-12-01T20:07:29-03:00",
+  "dominio": "dexix-tech.exemplo",
+  "empresa": "Dexix Tech",
+  "tipo": "expansao",
+  "titulo": "Dexix Tech anuncia expansão e contratação de 80 pessoas em Porto Alegre",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0001",
+  "publicada_em": "2026-12-04T18:36:26-03:00",
+  "dominio": "aurar-consultoria.exemplo",
+  "empresa": "Aurar Consultoria",
+  "tipo": "investimento",
+  "titulo": "Aurar Consultoria recebe aporte para crescer a operação",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0003",
+  "publicada_em": "2026-12-05T06:16:13-03:00",
+  "dominio": "vixix-contabil.exemplo",
+  "empresa": "Vixix Contábil",
+  "tipo": "expansao",
+  "titulo": "Vixix Contábil anuncia expansão e contratação de 80 pessoas em São Paulo",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0007",
+  "publicada_em": "2026-12-05T10:37:40-03:00",
+  "dominio": "zanon-com.exemplo",
+  "empresa": "Zanon Comunicação",
+  "tipo": "nova_filial",
+  "titulo": "Zanon Comunicação inaugura nova filial em Curitiba",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0011",
+  "publicada_em": "2026-12-06T08:00:10-03:00",
+  "dominio": "torent-facilities.exemplo",
+  "empresa": "Torent Facilities",
+  "tipo": "expansao",
+  "titulo": "Torent Facilities anuncia expansão e contratação de 80 pessoas em São Paulo",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0002",
+  "publicada_em": "2026-12-06T09:30:49-03:00",
+  "dominio": "pellix-consultoria.exemplo",
+  "empresa": "Pellix Consultoria",
+  "tipo": "investimento",
+  "titulo": "Pellix Consultoria recebe aporte para crescer a operação",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0005",
+  "publicada_em": "2026-12-06T11:40:34-03:00",
+  "dominio": "torus-adv.exemplo",
+  "empresa": "Torus Advogados",
+  "tipo": "troca_erp",
+  "titulo": "Torus Advogados inicia troca de ERP e revisão de processos financeiros",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0008",
+  "publicada_em": "2026-12-06T12:54:15-03:00",
+  "dominio": "zaneo-contabil.exemplo",
+  "empresa": "Zaneo Contábil",
+  "tipo": "expansao",
+  "titulo": "Zaneo Contábil anuncia expansão e contratação de 80 pessoas em Belo Horizonte",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0010",
+  "publicada_em": "2026-12-06T16:47:11-03:00",
+  "dominio": "tavra-contabil.exemplo",
+  "empresa": "Tavra Contábil",
+  "tipo": "expansao",
+  "titulo": "Tavra Contábil anuncia expansão e contratação de 80 pessoas em Belo Horizonte",
+  "veiculo": "imprensa regional (pública)"
+ },
+ {
+  "id_origem": "N-0004",
+  "publicada_em": "2026-12-07T11:18:40-03:00",
+  "dominio": "ulmis-log.exemplo",
+  "empresa": "Ulmis Logística",
+  "tipo": "expansao",
+  "titulo": "Ulmis Logística anuncia expansão e contratação de 80 pessoas em São Paulo",
+  "veiculo": "imprensa regional (pública)"
+ }
+]
