@@ -3,14 +3,15 @@
 [![Prospecção de leads](https://github.com/diegomichelsen/ai-lead-prospector/actions/workflows/prospeccao.yml/badge.svg)](https://github.com/diegomichelsen/ai-lead-prospector/actions/workflows/prospeccao.yml)
 [![Testes](https://github.com/diegomichelsen/ai-lead-prospector/actions/workflows/testes.yml/badge.svg)](https://github.com/diegomichelsen/ai-lead-prospector/actions/workflows/testes.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Testes](https://img.shields.io/badge/testes-25%20passando-brightgreen)
+![Testes](https://img.shields.io/badge/testes-39%20passando-brightgreen)
+![MCP](https://img.shields.io/badge/MCP-server%20stdio-6E56CF)
 ![Avaliação](https://img.shields.io/badge/avaliação-30%2F30%20casos-brightgreen)
 ![n8n](https://img.shields.io/badge/n8n-orquestração-EA4B71?logo=n8n&logoColor=white)
 ![Licença](https://img.shields.io/badge/licença-MIT-blue)
 
-**EN** · Round-the-clock lead prospecting for an accounting firm that sells to small and mid-sized businesses (clinics, retail, restaurants, digital agencies). Every 6 hours n8n opens a capture window: five source connectors (site form, webinar, public professional profiles, job posts, news) are read from a cursor with overlap, retry and backoff; records are deduplicated idempotently (canonical e-mail, profile URL, name + domain) and enriched (company from open CNPJ data, sector, headcount, seniority, legal basis). Each lead gets an explainable 0-100 score whose every component cites the ICP through RAG, a potential band (A today, B this week, C nurture, D discard), and, for A/B, a suggested personalized message (e-mail, LinkedIn note, call script) built from the right plan (Simples Nacional bookkeeping, tax planning, payroll, switching accountants) and a case retrieved by RAG and checked by guardrails. **Nothing is sent automatically**: the seller approves, sends and logs the contact in the panel. Opt-out, personal e-mails and competing accounting firms are blocked before any message (LGPD). Daily and weekly reports go out as HTML, PDF and e-mail. Demo data is fictional.
+**EN** · Round-the-clock lead prospecting for an accounting firm that sells to small and mid-sized businesses (clinics, retail, restaurants, digital agencies). Every 6 hours n8n opens a capture window: five source connectors (site form, webinar, public professional profiles, job posts, news) are read from a cursor with overlap, retry and backoff; records are deduplicated idempotently (canonical e-mail, profile URL, name + domain) and enriched (company from open CNPJ data, sector, headcount, seniority, legal basis). Each lead gets an explainable 0-100 score whose every component cites the ICP through RAG, a potential band (A today, B this week, C nurture, D discard), and, for A/B, a suggested personalized message (e-mail, LinkedIn note, call script) built from the right plan (Simples Nacional bookkeeping, tax planning, payroll, switching accountants) and a case retrieved by RAG and checked by guardrails. **Nothing is sent automatically**: the seller approves, sends and logs the contact in the panel. Opt-out, personal e-mails and competing accounting firms are blocked before any message (LGPD). Daily and weekly reports go out as HTML, PDF and e-mail. Demo data is fictional. An **MCP server** (`python -m src.mcp_radar`) exposes the queue, the explained score and the suggested messages as read-only tools, and the **`qualificar-lead` skill** teaches an agent (Claude Code, Claude Desktop) to answer "which leads should I contact today, and why?".
 
-**PT-BR** · Prospecção 24 h de clientes para um escritório de contabilidade que atende pequenas e médias empresas (clínicas, comércio, restaurantes, agências). A cada 6 horas o n8n abre uma janela de captação: cinco conectores (formulário do site, webinar, perfis profissionais públicos, vagas, notícias) são lidos a partir de um cursor com sobreposição, retry e backoff; os registros são deduplicados com idempotência (e-mail canônico, URL do perfil, nome + domínio) e enriquecidos (empresa pelos dados abertos do CNPJ, setor, número de funcionários, senioridade, base legal). Cada lead recebe uma nota 0-100 explicável em que cada componente cita o ICP via RAG, uma faixa de potencial (A contatar hoje, B na semana, C nutrição, D descartar) e, para A/B, uma mensagem personalizada sugerida (e-mail, nota do LinkedIn, roteiro de ligação) com o plano certo (contabilidade do Simples, planejamento tributário, folha, troca de contador) e um case recuperados por RAG e checada por guardrails. **Nada é enviado sozinho**: a vendedora aprova, envia e registra o contato no painel. Opt-out, e-mail pessoal e outros escritórios de contabilidade são barrados antes de qualquer mensagem (LGPD). Relatórios diário e semanal saem em HTML, PDF e e-mail.
+**PT-BR** · Prospecção 24 h de clientes para um escritório de contabilidade que atende pequenas e médias empresas (clínicas, comércio, restaurantes, agências). A cada 6 horas o n8n abre uma janela de captação: cinco conectores (formulário do site, webinar, perfis profissionais públicos, vagas, notícias) são lidos a partir de um cursor com sobreposição, retry e backoff; os registros são deduplicados com idempotência (e-mail canônico, URL do perfil, nome + domínio) e enriquecidos (empresa pelos dados abertos do CNPJ, setor, número de funcionários, senioridade, base legal). Cada lead recebe uma nota 0-100 explicável em que cada componente cita o ICP via RAG, uma faixa de potencial (A contatar hoje, B na semana, C nutrição, D descartar) e, para A/B, uma mensagem personalizada sugerida (e-mail, nota do LinkedIn, roteiro de ligação) com o plano certo (contabilidade do Simples, planejamento tributário, folha, troca de contador) e um case recuperados por RAG e checada por guardrails. **Nada é enviado sozinho**: a vendedora aprova, envia e registra o contato no painel. Opt-out, e-mail pessoal e outros escritórios de contabilidade são barrados antes de qualquer mensagem (LGPD). Relatórios diário e semanal saem em HTML, PDF e e-mail. Um **MCP server** (`python -m src.mcp_radar`) expõe a fila, a nota explicada e as mensagens sugeridas como tools só leitura, e a **skill `qualificar-lead`** ensina um agente (Claude Code, Claude Desktop) a responder "quais leads contatar hoje e por quê?".
 
 ![Demonstração: 28 janelas de 6 h pelo webhook do n8n, fila Contatar hoje com nota explicada e plano sugerido, aprovação humana, execução no n8n com alerta, funil, relatórios e avaliação](docs/demo.gif)
 
@@ -29,6 +30,7 @@
 - [Estrutura do repositório](#estrutura-do-repositório)
 - [Rodando na sua máquina](#rodando-na-sua-máquina) · [ver o processo no n8n](#ver-o-processo-inteiro-no-n8n) · [regravar o GIF](#regravar-o-gif)
 - [Usando o Claude](#usando-o-claude)
+- [MCP server e skill](#mcp-server-e-skill)
 - [Configuração](#configuração)
 - [Publicação](#publicação)
 - [Do demo à produção](#do-demo-à-produção)
@@ -141,7 +143,7 @@ Todas no código e auditáveis; o ICP em `data/base_conhecimento/icp.md` é a fo
 
 ## Qualidade e confiabilidade
 
-- **25 testes** (`pytest`), um por regra: 28 ciclos, nenhum lead duplicado, reentrega idempotente, fonte fora do ar sem perda, retry com backoff, opt-out sem canal nem mensagem, concorrente em D, guardrails (número inventado, sem opt-out, LinkedIn longo), contato bloqueado sem aprovação, nota com citação do ICP, relatórios HTML/PDF, painel embutido sem quebrar o `<script>` e o gate da avaliação.
+- **39 testes** (`pytest`), um por regra: 28 ciclos, nenhum lead duplicado, reentrega idempotente, fonte fora do ar sem perda, retry com backoff, opt-out sem canal nem mensagem, concorrente em D, guardrails (número inventado, sem opt-out, LinkedIn longo), contato bloqueado sem aprovação, nota com citação do ICP, relatórios HTML/PDF, painel embutido sem quebrar o `<script>`, o gate da avaliação e o MCP server (tools só leitura, sem dado pessoal nas respostas, opt-out e concorrente sem mensagem, conversa real por stdio e skill citando só tools que existem).
 - **CI antes de tudo**: lint (ruff), testes, avaliação e checagem de que dados e workflows do n8n batem com os geradores, a cada push e PR. O job diário só publica se o gate passar.
 - **Reprodutível**: seed fixa, modelo de mensagem determinístico, PDF com data de criação fixa.
 - **Sem credenciais no código**: tudo por variável de ambiente; segredos só via `secrets.*` no Actions.
@@ -166,12 +168,15 @@ Todas no código e auditáveis; o ICP em `data/base_conhecimento/icp.md` é a fo
 │   ├── avaliacao.py        # avaliação automática (gate do CI)
 │   ├── observabilidade.py  # Execucao (ms por etapa), log, auditoria, alerta Slack
 │   ├── config.py           # Config 12-factor
-│   └── api/main.py         # FastAPI: etapas para o n8n, fila do vendedor, simulador e painel
-├── tests/test_prospeccao.py
+│   ├── api/main.py         # FastAPI: etapas para o n8n, fila do vendedor, simulador e painel
+│   └── mcp_radar/          # MCP server (stdio): consultas.py (regras das tools) · __main__.py (server)
+├── skills/qualificar-lead/ # SKILL.md: como o agente usa as tools (também em .claude/skills/)
+├── .mcp.json               # registra o server "radar" no Claude Code ao abrir o repo
+├── tests/                  # test_prospeccao.py · test_mcp_radar.py
 ├── data/                   # fontes/*.json, empresas.csv, optout.csv, base_conhecimento/*.md, avaliacao.json
 ├── n8n/workflows/          # ciclo-prospeccao, relatorios, alerta-falha (gerados por scripts/gerar_workflows.py)
 ├── docs/                   # GitHub Pages: index.html (painel) · resultado.json · relatorios/ · demo.gif
-├── scripts/                # gerar_workflows.py · gravar_gif.py · gravar_gif.sh
+├── scripts/                # gerar_workflows.py · gravar_gif.py · gravar_gif.sh · demo_mcp.py
 ├── output/                 # gerado em runtime: leads.xlsx, prospeccao.db, auditoria.jsonl, execucao.log, e-mails
 ├── docker-compose.yml      # API + n8n (importa e publica os workflows sozinho)
 └── .github/workflows/      # testes.yml (push/PR) · prospeccao.yml (diário)
@@ -212,6 +217,73 @@ bash scripts/gravar_gif.sh     # sobe a stack, espera ficar pronta e grava docs/
 
 Com `ANTHROPIC_API_KEY` no `.env` (ou `ant auth login`), o Claude (`claude-opus-5-5`, saída estruturada em JSON) reescreve a mensagem sugerida a partir do rascunho, do plano e do case citados. Ele não decide nota, faixa, canal nem envio: a mensagem dele passa pelos mesmos guardrails e ainda precisa estar fundamentada nos trechos citados; se reprovar, falhar ou recusar, fica a versão determinística. `MODO_IA=simulado` força o modelo determinístico (é o que o CI usa).
 
+## MCP server e skill
+
+O Radar também fala [MCP (Model Context Protocol)](https://modelcontextprotocol.io): um agente consulta a prospecção com tools, sem tocar no banco nem no painel. O server usa o SDK oficial (`mcp`, `MCPServer`) e roda por stdio.
+
+| Tool | O que devolve |
+|---|---|
+| `fila_de_hoje` | Leads A/B para contatar hoje, na ordem do painel, com nota, motivo, *por que agora* e canal sugerido |
+| `buscar_leads` | Filtro por texto (sem acento), faixa (`A,B`), setor, UF, status e nota mínima |
+| `explicar_nota` | Pontos por critério com o trecho do ICP que justifica cada um (RAG), sinais e evolução da nota |
+| `sugerir_mensagem` | Rascunho já validado pelos guardrails (e-mail, LinkedIn, roteiro), com plano e case citados |
+| `consultar_base` | Busca no ICP, oferta, cases e respostas a objeções |
+| `verificar_optout` | Se um e-mail ou telefone pediu para não ser contatado |
+| `resumo_semana` | KPIs, funil e resultado da avaliação |
+
+**Regras do server**
+
+- **Só leitura.** Todas as tools são marcadas `readOnlyHint`; nenhuma aprova, envia ou altera lead. A resposta de `fila_de_hoje` e de `sugerir_mensagem` lembra que a vendedora aprova e envia pelo painel.
+- **LGPD.** Nenhuma resposta traz e-mail, telefone ou URL de perfil, só os canais disponíveis (minimização). Lead com opt-out aparece só como bloqueado, sem nome, e não é encontrado por busca de nome.
+- **Mesmas regras do motor.** Concorrente e faixas C/D não recebem mensagem; a nota não é recalculada pelo agente.
+- **Erros de uso viram resposta de erro** com orientação (ex.: id inexistente → "use `buscar_leads`"), sem derrubar o server.
+
+A skill [`skills/qualificar-lead/SKILL.md`](skills/qualificar-lead/SKILL.md) ensina o agente a usar as tools: fluxos para "quem contato hoje", "por que essa nota", "me dá a mensagem" e objeções, sempre citando a fonte e fechando com "Rascunho para sua aprovação. Nada foi enviado."
+
+**Usar no Claude Code:** abra o repositório. O `.mcp.json` registra o server `radar` e a skill está em `.claude/skills/`. Pergunte: *"quais leads contatar hoje e por quê?"*.
+
+**Usar no Claude Desktop** (`claude_desktop_config.json`):
+
+```json
+{ "mcpServers": { "radar": { "command": "python", "args": ["-m", "src.mcp_radar"], "cwd": "/caminho/ai-lead-prospector" } } }
+```
+
+**Demo sem agente:** `python scripts/demo_mcp.py` sobe o server, conecta um cliente MCP real por stdio e faz a pergunta do dia. Saída com os dados de 07/12/2026:
+
+```text
+tools: fila_de_hoje, buscar_leads, explicar_nota, sugerir_mensagem, consultar_base, verificar_optout, resumo_semana 
+
+Fila de 2026-12-07: 25 leads, 5 quentes. Top 3:
+
+▸ André Souza · CEO · Selvia Digital — nota 88 (A)
+  por que agora: visitou a página de planos; Selvia Digital recebe aporte para abrir novas unidades
+  Setor              25/25  Agências e serviços digitais · setor prioritário  [icp.md › Setores prioritários]
+  Porte              20/20  5 funcionários  [icp.md › Porte ideal]
+  Decisor            20/20  CEO · C-level/diretoria  [icp.md › Decisores]
+  Sinais de compra   23/35  visitou a página de planos (+15); Selvia Digital recebe aporte para abrir novas unidades (+8)  [icp.md › Sinais de compra]
+  canal: linkedin · fontes: oferta.md › Contabilidade para o Simples Nacional, cases.md › Case agências e serviços digitais
+
+▸ Carla Vieira · Gerente Administrativa · Selveo Digital — nota 86 (A)
+  por que agora: usou o simulador de impostos; vaga aberta: Analista Fiscal
+  Setor              25/25  Agências e serviços digitais · setor prioritário  [icp.md › Setores prioritários]
+  Porte              20/20  21 funcionários  [icp.md › Porte ideal]
+  Decisor            14/20  Gerente Administrativa · gestão  [icp.md › Decisores]
+  Sinais de compra   27/35  usou o simulador de impostos (+15); vaga aberta: Analista Fiscal (+12)  [icp.md › Sinais de compra]
+  canal: email · fontes: oferta.md › Planejamento tributário, cases.md › Case agências e serviços digitais
+
+▸ Rodrigo Batista · Proprietário · Ondarane Digital — nota 80 (A)
+  por que agora: usou o simulador de impostos
+  Setor              25/25  Agências e serviços digitais · setor prioritário  [icp.md › Setores prioritários]
+  Porte              20/20  32 funcionários  [icp.md › Porte ideal]
+  Decisor            20/20  Proprietário · C-level/diretoria  [icp.md › Decisores]
+  Sinais de compra   15/35  usou o simulador de impostos (+15)  [icp.md › Sinais de compra]
+  canal: email · fontes: oferta.md › Planejamento tributário, cases.md › Case agências e serviços digitais
+
+Rascunho para aprovação humana. O Radar não envia nada: a vendedora revisa, aprova e envia pelo painel.
+```
+
+O CI roda essa demo a cada push e PR; os testes em `tests/test_mcp_radar.py` conversam com o server pelo protocolo (listar tools, chamar, receber erro).
+
 ## Configuração
 
 | Variável | Para quê | Padrão |
@@ -231,6 +303,7 @@ Com `ANTHROPIC_API_KEY` no `.env` (ou `ant auth login`), o Claude (`claude-opus-
 | `N8N_WEBHOOK_BASE` | onde o simulador entrega as janelas | `http://localhost:5678/webhook` |
 | `BANCO_SQLITE` | arquivo do banco | `output/prospeccao.db` |
 | `DEMO_ATRASO_MS` | pausa entre janelas no simulador ao vivo | `0` (compose: `600`) |
+| `RADAR_RESULTADO` / `RADAR_OPTOUT` | o que o MCP server lê | `docs/resultado.json` / `data/optout.csv` |
 
 ## Publicação
 
@@ -258,6 +331,7 @@ Com `ANTHROPIC_API_KEY` no `.env` (ou `ant auth login`), o Claude (`claude-opus-
 - [x] Plano e mensagem sugeridos com RAG, guardrails e aprovação humana
 - [x] LGPD: base legal, canais, opt-out por e-mail, domínio e titular
 - [x] Relatórios diário e semanal (HTML, PDF, e-mail) e n8n com workflows que sobem sozinhos
+- [x] MCP server só leitura + skill `qualificar-lead` para agentes
 - [ ] Expurgo automático por prazo de retenção (LGPD)
 - [ ] Integração com CRM (criar negócio ao marcar reunião)
 - [ ] Regime tributário e data de abertura do CNPJ como sinais (empresa nova, Simples perto do teto)
