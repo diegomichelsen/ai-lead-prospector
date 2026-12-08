@@ -28,6 +28,9 @@ jobs:
       - name: Testes
         run: pytest
 
+      - name: MCP server responde por stdio (demo "quais leads contatar hoje")
+        run: python scripts/demo_mcp.py
+
       - name: Avaliação automática (faixa, quentes, LGPD, deduplicação, mensagens)
         run: python -m src.avaliacao --gate
 

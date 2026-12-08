@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "radar": {
+      "command": "python",
+      "args": ["-m", "src.mcp_radar"]
+    }
+  }
+}
