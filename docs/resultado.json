@@ -1,10 +1,10 @@
 {
  "meta": {
-  "gerado_em": "2026-12-18T16:06:35+00:00",
+  "gerado_em": "2026-12-19T15:24:26+00:00",
   "versao": "1.0.0",
   "ambiente": "github-actions",
   "python": "3.12.16",
-  "duracao_ms": 7746,
+  "duracao_ms": 1157,
   "redator": "modelo determinístico",
   "hoje": "2026-12-07",
   "semana": [
@@ -124,8 +124,8 @@
   "ciclos": 28,
   "ciclos_com_falha": 1,
   "retries": 3,
-  "ciclo_ms_medio": 211.8,
-  "ciclo_ms_max": 1068.6
+  "ciclo_ms_medio": 25.7,
+  "ciclo_ms_max": 86.1
  },
  "funil": [
   {
@@ -314,7 +314,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 109.8
+   "ms": 2.4
   },
   {
    "n": 2,
@@ -371,7 +371,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 1068.6
+   "ms": 55.9
   },
   {
    "n": 3,
@@ -428,7 +428,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 692.7
+   "ms": 44.2
   },
   {
    "n": 4,
@@ -485,7 +485,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 162.3
+   "ms": 19.2
   },
   {
    "n": 5,
@@ -533,7 +533,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 104.3
+   "ms": 19.2
   },
   {
    "n": 6,
@@ -590,7 +590,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 362.3
+   "ms": 28.3
   },
   {
    "n": 7,
@@ -651,7 +651,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 205.6
+   "ms": 45.4
   },
   {
    "n": 8,
@@ -699,7 +699,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 51.5
+   "ms": 21.5
   },
   {
    "n": 9,
@@ -756,7 +756,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 140.8
+   "ms": 7.6
   },
   {
    "n": 10,
@@ -804,7 +804,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 250.9
+   "ms": 53.6
   },
   {
    "n": 11,
@@ -869,7 +869,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 238.2
+   "ms": 86.1
   },
   {
    "n": 12,
@@ -919,7 +919,7 @@
     "LD-38C97A37"
    ],
    "alertas": [],
-   "ms": 16.6
+   "ms": 10.7
   },
   {
    "n": 13,
@@ -967,7 +967,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 4.1
+   "ms": 1.9
   },
   {
    "n": 14,
@@ -1015,7 +1015,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 223.8
+   "ms": 50.5
   },
   {
    "n": 15,
@@ -1067,7 +1067,7 @@
     "LD-07E2628C"
    ],
    "alertas": [],
-   "ms": 81.0
+   "ms": 26.8
   },
   {
    "n": 16,
@@ -1115,7 +1115,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 393.7
+   "ms": 11.2
   },
   {
    "n": 17,
@@ -1178,7 +1178,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 4.2
+   "ms": 2.0
   },
   {
    "n": 18,
@@ -1238,7 +1238,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 54.3
+   "ms": 28.6
   },
   {
    "n": 19,
@@ -1286,7 +1286,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 394.5
+   "ms": 7.7
   },
   {
    "n": 20,
@@ -1334,7 +1334,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 15.7
+   "ms": 7.5
   },
   {
    "n": 21,
@@ -1382,7 +1382,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 4.0
+   "ms": 1.8
   },
   {
    "n": 22,
@@ -1441,7 +1441,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 45.4
+   "ms": 22.9
   },
   {
    "n": 23,
@@ -1491,7 +1491,7 @@
     "LD-F1318AAF"
    ],
    "alertas": [],
-   "ms": 638.0
+   "ms": 20.9
   },
   {
    "n": 24,
@@ -1539,7 +1539,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 165.8
+   "ms": 1.9
   },
   {
    "n": 25,
@@ -1587,7 +1587,7 @@
    "quentes": [],
    "promovidos": [],
    "alertas": [],
-   "ms": 88.7
+   "ms": 8.4
   },
   {
    "n": 26,
@@ -1646,7 +1646,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 112.9
+   "ms": 43.5
   },
   {
    "n": 27,
@@ -1708,7 +1708,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 178.7
+   "ms": 55.9
   },
   {
    "n": 28,
@@ -1765,7 +1765,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 123.4
+   "ms": 34.6
   }
  ],
  "fila_hoje": [
@@ -20808,412 +20808,412 @@
  "etapas": [
   {
    "etapa": "captar",
-   "ms": 861.2,
+   "ms": 57.3,
    "chamadas": 28
   },
   {
    "etapa": "deduplicar",
-   "ms": 2371.7,
+   "ms": 266.3,
    "chamadas": 28
   },
   {
    "etapa": "enriquecer",
-   "ms": 952.7,
+   "ms": 100.7,
    "chamadas": 28
   },
   {
    "etapa": "qualificar",
-   "ms": 1138.6,
+   "ms": 201.5,
    "chamadas": 28
   },
   {
    "etapa": "mensagens",
-   "ms": 607.7,
+   "ms": 94.5,
    "chamadas": 28
   },
   {
    "etapa": "fechar",
-   "ms": 38.5,
+   "ms": 15.1,
    "chamadas": 28
   },
   {
    "etapa": "relatorios",
-   "ms": 222.9,
+   "ms": 195.9,
    "chamadas": 1
   },
   {
    "etapa": "avaliacao",
-   "ms": 42.6,
+   "ms": 36.8,
    "chamadas": 1
   }
  ],
  "eventos": [
   {
-   "t": 133,
+   "t": 12,
    "etapa": "início",
    "ciclo": null,
    "nivel": "INFO",
    "msg": "Prospecção 24 h · 28 ciclos de 6 h · fontes: Formulário do site, Webinar público, Perfis profissionais públicos, Vagas publicadas, Notícias públicas · mensagens: modelo determinístico"
   },
   {
-   "t": 133,
+   "t": 12,
    "etapa": "início",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Ciclo 1/28 aberto · janela 01/12 · 00h–06h"
   },
   {
-   "t": 243,
+   "t": 14,
    "etapa": "captar",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Captação: 0 registros (formulário 0, webinar 0, perfis 0, vagas 0, notícias 0)"
   },
   {
-   "t": 243,
+   "t": 14,
    "etapa": "deduplicar",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Deduplicação: 0 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 243,
+   "t": 14,
    "etapa": "enriquecer",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Enriquecimento: 0 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 245,
+   "t": 15,
    "etapa": "fechar",
    "ciclo": 1,
    "nivel": "INFO",
-   "msg": "Ciclo 1 fechado · 0 novos, 0 quentes, 109.8 ms"
+   "msg": "Ciclo 1 fechado · 0 novos, 0 quentes, 2.4 ms"
   },
   {
-   "t": 245,
+   "t": 15,
    "etapa": "início",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Ciclo 2/28 aberto · janela 01/12 · 06h–12h"
   },
   {
-   "t": 249,
+   "t": 17,
    "etapa": "captar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Captação: 15 registros (formulário 1, webinar 1, perfis 10, vagas 2, notícias 1)"
   },
   {
-   "t": 982,
+   "t": 43,
    "etapa": "deduplicar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Deduplicação: 12 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 3 sinais novos"
   },
   {
-   "t": 1083,
+   "t": 49,
    "etapa": "enriquecer",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Enriquecimento: 12 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 1104,
+   "t": 54,
    "etapa": "qualificar",
    "ciclo": 2,
    "nivel": "WARNING",
    "msg": "LGPD: Isabela Teixeira (Ondarane Digital) está na lista de opt-out · bloqueado, nenhuma mensagem gerada"
   },
   {
-   "t": 1189,
+   "t": 56,
    "etapa": "qualificar",
    "ciclo": 2,
    "nivel": "WARNING",
    "msg": "LGPD: André Costa (Pella Associação) está na lista de opt-out · bloqueado, nenhuma mensagem gerada"
   },
   {
-   "t": 1212,
+   "t": 63,
    "etapa": "qualificar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Qualificação: A 1 · B 5 · C 3 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 1313,
+   "t": 71,
    "etapa": "mensagens",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Mensagens: 6 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 1314,
+   "t": 71,
    "etapa": "fechar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Igor Ribeiro Teixeira · Lumiis Bistrô (80)"
   },
   {
-   "t": 1321,
+   "t": 72,
    "etapa": "fechar",
    "ciclo": 2,
    "nivel": "INFO",
-   "msg": "Ciclo 2 fechado · 12 novos, 1 quentes, 1068.6 ms"
+   "msg": "Ciclo 2 fechado · 12 novos, 1 quentes, 55.9 ms"
   },
   {
-   "t": 1321,
+   "t": 72,
    "etapa": "início",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Ciclo 3/28 aberto · janela 01/12 · 12h–18h"
   },
   {
-   "t": 1326,
+   "t": 74,
    "etapa": "captar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Captação: 16 registros (formulário 2, webinar 5, perfis 4, vagas 5, notícias 0)"
   },
   {
-   "t": 1674,
+   "t": 92,
    "etapa": "deduplicar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Deduplicação: 10 leads novos, 0 mesclados (mesma pessoa em outra fonte), 2 reentregas ignoradas · 4 sinais novos"
   },
   {
-   "t": 1951,
+   "t": 97,
    "etapa": "enriquecer",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Enriquecimento: 10 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 1975,
+   "t": 109,
    "etapa": "qualificar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Qualificação: A 1 · B 5 · C 2 · D 2 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 2014,
+   "t": 116,
    "etapa": "mensagens",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Mensagens: 6 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 2014,
+   "t": 116,
    "etapa": "fechar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Otávio Batista · Caelane Cursos (82)"
   },
   {
-   "t": 2015,
+   "t": 117,
    "etapa": "fechar",
    "ciclo": 3,
    "nivel": "INFO",
-   "msg": "Ciclo 3 fechado · 10 novos, 1 quentes, 692.7 ms"
+   "msg": "Ciclo 3 fechado · 10 novos, 1 quentes, 44.2 ms"
   },
   {
-   "t": 2015,
+   "t": 117,
    "etapa": "início",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Ciclo 4/28 aberto · janela 01/12 · 18h–24h"
   },
   {
-   "t": 2020,
+   "t": 119,
    "etapa": "captar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Captação: 7 registros (formulário 1, webinar 1, perfis 3, vagas 1, notícias 1)"
   },
   {
-   "t": 2041,
+   "t": 126,
    "etapa": "deduplicar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 leads novos, 0 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 2 sinais novos, 1 leads existentes para requalificar"
   },
   {
-   "t": 2066,
+   "t": 129,
    "etapa": "enriquecer",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Enriquecimento: 5 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 2090,
+   "t": 134,
    "etapa": "qualificar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Qualificação: A 1 · B 2 · C 1 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 2178,
+   "t": 136,
    "etapa": "mensagens",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Mensagens: 2 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 2178,
+   "t": 136,
    "etapa": "fechar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Fábio Lima · Pellis Clínica (79)"
   },
   {
-   "t": 2179,
+   "t": 137,
    "etapa": "fechar",
    "ciclo": 4,
    "nivel": "INFO",
-   "msg": "Ciclo 4 fechado · 4 novos, 1 quentes, 162.3 ms"
+   "msg": "Ciclo 4 fechado · 4 novos, 1 quentes, 19.2 ms"
   },
   {
-   "t": 2321,
+   "t": 156,
    "etapa": "início",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Vendedor (simulado) trabalhou a fila de 01/12: 10 aprovados e contatados, 1 responderam, 1 reuniões"
   },
   {
-   "t": 2322,
+   "t": 156,
    "etapa": "início",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Ciclo 5/28 aberto · janela 02/12 · 00h–06h"
   },
   {
-   "t": 2326,
+   "t": 158,
    "etapa": "captar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Captação: 3 registros (formulário 0, webinar 1, perfis 2, vagas 0, notícias 0)"
   },
   {
-   "t": 2335,
+   "t": 162,
    "etapa": "deduplicar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Deduplicação: 2 leads novos, 0 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 2337,
+   "t": 163,
    "etapa": "enriquecer",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Enriquecimento: 2 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 2342,
+   "t": 172,
    "etapa": "qualificar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 2 · C 0 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 2426,
+   "t": 175,
    "etapa": "mensagens",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Mensagens: 2 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 2429,
+   "t": 175,
    "etapa": "fechar",
    "ciclo": 5,
    "nivel": "INFO",
-   "msg": "Ciclo 5 fechado · 2 novos, 0 quentes, 104.3 ms"
+   "msg": "Ciclo 5 fechado · 2 novos, 0 quentes, 19.2 ms"
   },
   {
-   "t": 2429,
+   "t": 176,
    "etapa": "início",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Ciclo 6/28 aberto · janela 02/12 · 06h–12h"
   },
   {
-   "t": 2450,
+   "t": 178,
    "etapa": "captar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Captação: 9 registros (formulário 1, webinar 2, perfis 5, vagas 1, notícias 0)"
   },
   {
-   "t": 2610,
+   "t": 190,
    "etapa": "deduplicar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Deduplicação: 6 leads novos, 1 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 1 sinais novos"
   },
   {
-   "t": 2717,
+   "t": 194,
    "etapa": "enriquecer",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Enriquecimento: 7 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 2767,
+   "t": 201,
    "etapa": "qualificar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Qualificação: A 1 · B 1 · C 4 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 2791,
+   "t": 204,
    "etapa": "mensagens",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Mensagens: 2 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 2792,
+   "t": 204,
    "etapa": "fechar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Aline Moreira · Pellis Clínica (92)"
   },
   {
-   "t": 2793,
+   "t": 205,
    "etapa": "fechar",
    "ciclo": 6,
    "nivel": "INFO",
-   "msg": "Ciclo 6 fechado · 6 novos, 1 quentes, 362.3 ms"
+   "msg": "Ciclo 6 fechado · 6 novos, 1 quentes, 28.3 ms"
   },
   {
-   "t": 2793,
+   "t": 205,
    "etapa": "início",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Ciclo 7/28 aberto · janela 02/12 · 12h–18h"
   },
   {
-   "t": 2800,
+   "t": 207,
    "etapa": "captar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Captação: 15 registros (formulário 4, webinar 3, perfis 5, vagas 3, notícias 0)"
   },
   {
-   "t": 2937,
+   "t": 223,
    "etapa": "deduplicar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Deduplicação: 10 leads novos, 1 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 3 sinais novos, 2 leads existentes para requalificar"
   },
   {
-   "t": 2950,
+   "t": 228,
    "etapa": "enriquecer",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Enriquecimento: 13 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 2951,
+   "t": 229,
    "etapa": "qualificar",
    "ciclo": 7,
    "nivel": "INFO",
@@ -21221,21 +21221,21 @@
    "lead": "LD-35FB2794"
   },
   {
-   "t": 2973,
+   "t": 237,
    "etapa": "qualificar",
    "ciclo": 7,
    "nivel": "WARNING",
    "msg": "LGPD: Paulo Oliveira (Torum Indústria) está na lista de opt-out · bloqueado, nenhuma mensagem gerada"
   },
   {
-   "t": 2979,
+   "t": 240,
    "etapa": "qualificar",
    "ciclo": 7,
    "nivel": "WARNING",
    "msg": "LGPD: Gustavo Cardoso (Torum Indústria) está na lista de opt-out · bloqueado, nenhuma mensagem gerada"
   },
   {
-   "t": 2982,
+   "t": 242,
    "etapa": "qualificar",
    "ciclo": 7,
    "nivel": "INFO",
@@ -21243,245 +21243,245 @@
    "lead": "LD-41D274BA"
   },
   {
-   "t": 2984,
+   "t": 243,
    "etapa": "qualificar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Qualificação: A 2 · B 5 · C 4 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 2999,
+   "t": 250,
    "etapa": "mensagens",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Mensagens: 7 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 2999,
+   "t": 251,
    "etapa": "fechar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 lead(s) quente(s) para contatar: Igor Oliveira · Selvis Bistrô (77), Beatriz Nunes · Selveo Digital (77)"
   },
   {
-   "t": 3000,
+   "t": 251,
    "etapa": "fechar",
    "ciclo": 7,
    "nivel": "INFO",
-   "msg": "Ciclo 7 fechado · 10 novos, 2 quentes, 205.6 ms"
+   "msg": "Ciclo 7 fechado · 10 novos, 2 quentes, 45.4 ms"
   },
   {
-   "t": 3000,
+   "t": 251,
    "etapa": "início",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Ciclo 8/28 aberto · janela 02/12 · 18h–24h"
   },
   {
-   "t": 3005,
+   "t": 253,
    "etapa": "captar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Captação: 6 registros (formulário 1, webinar 2, perfis 3, vagas 0, notícias 0)"
   },
   {
-   "t": 3029,
+   "t": 262,
    "etapa": "deduplicar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 leads novos, 2 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 3035,
+   "t": 265,
    "etapa": "enriquecer",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Enriquecimento: 6 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 3044,
+   "t": 270,
    "etapa": "qualificar",
    "ciclo": 8,
    "nivel": "WARNING",
    "msg": "LGPD: Vanessa Lima (Itarus Fitness) está na lista de opt-out · bloqueado, nenhuma mensagem gerada"
   },
   {
-   "t": 3049,
+   "t": 271,
    "etapa": "qualificar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 1 · C 3 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 3052,
+   "t": 273,
    "etapa": "mensagens",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Mensagens: 1 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 3053,
+   "t": 273,
    "etapa": "fechar",
    "ciclo": 8,
    "nivel": "INFO",
-   "msg": "Ciclo 8 fechado · 4 novos, 0 quentes, 51.5 ms"
+   "msg": "Ciclo 8 fechado · 4 novos, 0 quentes, 21.5 ms"
   },
   {
-   "t": 3276,
+   "t": 292,
    "etapa": "início",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Vendedor (simulado) trabalhou a fila de 02/12: 7 aprovados e contatados, 2 responderam, 2 reuniões"
   },
   {
-   "t": 3276,
+   "t": 292,
    "etapa": "início",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Ciclo 9/28 aberto · janela 03/12 · 00h–06h"
   },
   {
-   "t": 3406,
+   "t": 294,
    "etapa": "captar",
    "ciclo": 9,
    "nivel": "WARNING",
    "msg": "Notícias públicas: tentativa 1/3 falhou (HTTP 503 do provedor de notícias)"
   },
   {
-   "t": 3407,
+   "t": 294,
    "etapa": "captar",
    "ciclo": 9,
    "nivel": "WARNING",
    "msg": "Notícias públicas: recuperada na tentativa 2 (retry com backoff)"
   },
   {
-   "t": 3407,
+   "t": 294,
    "etapa": "captar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Captação: 2 registros (formulário 0, webinar 1, perfis 1, vagas 0, notícias 0)"
   },
   {
-   "t": 3411,
+   "t": 296,
    "etapa": "deduplicar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 leads novos, 0 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 3412,
+   "t": 297,
    "etapa": "enriquecer",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Enriquecimento: 1 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 3414,
+   "t": 298,
    "etapa": "qualificar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Qualificação: A 1 · B 0 · C 0 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 3417,
+   "t": 300,
    "etapa": "mensagens",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Mensagens: 1 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 3417,
+   "t": 300,
    "etapa": "fechar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Isabela Carvalho · Koreo Clínica (82)"
   },
   {
-   "t": 3418,
+   "t": 300,
    "etapa": "fechar",
    "ciclo": 9,
    "nivel": "INFO",
-   "msg": "Ciclo 9 fechado · 1 novos, 1 quentes, 140.8 ms"
+   "msg": "Ciclo 9 fechado · 1 novos, 1 quentes, 7.6 ms"
   },
   {
-   "t": 3418,
+   "t": 300,
    "etapa": "início",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Ciclo 10/28 aberto · janela 03/12 · 06h–12h"
   },
   {
-   "t": 3423,
+   "t": 303,
    "etapa": "captar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Captação: 16 registros (formulário 0, webinar 6, perfis 7, vagas 2, notícias 1)"
   },
   {
-   "t": 3474,
+   "t": 325,
    "etapa": "deduplicar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Deduplicação: 10 leads novos, 3 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 3 sinais novos, 3 leads existentes para requalificar"
   },
   {
-   "t": 3491,
+   "t": 333,
    "etapa": "enriquecer",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Enriquecimento: 15 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 3522,
+   "t": 347,
    "etapa": "qualificar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Qualificação: A 1 · B 9 · C 4 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 3669,
+   "t": 354,
    "etapa": "mensagens",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Mensagens: 6 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 3670,
+   "t": 355,
    "etapa": "fechar",
    "ciclo": 10,
    "nivel": "INFO",
-   "msg": "Ciclo 10 fechado · 10 novos, 0 quentes, 250.9 ms"
+   "msg": "Ciclo 10 fechado · 10 novos, 0 quentes, 53.6 ms"
   },
   {
-   "t": 3671,
+   "t": 355,
    "etapa": "início",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Ciclo 11/28 aberto · janela 03/12 · 12h–18h"
   },
   {
-   "t": 3675,
+   "t": 357,
    "etapa": "captar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Captação: 27 registros (formulário 3, webinar 16, perfis 8, vagas 0, notícias 0)"
   },
   {
-   "t": 3749,
+   "t": 395,
    "etapa": "deduplicar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Deduplicação: 9 leads novos, 16 mesclados (mesma pessoa em outra fonte), 2 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 3827,
+   "t": 407,
    "etapa": "enriquecer",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Enriquecimento: 22 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 3867,
+   "t": 416,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
@@ -21489,7 +21489,7 @@
    "lead": "LD-48ECC38B"
   },
   {
-   "t": 3868,
+   "t": 417,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
@@ -21497,7 +21497,7 @@
    "lead": "LD-3D99EE9F"
   },
   {
-   "t": 3870,
+   "t": 419,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
@@ -21505,7 +21505,7 @@
    "lead": "LD-767F8232"
   },
   {
-   "t": 3875,
+   "t": 422,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
@@ -21513,7 +21513,7 @@
    "lead": "LD-B69DCCBC"
   },
   {
-   "t": 3879,
+   "t": 425,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
@@ -21521,7 +21521,7 @@
    "lead": "LD-ACCC93A2"
   },
   {
-   "t": 3881,
+   "t": 426,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
@@ -21529,63 +21529,63 @@
    "lead": "LD-A01FE63A"
   },
   {
-   "t": 3887,
+   "t": 430,
    "etapa": "qualificar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Qualificação: A 4 · B 9 · C 7 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 3909,
+   "t": 441,
    "etapa": "mensagens",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Mensagens: 9 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 3909,
+   "t": 441,
    "etapa": "fechar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 lead(s) quente(s) para contatar: Felipe Ferreira · Vixa Clínica (75), Patrícia Nunes · Vixix Clínica (75)"
   },
   {
-   "t": 3910,
+   "t": 442,
    "etapa": "fechar",
    "ciclo": 11,
    "nivel": "INFO",
-   "msg": "Ciclo 11 fechado · 9 novos, 2 quentes, 238.2 ms"
+   "msg": "Ciclo 11 fechado · 9 novos, 2 quentes, 86.1 ms"
   },
   {
-   "t": 3911,
+   "t": 442,
    "etapa": "início",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Ciclo 12/28 aberto · janela 03/12 · 18h–24h"
   },
   {
-   "t": 3915,
+   "t": 446,
    "etapa": "captar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Captação: 3 registros (formulário 0, webinar 0, perfis 0, vagas 3, notícias 0)"
   },
   {
-   "t": 3917,
+   "t": 447,
    "etapa": "deduplicar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Deduplicação: 0 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 3 sinais novos, 3 leads existentes para requalificar"
   },
   {
-   "t": 3920,
+   "t": 449,
    "etapa": "enriquecer",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Enriquecimento: 3 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 3923,
+   "t": 451,
    "etapa": "qualificar",
    "ciclo": 12,
    "nivel": "INFO",
@@ -21593,147 +21593,147 @@
    "lead": "LD-38C97A37"
   },
   {
-   "t": 3925,
+   "t": 452,
    "etapa": "qualificar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 1 · C 2 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 3927,
+   "t": 453,
    "etapa": "mensagens",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Mensagens: 1 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 3928,
+   "t": 453,
    "etapa": "fechar",
    "ciclo": 12,
    "nivel": "INFO",
-   "msg": "Ciclo 12 fechado · 0 novos, 0 quentes, 16.6 ms"
+   "msg": "Ciclo 12 fechado · 0 novos, 0 quentes, 10.7 ms"
   },
   {
-   "t": 4738,
+   "t": 472,
    "etapa": "início",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Vendedor (simulado) trabalhou a fila de 03/12: 10 aprovados e contatados, 1 responderam, 0 reuniões"
   },
   {
-   "t": 4738,
+   "t": 472,
    "etapa": "início",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Ciclo 13/28 aberto · janela 04/12 · 00h–06h"
   },
   {
-   "t": 4742,
+   "t": 474,
    "etapa": "captar",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Captação: 0 registros (formulário 0, webinar 0, perfis 0, vagas 0, notícias 0)"
   },
   {
-   "t": 4743,
+   "t": 474,
    "etapa": "deduplicar",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Deduplicação: 0 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 4743,
+   "t": 474,
    "etapa": "enriquecer",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Enriquecimento: 0 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 4743,
+   "t": 474,
    "etapa": "fechar",
    "ciclo": 13,
    "nivel": "INFO",
-   "msg": "Ciclo 13 fechado · 0 novos, 0 quentes, 4.1 ms"
+   "msg": "Ciclo 13 fechado · 0 novos, 0 quentes, 1.9 ms"
   },
   {
-   "t": 4744,
+   "t": 474,
    "etapa": "início",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Ciclo 14/28 aberto · janela 04/12 · 06h–12h"
   },
   {
-   "t": 4748,
+   "t": 476,
    "etapa": "captar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Captação: 16 registros (formulário 4, webinar 0, perfis 9, vagas 3, notícias 0)"
   },
   {
-   "t": 4789,
+   "t": 497,
    "etapa": "deduplicar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Deduplicação: 9 leads novos, 4 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 3 sinais novos, 3 leads existentes para requalificar"
   },
   {
-   "t": 4805,
+   "t": 504,
    "etapa": "enriquecer",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Enriquecimento: 16 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 4957,
+   "t": 519,
    "etapa": "qualificar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 10 · C 5 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 4968,
+   "t": 525,
    "etapa": "mensagens",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Mensagens: 5 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 4968,
+   "t": 525,
    "etapa": "fechar",
    "ciclo": 14,
    "nivel": "INFO",
-   "msg": "Ciclo 14 fechado · 9 novos, 0 quentes, 223.8 ms"
+   "msg": "Ciclo 14 fechado · 9 novos, 0 quentes, 50.5 ms"
   },
   {
-   "t": 4969,
+   "t": 526,
    "etapa": "início",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Ciclo 15/28 aberto · janela 04/12 · 12h–18h"
   },
   {
-   "t": 4972,
+   "t": 528,
    "etapa": "captar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Captação: 13 registros (formulário 2, webinar 0, perfis 8, vagas 2, notícias 1)"
   },
   {
-   "t": 4999,
+   "t": 539,
    "etapa": "deduplicar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Deduplicação: 3 leads novos, 5 mesclados (mesma pessoa em outra fonte), 3 reentregas ignoradas · 2 sinais novos, 2 leads existentes para requalificar"
   },
   {
-   "t": 5008,
+   "t": 543,
    "etapa": "enriquecer",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Enriquecimento: 9 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5008,
+   "t": 543,
    "etapa": "qualificar",
    "ciclo": 15,
    "nivel": "INFO",
@@ -21741,7 +21741,7 @@
    "lead": "LD-8EB0F1DB"
   },
   {
-   "t": 5034,
+   "t": 545,
    "etapa": "qualificar",
    "ciclo": 15,
    "nivel": "INFO",
@@ -21749,7 +21749,7 @@
    "lead": "LD-D5D22B4E"
   },
   {
-   "t": 5040,
+   "t": 547,
    "etapa": "qualificar",
    "ciclo": 15,
    "nivel": "INFO",
@@ -21757,182 +21757,182 @@
    "lead": "LD-07E2628C"
   },
   {
-   "t": 5044,
+   "t": 550,
    "etapa": "qualificar",
    "ciclo": 15,
    "nivel": "WARNING",
    "msg": "LGPD: Vanessa Monteiro (Korar Bistrô) está na lista de opt-out · bloqueado, nenhuma mensagem gerada"
   },
   {
-   "t": 5045,
+   "t": 550,
    "etapa": "qualificar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Qualificação: A 2 · B 2 · C 4 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 5050,
+   "t": 553,
    "etapa": "mensagens",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Mensagens: 2 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 5051,
+   "t": 553,
    "etapa": "fechar",
    "ciclo": 15,
    "nivel": "INFO",
-   "msg": "Ciclo 15 fechado · 3 novos, 0 quentes, 81.0 ms"
+   "msg": "Ciclo 15 fechado · 3 novos, 0 quentes, 26.8 ms"
   },
   {
-   "t": 5051,
+   "t": 553,
    "etapa": "início",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Ciclo 16/28 aberto · janela 04/12 · 18h–24h"
   },
   {
-   "t": 5360,
+   "t": 555,
    "etapa": "captar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Captação: 4 registros (formulário 1, webinar 0, perfis 3, vagas 0, notícias 0)"
   },
   {
-   "t": 5433,
+   "t": 559,
    "etapa": "deduplicar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 leads novos, 2 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 5436,
+   "t": 560,
    "etapa": "enriquecer",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Enriquecimento: 3 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5441,
+   "t": 562,
    "etapa": "qualificar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 3 · C 0 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 5445,
+   "t": 564,
    "etapa": "mensagens",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Mensagens: 2 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 5446,
+   "t": 565,
    "etapa": "fechar",
    "ciclo": 16,
    "nivel": "INFO",
-   "msg": "Ciclo 16 fechado · 1 novos, 0 quentes, 393.7 ms"
+   "msg": "Ciclo 16 fechado · 1 novos, 0 quentes, 11.2 ms"
   },
   {
-   "t": 5446,
+   "t": 565,
    "etapa": "início",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Ciclo 17/28 aberto · janela 05/12 · 00h–06h"
   },
   {
-   "t": 5449,
+   "t": 566,
    "etapa": "captar",
    "ciclo": 17,
    "nivel": "WARNING",
    "msg": "Perfis profissionais públicos: tentativa 1/3 falhou (timeout na coleta (limite de requisições))"
   },
   {
-   "t": 5449,
+   "t": 566,
    "etapa": "captar",
    "ciclo": 17,
    "nivel": "WARNING",
    "msg": "Perfis profissionais públicos: tentativa 2/3 falhou (timeout na coleta (limite de requisições))"
   },
   {
-   "t": 5449,
+   "t": 566,
    "etapa": "captar",
    "ciclo": 17,
    "nivel": "WARNING",
    "msg": "Perfis profissionais públicos: tentativa 3/3 falhou (timeout na coleta (limite de requisições))"
   },
   {
-   "t": 5449,
+   "t": 566,
    "etapa": "captar",
    "ciclo": 17,
    "nivel": "ERROR",
    "msg": "Perfis profissionais públicos: 3 tentativas sem sucesso · cursor mantido em 05/12 00h para recuperar no próximo ciclo"
   },
   {
-   "t": 5450,
+   "t": 567,
    "etapa": "captar",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Captação: 0 registros (formulário 0, webinar 0, vagas 0, notícias 0)"
   },
   {
-   "t": 5450,
+   "t": 567,
    "etapa": "deduplicar",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Deduplicação: 0 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 5451,
+   "t": 567,
    "etapa": "enriquecer",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Enriquecimento: 0 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5451,
+   "t": 567,
    "etapa": "fechar",
    "ciclo": 17,
    "nivel": "WARNING",
    "msg": "Alerta (simulado): Fonte Perfis profissionais públicos falhou 3x (timeout na coleta (limite de requisições)); cursor mantido, recupera no próximo ciclo"
   },
   {
-   "t": 5451,
+   "t": 568,
    "etapa": "fechar",
    "ciclo": 17,
    "nivel": "INFO",
-   "msg": "Ciclo 17 fechado · 0 novos, 0 quentes, 4.2 ms"
+   "msg": "Ciclo 17 fechado · 0 novos, 0 quentes, 2.0 ms"
   },
   {
-   "t": 5452,
+   "t": 568,
    "etapa": "início",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Ciclo 18/28 aberto · janela 05/12 · 06h–12h"
   },
   {
-   "t": 5456,
+   "t": 570,
    "etapa": "captar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (formulário 2, webinar 0, perfis 4, vagas 0, notícias 2)"
   },
   {
-   "t": 5473,
+   "t": 578,
    "etapa": "deduplicar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 leads novos, 1 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 2 sinais novos, 4 leads existentes para requalificar"
   },
   {
-   "t": 5482,
+   "t": 583,
    "etapa": "enriquecer",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Enriquecimento: 9 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5485,
+   "t": 584,
    "etapa": "qualificar",
    "ciclo": 18,
    "nivel": "INFO",
@@ -21940,7 +21940,7 @@
    "lead": "LD-D20DCAFC"
   },
   {
-   "t": 5489,
+   "t": 587,
    "etapa": "qualificar",
    "ciclo": 18,
    "nivel": "INFO",
@@ -21948,196 +21948,196 @@
    "lead": "LD-039F567E"
   },
   {
-   "t": 5498,
+   "t": 592,
    "etapa": "qualificar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Qualificação: A 3 · B 3 · C 3 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 5506,
+   "t": 597,
    "etapa": "mensagens",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Mensagens: 4 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 5506,
+   "t": 597,
    "etapa": "fechar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: André Souza · Selvia Digital (80)"
   },
   {
-   "t": 5507,
+   "t": 597,
    "etapa": "fechar",
    "ciclo": 18,
    "nivel": "INFO",
-   "msg": "Ciclo 18 fechado · 4 novos, 1 quentes, 54.3 ms"
+   "msg": "Ciclo 18 fechado · 4 novos, 1 quentes, 28.6 ms"
   },
   {
-   "t": 5508,
+   "t": 598,
    "etapa": "início",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Ciclo 19/28 aberto · janela 05/12 · 12h–18h"
   },
   {
-   "t": 5512,
+   "t": 599,
    "etapa": "captar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Captação: 5 registros (formulário 1, webinar 0, perfis 3, vagas 0, notícias 1)"
   },
   {
-   "t": 5516,
+   "t": 601,
    "etapa": "deduplicar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 leads novos, 0 mesclados (mesma pessoa em outra fonte), 3 reentregas ignoradas · 1 sinais novos, 1 leads existentes para requalificar"
   },
   {
-   "t": 5518,
+   "t": 602,
    "etapa": "enriquecer",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Enriquecimento: 2 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5898,
+   "t": 604,
    "etapa": "qualificar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 1 · C 1 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 5902,
+   "t": 605,
    "etapa": "mensagens",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Mensagens: 1 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 5903,
+   "t": 606,
    "etapa": "fechar",
    "ciclo": 19,
    "nivel": "INFO",
-   "msg": "Ciclo 19 fechado · 1 novos, 0 quentes, 394.5 ms"
+   "msg": "Ciclo 19 fechado · 1 novos, 0 quentes, 7.7 ms"
   },
   {
-   "t": 5904,
+   "t": 606,
    "etapa": "início",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Ciclo 20/28 aberto · janela 05/12 · 18h–24h"
   },
   {
-   "t": 5908,
+   "t": 608,
    "etapa": "captar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Captação: 2 registros (formulário 0, webinar 0, perfis 2, vagas 0, notícias 0)"
   },
   {
-   "t": 5914,
+   "t": 611,
    "etapa": "deduplicar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Deduplicação: 2 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 5916,
+   "t": 612,
    "etapa": "enriquecer",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Enriquecimento: 2 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5918,
+   "t": 613,
    "etapa": "qualificar",
    "ciclo": 20,
    "nivel": "WARNING",
    "msg": "Exclusão do ICP: Conta Fácil Online é concorrente direto · descartado sem mensagem"
   },
   {
-   "t": 5919,
+   "t": 614,
    "etapa": "qualificar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 0 · C 1 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 5920,
+   "t": 614,
    "etapa": "fechar",
    "ciclo": 20,
    "nivel": "INFO",
-   "msg": "Ciclo 20 fechado · 2 novos, 0 quentes, 15.7 ms"
+   "msg": "Ciclo 20 fechado · 2 novos, 0 quentes, 7.5 ms"
   },
   {
-   "t": 5920,
+   "t": 614,
    "etapa": "início",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Ciclo 21/28 aberto · janela 06/12 · 00h–06h"
   },
   {
-   "t": 5924,
+   "t": 616,
    "etapa": "captar",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Captação: 0 registros (formulário 0, webinar 0, perfis 0, vagas 0, notícias 0)"
   },
   {
-   "t": 5924,
+   "t": 616,
    "etapa": "deduplicar",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Deduplicação: 0 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 5925,
+   "t": 616,
    "etapa": "enriquecer",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Enriquecimento: 0 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5926,
+   "t": 617,
    "etapa": "fechar",
    "ciclo": 21,
    "nivel": "INFO",
-   "msg": "Ciclo 21 fechado · 0 novos, 0 quentes, 4.0 ms"
+   "msg": "Ciclo 21 fechado · 0 novos, 0 quentes, 1.8 ms"
   },
   {
-   "t": 5926,
+   "t": 617,
    "etapa": "início",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Ciclo 22/28 aberto · janela 06/12 · 06h–12h"
   },
   {
-   "t": 5930,
+   "t": 619,
    "etapa": "captar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Captação: 6 registros (formulário 2, webinar 0, perfis 3, vagas 0, notícias 1)"
   },
   {
-   "t": 5947,
+   "t": 626,
    "etapa": "deduplicar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 leads novos, 1 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 1 sinais novos, 2 leads existentes para requalificar"
   },
   {
-   "t": 5953,
+   "t": 630,
    "etapa": "enriquecer",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Enriquecimento: 7 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 5955,
+   "t": 631,
    "etapa": "qualificar",
    "ciclo": 22,
    "nivel": "INFO",
@@ -22145,63 +22145,63 @@
    "lead": "LD-E9EA5402"
   },
   {
-   "t": 5965,
+   "t": 636,
    "etapa": "qualificar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Qualificação: A 2 · B 3 · C 2 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 5971,
+   "t": 640,
    "etapa": "mensagens",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Mensagens: 3 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 5972,
+   "t": 640,
    "etapa": "fechar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Igor Pereira · Koreo Clínica (79)"
   },
   {
-   "t": 5972,
+   "t": 641,
    "etapa": "fechar",
    "ciclo": 22,
    "nivel": "INFO",
-   "msg": "Ciclo 22 fechado · 4 novos, 1 quentes, 45.4 ms"
+   "msg": "Ciclo 22 fechado · 4 novos, 1 quentes, 22.9 ms"
   },
   {
-   "t": 5973,
+   "t": 641,
    "etapa": "início",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Ciclo 23/28 aberto · janela 06/12 · 12h–18h"
   },
   {
-   "t": 5976,
+   "t": 643,
    "etapa": "captar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (formulário 1, webinar 0, perfis 3, vagas 2, notícias 2)"
   },
   {
-   "t": 6367,
+   "t": 647,
    "etapa": "deduplicar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 leads novos, 1 mesclados (mesma pessoa em outra fonte), 2 reentregas ignoradas · 4 sinais novos, 5 leads existentes para requalificar"
   },
   {
-   "t": 6588,
+   "t": 651,
    "etapa": "enriquecer",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Enriquecimento: 7 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 6591,
+   "t": 653,
    "etapa": "qualificar",
    "ciclo": 23,
    "nivel": "INFO",
@@ -22209,147 +22209,147 @@
    "lead": "LD-F1318AAF"
   },
   {
-   "t": 6602,
+   "t": 657,
    "etapa": "qualificar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 6 · C 1 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 6611,
+   "t": 662,
    "etapa": "mensagens",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Mensagens: 4 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 6612,
+   "t": 662,
    "etapa": "fechar",
    "ciclo": 23,
    "nivel": "INFO",
-   "msg": "Ciclo 23 fechado · 1 novos, 0 quentes, 638.0 ms"
+   "msg": "Ciclo 23 fechado · 1 novos, 0 quentes, 20.9 ms"
   },
   {
-   "t": 6612,
+   "t": 663,
    "etapa": "início",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Ciclo 24/28 aberto · janela 06/12 · 18h–24h"
   },
   {
-   "t": 6778,
+   "t": 665,
    "etapa": "captar",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Captação: 1 registros (formulário 0, webinar 0, perfis 0, vagas 1, notícias 0)"
   },
   {
-   "t": 6778,
+   "t": 665,
    "etapa": "deduplicar",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Deduplicação: 0 leads novos, 0 mesclados (mesma pessoa em outra fonte), 1 reentregas ignoradas · 0 sinais novos"
   },
   {
-   "t": 6778,
+   "t": 665,
    "etapa": "enriquecer",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Enriquecimento: 0 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 6779,
+   "t": 665,
    "etapa": "fechar",
    "ciclo": 24,
    "nivel": "INFO",
-   "msg": "Ciclo 24 fechado · 0 novos, 0 quentes, 165.8 ms"
+   "msg": "Ciclo 24 fechado · 0 novos, 0 quentes, 1.9 ms"
   },
   {
-   "t": 6874,
+   "t": 697,
    "etapa": "início",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Vendedor (simulado) trabalhou a fila de 06/12: 13 aprovados e contatados, 5 responderam, 3 reuniões"
   },
   {
-   "t": 6875,
+   "t": 697,
    "etapa": "início",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Ciclo 25/28 aberto · janela 07/12 · 00h–06h"
   },
   {
-   "t": 6892,
+   "t": 699,
    "etapa": "captar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Captação: 2 registros (formulário 1, webinar 0, perfis 0, vagas 1, notícias 0)"
   },
   {
-   "t": 6935,
+   "t": 700,
    "etapa": "deduplicar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 leads novos, 0 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 1 sinais novos, 2 leads existentes para requalificar"
   },
   {
-   "t": 6938,
+   "t": 702,
    "etapa": "enriquecer",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Enriquecimento: 3 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 6961,
+   "t": 704,
    "etapa": "qualificar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Qualificação: A 0 · B 2 · C 1 · D 0 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 6963,
+   "t": 705,
    "etapa": "mensagens",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Mensagens: 1 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 6964,
+   "t": 706,
    "etapa": "fechar",
    "ciclo": 25,
    "nivel": "INFO",
-   "msg": "Ciclo 25 fechado · 1 novos, 0 quentes, 88.7 ms"
+   "msg": "Ciclo 25 fechado · 1 novos, 0 quentes, 8.4 ms"
   },
   {
-   "t": 6965,
+   "t": 706,
    "etapa": "início",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Ciclo 26/28 aberto · janela 07/12 · 06h–12h"
   },
   {
-   "t": 6969,
+   "t": 708,
    "etapa": "captar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Captação: 16 registros (formulário 4, webinar 0, perfis 8, vagas 4, notícias 0)"
   },
   {
-   "t": 7015,
+   "t": 726,
    "etapa": "deduplicar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 leads novos, 8 mesclados (mesma pessoa em outra fonte), 0 reentregas ignoradas · 4 sinais novos, 4 leads existentes para requalificar"
   },
   {
-   "t": 7032,
+   "t": 733,
    "etapa": "enriquecer",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Enriquecimento: 15 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 7052,
+   "t": 744,
    "etapa": "qualificar",
    "ciclo": 26,
    "nivel": "INFO",
@@ -22357,63 +22357,63 @@
    "lead": "LD-62A0249A"
   },
   {
-   "t": 7071,
+   "t": 745,
    "etapa": "qualificar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Qualificação: A 6 · B 7 · C 1 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 7078,
+   "t": 750,
    "etapa": "mensagens",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Mensagens: 3 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 7078,
+   "t": 750,
    "etapa": "fechar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Carla Vieira · Selveo Digital (86)"
   },
   {
-   "t": 7080,
+   "t": 751,
    "etapa": "fechar",
    "ciclo": 26,
    "nivel": "INFO",
-   "msg": "Ciclo 26 fechado · 4 novos, 1 quentes, 112.9 ms"
+   "msg": "Ciclo 26 fechado · 4 novos, 1 quentes, 43.5 ms"
   },
   {
-   "t": 7080,
+   "t": 751,
    "etapa": "início",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Ciclo 27/28 aberto · janela 07/12 · 12h–18h"
   },
   {
-   "t": 7098,
+   "t": 753,
    "etapa": "captar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Captação: 22 registros (formulário 9, webinar 0, perfis 9, vagas 4, notícias 0)"
   },
   {
-   "t": 7175,
+   "t": 773,
    "etapa": "deduplicar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Deduplicação: 7 leads novos, 7 mesclados (mesma pessoa em outra fonte), 4 reentregas ignoradas · 4 sinais novos, 6 leads existentes para requalificar"
   },
   {
-   "t": 7195,
+   "t": 781,
    "etapa": "enriquecer",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Enriquecimento: 19 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 7195,
+   "t": 782,
    "etapa": "qualificar",
    "ciclo": 27,
    "nivel": "INFO",
@@ -22421,7 +22421,7 @@
    "lead": "LD-DD382F45"
   },
   {
-   "t": 7198,
+   "t": 783,
    "etapa": "qualificar",
    "ciclo": 27,
    "nivel": "INFO",
@@ -22429,7 +22429,7 @@
    "lead": "LD-BC26AD0D"
   },
   {
-   "t": 7202,
+   "t": 786,
    "etapa": "qualificar",
    "ciclo": 27,
    "nivel": "INFO",
@@ -22437,14 +22437,14 @@
    "lead": "LD-073E1C40"
   },
   {
-   "t": 7208,
+   "t": 789,
    "etapa": "qualificar",
    "ciclo": 27,
    "nivel": "WARNING",
    "msg": "Exclusão do ICP: Conta Fácil Online é concorrente direto · descartado sem mensagem"
   },
   {
-   "t": 7231,
+   "t": 792,
    "etapa": "qualificar",
    "ciclo": 27,
    "nivel": "INFO",
@@ -22452,105 +22452,105 @@
    "lead": "LD-C9BFC9CD"
   },
   {
-   "t": 7242,
+   "t": 798,
    "etapa": "qualificar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Qualificação: A 5 · B 10 · C 3 · D 1 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 7259,
+   "t": 807,
    "etapa": "mensagens",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Mensagens: 8 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 7259,
+   "t": 807,
    "etapa": "fechar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Rodrigo Batista · Ondarane Digital (80)"
   },
   {
-   "t": 7260,
+   "t": 808,
    "etapa": "fechar",
    "ciclo": 27,
    "nivel": "INFO",
-   "msg": "Ciclo 27 fechado · 7 novos, 1 quentes, 178.7 ms"
+   "msg": "Ciclo 27 fechado · 7 novos, 1 quentes, 55.9 ms"
   },
   {
-   "t": 7261,
+   "t": 808,
    "etapa": "início",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Ciclo 28/28 aberto · janela 07/12 · 18h–24h"
   },
   {
-   "t": 7264,
+   "t": 810,
    "etapa": "captar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Captação: 15 registros (formulário 2, webinar 0, perfis 9, vagas 3, notícias 1)"
   },
   {
-   "t": 7331,
+   "t": 823,
    "etapa": "deduplicar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Deduplicação: 5 leads novos, 5 mesclados (mesma pessoa em outra fonte), 2 reentregas ignoradas · 3 sinais novos, 4 leads existentes para requalificar"
   },
   {
-   "t": 7345,
+   "t": 829,
    "etapa": "enriquecer",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Enriquecimento: 13 leads (CNPJ, setor, porte, senioridade, canais pela base legal)"
   },
   {
-   "t": 7378,
+   "t": 840,
    "etapa": "qualificar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Qualificação: A 3 · B 2 · C 5 · D 2 (nota 0-100 com motivo e citação do ICP)"
   },
   {
-   "t": 7384,
+   "t": 843,
    "etapa": "mensagens",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Mensagens: 2 sugeridas (oferta e case via RAG, opt-out, sem número inventado) · aguardando aprovação do vendedor"
   },
   {
-   "t": 7384,
+   "t": 843,
    "etapa": "fechar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 lead(s) quente(s) para contatar: Natália Vieira · Selvis Bistrô (77)"
   },
   {
-   "t": 7385,
+   "t": 843,
    "etapa": "fechar",
    "ciclo": 28,
    "nivel": "INFO",
-   "msg": "Ciclo 28 fechado · 5 novos, 1 quentes, 123.4 ms"
+   "msg": "Ciclo 28 fechado · 5 novos, 1 quentes, 34.6 ms"
   },
   {
-   "t": 7614,
+   "t": 1044,
    "etapa": "relatorios",
    "ciclo": null,
    "nivel": "INFO",
    "msg": "Relatórios diário e semanal gerados (HTML + PDF) · e-mail para comercial@prisma.exemplo: simulado"
   },
   {
-   "t": 7656,
+   "t": 1081,
    "etapa": "avaliacao",
    "ciclo": null,
    "nivel": "INFO",
    "msg": "Avaliação automática: 30/30 casos · gate aprovado"
   },
   {
-   "t": 7740,
+   "t": 1152,
    "etapa": "início",
    "ciclo": null,
    "nivel": "INFO",
